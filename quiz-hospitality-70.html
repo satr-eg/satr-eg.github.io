@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-title-ar="امتحان إدارة خدمات الضيافة الجوية | سطر" data-title-en="Air hospitality services management exam | Satr">
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="no-referrer">
@@ -75,7 +75,6 @@ body{background:var(--bg);color:var(--ink);font-family:'Cairo',system-ui,sans-se
 .q{content-visibility:auto;contain-intrinsic-size:auto 310px}
 html[data-lang="ar"] .en{display:none}
 html[data-lang="en"] .ar{display:none}
-.langbtn{position:fixed;inset-inline-end:14px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid rgba(143,178,247,.5);background:rgba(22,35,58,.95);color:var(--accent);font-family:inherit;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;line-height:1;box-shadow:0 10px 24px -12px rgba(0,0,0,.95);backdrop-filter:blur(10px);transition:opacity .16s ease,transform .16s ease}
 </style>
 <script id="langEarly">(function(){var l='en';try{l=(localStorage.getItem('satr:lang')==='ar')?'ar':'en'}catch(e){}var d=document.documentElement;d.setAttribute('data-lang',l);d.setAttribute('lang',l);d.setAttribute('dir',l==='ar'?'rtl':'ltr')})()</script>
 <link rel="stylesheet" href="theme.css">
@@ -84,7 +83,7 @@ html[data-lang="en"] .ar{display:none}
 <body>
 <div class="app">
   <div class="bar">
-    <a href="/" aria-label="رجوع"><span class="ar">&#8250;</span><span class="en">&#8249;</span></a>
+    <a href="/" aria-label="رجوع" data-al-ar="رجوع" data-al-en="Back"><span class="ar">&#8250;</span><span class="en">&#8249;</span></a>
     <span class="mark"><span class="ar">سطر</span><span class="en">Satr</span></span>
     <span class="ttl"><span class="ar">إدارة خدمات الضيافة الجوية</span><span class="en">Air hospitality services management</span></span>
   </div>
@@ -158,7 +157,7 @@ window.QUIZ = [{"w": 0, "q": "The airline industry is primarily concerned with t
     var ENAMES={1:'Introduction and the onboard product',2:'Stakeholders',3:'Roles and competitive advantage',4:'The flight catering system',5:'Catering specification and workshop',6:'Galley operations',7:'Menu planning',8:'Food safety',9:'Supply chains and logistics',10:'Cost and waste'};
 
     var TOTALP={1:3,2:3,3:3,4:3,5:3,6:3,7:3,8:3,9:2,10:2};
-    document.title='امتحان '+ar2(E)+' · المحاضرة '+ar2(W)+' | سطر';
+    if(window.SATR_SET_TITLE) window.SATR_SET_TITLE('امتحان '+ar2(E)+' · المحاضرة '+ar2(W)+' | سطر','Exam '+E+' · Lecture '+W+' | Satr');
     var h1=intro.querySelector('h1');
     if(h1) h1.innerHTML=dual('Exam '+E+' — '+(ENAMES[W]||''), 'امتحان '+ar2(E)+' — '+(NAMES[W]||''));
     var sb=intro.querySelector('.sub');
@@ -166,11 +165,11 @@ window.QUIZ = [{"w": 0, "q": "The airline industry is primarily concerned with t
     var lis=intro.querySelectorAll('li');
     if(lis.length>2 && lis[2].parentNode) lis[2].parentNode.removeChild(lis[2]);
   } else {
-    document.title='امتحان إدارة خدمات الضيافة الجوية | سطر';
+    if(window.SATR_SET_TITLE) window.SATR_SET_TITLE('امتحان إدارة خدمات الضيافة الجوية | سطر','Air hospitality services management exam | Satr');
     var h1b=intro.querySelector('h1');
-    if(h1b) h1b.textContent='امتحان إدارة خدمات الضيافة الجوية';
+    if(h1b) h1b.innerHTML=dual('Air hospitality services management exam', 'امتحان إدارة خدمات الضيافة الجوية');
     var sbb=intro.querySelector('.sub');
-    if(sbb) sbb.textContent=ar2(Q.length)+' سؤال · أسئلة الدكتور';
+    if(sbb) sbb.innerHTML=dual(Q.length+' questions · the doctor\u2019s own questions', ar2(Q.length)+' سؤال · أسئلة الدكتور');
     var lisb=intro.querySelectorAll('li');
     if(lisb.length>2 && lisb[2].parentNode) lisb[2].parentNode.removeChild(lisb[2]);
   }

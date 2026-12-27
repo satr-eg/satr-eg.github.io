@@ -15,7 +15,11 @@
     if (!b) return;
     b.innerHTML = current() === 'dark' ? SUN : MOON;
     if (b.classList.contains('inbar')) { var s2=b.querySelector('svg'); if (s2) { s2.style.width='16px'; s2.style.height='16px'; } }
-    b.setAttribute('aria-label', current() === 'dark' ? 'الوضع النهاري' : 'الوضع الليلي');
+    /* The label follows the page language, like every other control. */
+    var ar = (document.documentElement.getAttribute('data-lang') || 'ar') === 'ar';
+    var lbl = current() === 'dark' ? (ar ? 'الوضع النهاري' : 'Light mode') : (ar ? 'الوضع الليلي' : 'Dark mode');
+    b.setAttribute('aria-label', lbl);
+    b.setAttribute('title', lbl);
   }
   /* Sit just to the side of the translate button, at whatever height that
      button ends up (the exam page lifts it above its score bar). */
@@ -66,6 +70,7 @@
     paint();
     meta();
     place();
+    document.addEventListener('satr:lang', paint);
     [60, 300, 900, 1800].forEach(function (d) { setTimeout(place, d); });
     window.addEventListener('resize', place);
     window.addEventListener('orientationchange', place);
