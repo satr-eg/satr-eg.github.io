@@ -77,29 +77,29 @@ html[data-lang="ar"] .en{display:none}
 html[data-lang="en"] .ar{display:none}
 .langbtn{position:fixed;inset-inline-end:14px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid rgba(143,178,247,.5);background:rgba(22,35,58,.95);color:var(--accent);font-family:inherit;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;line-height:1;box-shadow:0 10px 24px -12px rgba(0,0,0,.95);backdrop-filter:blur(10px);transition:opacity .16s ease,transform .16s ease}
 </style>
-<script id="langEarly">try{document.documentElement.setAttribute('data-lang',(localStorage.getItem('satr:lang')==='ar')?'ar':'en')}catch(e){document.documentElement.setAttribute('data-lang','en')}</script>
+<script id="langEarly">(function(){var l='en';try{l=(localStorage.getItem('satr:lang')==='ar')?'ar':'en'}catch(e){}var d=document.documentElement;d.setAttribute('data-lang',l);d.setAttribute('lang',l);d.setAttribute('dir',l==='ar'?'rtl':'ltr')})()</script>
 <link rel="stylesheet" href="theme.css">
 <script id="themeEarly">(function(){var t="light";try{var v=localStorage.getItem("satr:theme");if(v==="light"||v==="dark"){t=v}else if(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}}catch(e){}document.documentElement.setAttribute("data-theme",t)})()</script>
 </head>
 <body>
 <div class="app">
   <div class="bar">
-    <a href="/" aria-label="رجوع">&#8249;</a>
+    <a href="/" aria-label="رجوع"><span class="ar">&#8250;</span><span class="en">&#8249;</span></a>
     <span class="mark">سطر</span>
     <span class="ttl">إدارة خدمات الضيافة الجوية</span>
   </div>
 
   <div class="pad" id="top">
     <div class="intro" id="intro">
-      <h1>امتحان إدارة خدمات الضيافة الجوية</h1>
-      <div class="sub">٧٠ سؤال اختيار من متعدد · أسئلة الدكتور نفسه</div>
+      <h1><span class="ar">امتحان إدارة خدمات الضيافة الجوية</span><span class="en">Air hospitality services management exam</span></h1>
+      <div class="sub"><span class="ar">٧٠ سؤال اختيار من متعدد · أسئلة الدكتور نفسه</span><span class="en">70 multiple-choice questions · the doctor's own questions</span></div>
       <ul>
-        <li>أربع اختيارات لكل سؤال، اختيار واحد صح.</li>
-        <li>الأسئلة والخيارات زي ما هي في ملف الدكتور، بالترتيب، من غير تغيير في الصياغة.</li>
-        <li>بعد التصحيح بيظهر تحت كل سؤال سطر شرح ليه الإجابة الصح صح، من مادة الدكتور.</li>
-        <li>جاوب كل الأسئلة وبعدين دوس «صحّح» عشان تشوف درجتك والأخطاء.</li>
+        <li><span class="ar">أربع اختيارات لكل سؤال، اختيار واحد صح.</span><span class="en">Four choices per question, one of them right.</span></li>
+        <li><span class="ar">الأسئلة والخيارات زي ما هي في ملف الدكتور، بالترتيب، من غير تغيير في الصياغة.</span><span class="en">Questions and options are exactly as in the doctor's file, in order, with no rewording.</span></li>
+        <li><span class="ar">بعد التصحيح بيظهر تحت كل سؤال سطر شرح ليه الإجابة الصح صح، من مادة الدكتور.</span><span class="en">After checking, a line under each question explains why the right answer is right, from the doctor's material.</span></li>
+        <li><span class="ar">جاوب كل الأسئلة وبعدين دوس «صحّح» عشان تشوف درجتك والأخطاء.</span><span class="en">Answer every question, then tap Check answers to see your grade and your mistakes.</span></li>
       </ul>
-      <button class="start" id="startBtn" type="button">ابدأ الامتحان</button>
+      <button class="start" id="startBtn" type="button"><span class="ar">ابدأ الامتحان</span><span class="en">Start the exam</span></button>
     </div>
   </div>
 
@@ -109,19 +109,19 @@ html[data-lang="en"] .ar{display:none}
 
   <div class="pad" id="resWrap" hidden></div>
 
-  <div class="foot">سطر · إدارة خدمات الضيافة الجوية</div>
+  <div class="foot"><span class="ar">سطر · إدارة خدمات الضيافة الجوية</span><span class="en">Satr · Air hospitality services management</span></div>
 </div>
 
 <div class="finish" id="finishBar" hidden>
   <div class="inner">
-    <div class="prog"><b id="pnum">٠</b> من <span id="ptot">٠</span></div>
-    <button class="fbtn" id="finishBtn" type="button">صحّح</button>
+    <div class="prog"><b id="pnum">٠</b><span class="ar"> من </span><span class="en"> of </span><span id="ptot">٠</span></div>
+    <button class="fbtn" id="finishBtn" type="button"><span class="ar">صحّح</span><span class="en">Check answers</span></button>
   </div>
 </div>
 <script>
 window.QUIZ = [{"w": 0, "q": "The airline industry is primarily concerned with the transportation of", "o": ["Goods through maritime ports", "Passengers and cargo by aircraft", "Passengers by rail and road", "Tourists within hotel facilities"], "a": 1, "ex": "الطيران نقل جوي: طيارات بتنقل ركاب وبضايع بين وجهات، قريبة أو متوسطة أو طويلة.", "e": 1, "c": 1}, {"w": 0, "q": "The global nature of the airline industry is most clearly reflected in its ability to", "o": ["Connect cities and countries worldwide", "Eliminate the need for airport facilities", "Provide identical fares on every route", "Operate only within national borders"], "a": 0, "ex": "عالمية الطيران معناها إنه بيربط مدن ودول حوالين العالم، مش سوق محلي.", "e": 1, "c": 1}, {"w": 0, "q": "High operating costs in airlines are strongly associated with expenditure on", "o": ["Fuel, maintenance, labour and airport fees", "Retail outlets and restaurant decoration", "Passenger souvenirs and destination tickets", "Hotel accommodation and tour guides"], "a": 0, "ex": "التكاليف العالية بتيجي من الوقود والصيانة والعمالة ورسوم المطارات والتأمين والتكنولوجيا.", "e": 1, "c": 1}, {"w": 0, "q": "A flight delay may have wider operational consequences because airline operations are", "o": ["Time-sensitive and linked to connecting flights", "Independent of airport schedules", "Based only on passenger preferences", "Limited to the aircraft cabin"], "a": 0, "ex": "جداول الرحلات محسوبة بالدقيقة، والتأخير بيأثر على ركاب كتير وعلى رحلات الربط.", "e": 1, "c": 1}, {"w": 0, "q": "The intangible nature of airline services makes the passenger experience an important part of the", "o": ["Aircraft structure", "Service product", "Fuel supply", "Airport runway"], "a": 1, "ex": "الخدمة غير مادية (intangible)، فتجربة الراكب نفسها هي جزء من المنتج اللي بيتباع.", "e": 1, "c": 1}, {"w": 0, "q": "A full-service airline commonly includes a broad range of services such as", "o": ["Checked baggage, meals and in-flight entertainment", "Only a basic fare with every service charged separately", "Aircraft hired for a single organized group", "Flights exclusively between small regional airports"], "a": 0, "ex": "شركة الخدمة الكاملة: درجات سفر، أمتعة، أكل وشرب، ترفيه، برامج ولاء، صالات مطار، ورحلات ربط.", "e": 1, "c": 1}, {"w": 0, "q": "The business model of a low-cost airline emphasizes", "o": ["Long-haul connections through airport lounges", "Exclusive private suites on all aircraft", "Extensive complimentary services in every fare", "Cost efficiency and high aircraft utilization"], "a": 3, "ex": "منخفض التكلفة قايم على كفاءة التكلفة وتبسيط العمليات والاستغلال العالي للطيارة، وأي خدمة زيادة بتتاخد بفلوس.", "e": 1, "c": 1}, {"w": 0, "q": "Regional airlines are particularly important for connecting", "o": ["Only major international capital cities", "Cruise ports with seaports", "Smaller cities with larger airports", "Hotels with nearby tourist attractions"], "a": 2, "ex": "الإقليمي بيربط مدن أصغر أو مطارات إقليمية بمطارات أكبر، على مسافات قصيرة.", "e": 1, "c": 1}, {"w": 0, "q": "A charter airline typically operates flights arranged for", "o": ["Daily public schedules on every route", "Only passengers travelling for business", "Airport employees and maintenance teams", "Specific groups, events or travel programmes"], "a": 3, "ex": "الشارتر بيتظبط لمجموعة أو منظمة أو برنامج سفر، مش جدول يومي مفتوح للجمهور.", "e": 1, "c": 1}, {"w": 0, "q": "The activity of inspecting, repairing and maintaining aircraft belongs to", "o": ["Airline catering", "Passenger services", "Commercial operations", "Aircraft maintenance"], "a": 3, "ex": "الصيانة هي الفحص والإصلاح والصيانة الوقائية اللي بتخلي الطيارة آمنة وجاهزة للتشغيل.", "e": 1, "c": 1}, {"w": 0, "q": "The stakeholder group that establishes aviation safety and licensing regulations is", "o": ["Frequent-flyer programme members", "Travel agencies", "Governments and aviation authorities", "Aircraft catering suppliers"], "a": 2, "ex": "الحكومات وسلطات الطيران هي اللي بتحط لوائح السلامة والأمن والترخيص وحماية المستهلك.", "e": 1, "c": 1}, {"w": 0, "q": "Digital boarding passes and biometric identification are examples of", "o": ["Contactless services", "Cabin catering", "Aircraft maintenance", "Charter operations"], "a": 0, "ex": "بوردنج رقمي وتعرف بالبصمة = خدمات لاتلامسية.", "e": 1, "c": 1}, {"w": 0, "q": "The use of fuel-efficient practices and sustainable aviation fuels reflects the airline trend toward", "o": ["Regional scheduling", "Service standardization", "Sustainability", "Passenger profiling"], "a": 2, "ex": "كفاءة الوقود والوقود المستدام وتقليل الهدر = الاستدامة.", "e": 1, "c": 1}, {"w": 0, "q": "The commercial operations function is mainly associated with", "o": ["Emergency evacuation and cabin safety", "Navigation and aircraft dispatch", "Pricing, marketing, sales and revenue management", "Food preparation and galley loading"], "a": 2, "ex": "العمليات التجارية: تسعير وتسويق وبيع وتوزيع وإدارة إيرادات.", "e": 1, "c": 1}, {"w": 0, "q": "Airports are key stakeholders because they provide", "o": ["All cabin crew training and airline menus", "Infrastructure for aircraft operations and passenger processing", "Passenger travel insurance and hotel rooms", "Aircraft engines and flight navigation systems"], "a": 1, "ex": "المطارات بتوفر البنية التحتية والتسهيلات اللازمة لتشغيل الطيارات وخدمة الركاب.", "e": 1, "c": 1}, {"w": 0, "q": "A pre-flight briefing is conducted mainly to ensure that cabin crew understand their", "o": ["Responsibilities, safety procedures and service requirements", "Aircraft manufacturing specifications", "Passenger ticket prices and sales targets", "Personal travel preferences and annual leave"], "a": 0, "ex": "البريفنج قبل الرحلة بيتأكد إن كل الطاقم فاهم مسؤولياته وإجراءات السلامة ومتطلبات الخدمة.", "e": 1, "c": 1}, {"w": 0, "q": "Reviewing emergency exits, safety equipment and evacuation procedures is part of the briefing's", "o": ["Safety procedures", "Catering logistics", "Passenger profiling", "Service flow"], "a": 0, "ex": "مراجعة المخارج ومعدات السلامة والإخلاء هي جزء السلامة في البريفنج.", "e": 1, "c": 1}, {"w": 0, "q": "The service-flow discussion during a pre-flight briefing covers", "o": ["Boarding, welcome, meal service and landing procedures", "Aircraft engine inspection and fuel loading", "Ticket pricing and destination marketing", "Crew recruitment and payroll procedures"], "a": 0, "ex": "تسلسل الخدمة بيغطي الصعود والترحيب وخدمة الأكل والشرب وتجهيز الكابينة والهبوط.", "e": 1, "c": 1}, {"w": 0, "q": "Assigning specific duties and positions to each cabin crew member supports", "o": ["Aircraft manufacturing quality", "Coordinated team performance", "Airport retail management", "Individual passenger profiling"], "a": 1, "ex": "توزيع مهام ومواقع محددة على كل فرد بيخلي الطاقم يشتغل فريق واحد منسق، وده هدف البريفنج الأساسي.", "e": 1, "c": 1}, {"w": 0, "q": "Catering logistics involves coordinating the delivery of", "o": ["Aircraft spare parts to maintenance hangars", "Ticket documents to travel agencies", "Passenger luggage to hotel rooms", "Food, beverages and service supplies to the aircraft"], "a": 3, "ex": "لوجستيات التموين = تنسيق توصيل الأكل والشرب ومستلزمات الخدمة للطيارة.", "e": 1, "c": 1}, {"w": 0, "q": "During galley loading, special meals should be", "o": ["Mixed with standard meals", "Separated and clearly identified", "Placed in unsecured locations", "Stored with cleaning chemicals"], "a": 1, "ex": "الوجبات الخاصة بتتفصل وتتعلّم بوضوح وقت التحميل، عشان تتحمي وتوصل لصاحبها.", "e": 1, "c": 1}, {"w": 0, "q": "The galley is the aircraft area used to", "o": ["Process passenger immigration documents", "Store and prepare food, beverages and service equipment", "Repair aircraft navigation systems", "Store checked baggage during the flight"], "a": 1, "ex": "الجالي هو مكان تخزين وتحضير الأكل والشرب ومعدات الخدمة في الطيارة.", "e": 1, "c": 1}, {"w": 0, "q": "An inventory check before take-off is intended to verify the availability of", "o": ["Aircraft insurance documents", "Airport runway lighting", "Required supplies and service items", "Passenger passport validity"], "a": 2, "ex": "الجرد قبل الإقلاع بيتأكد إن المستلزمات المطلوبة كلها موجودة: وجبات، مشروبات، أكواب، شوك، مناديل، بطاطين.", "e": 1, "c": 1}, {"w": 0, "q": "Passenger profiling before departure helps cabin crew identify", "o": ["Passengers responsible for aircraft maintenance", "Passengers eligible to operate the aircraft", "Passengers who should receive a different ticket price", "Passengers who may need special attention or assistance"], "a": 3, "ex": "بروفايل الركاب بيحدد اللي ممكن يحتاجوا اهتمام أو مساعدة خاصة أثناء الرحلة.", "e": 1, "c": 1}, {"w": 0, "q": "A passenger with reduced mobility may require assistance with", "o": ["Selecting the airline's annual budget", "Loading aircraft fuel", "Approving the flight route", "Boarding, disembarkation and reaching a seat"], "a": 3, "ex": "محدود الحركة محتاج مساعدة في الصعود والنزول والوصول للكرسي واستخدام أجهزة الحركة.", "e": 1, "c": 1}, {"w": 0, "q": "Economy Class cabin operations require a balance among efficiency, safety, service quality and", "o": ["Passenger comfort", "Private butler service", "Individual ground transport", "Exclusive dining suites"], "a": 0, "ex": "الاقتصاد أعلى كثافة، فمحتاج توازن بين الكفاءة والسرعة والسلامة والتوحيد وراحة الراكب وجودة الخدمة.", "e": 1, "c": 1}, {"w": 0, "q": "Operational efficiency in cabin service refers to achieving service objectives through effective use of", "o": ["Airport retail and parking facilities", "Only the aircraft's seating capacity", "Passenger loyalty points and ticket prices", "Time, staff, equipment, supplies and cabin space"], "a": 3, "ex": "الكفاءة التشغيلية = تحقيق أهداف الخدمة باستخدام أمثل للوقت والعاملين والمعدات ومستلزمات الأكل والشرب ومساحة الكابينة.", "e": 1, "c": 1}, {"w": 0, "q": "Dividing the aircraft cabin into service zones is an example of", "o": ["A commercial pricing method", "A luxury passenger amenity", "An efficient cabin-service practice", "A food-safety corrective action"], "a": 2, "ex": "تقسيم الكابينة لمناطق خدمة من ممارسات الكفاءة اللي بتقلل الحركة والتأخير.", "e": 1, "c": 1}, {"w": 0, "q": "Service speed is particularly important in Economy Class because", "o": ["Each passenger receives a dedicated butler", "Cabin crew provide service to one passenger only", "Many passengers must be served within a limited period", "Passengers select individual dishes at any time"], "a": 2, "ex": "سرعة الخدمة مهمة لأن عدد كبير من الركاب لازم يتخدم في وقت محدود.", "e": 1, "c": 1}, {"w": 0, "q": "The number of cabin crew can influence service speed by affecting", "o": ["The capacity to serve passengers efficiently", "The airport's baggage belt capacity", "The airline's fuel purchase price", "The aircraft's maximum flight range"], "a": 0, "ex": "عدد الطاقم من عوامل سرعة الخدمة، لأنه بيحدد القدرة على خدمة الركاب بكفاءة.", "e": 1, "c": 1}, {"w": 0, "q": "Service standardization means delivering services according to", "o": ["Each crew member's personal preference", "Unrecorded passenger requests only", "Established procedures and quality standards", "Different rules on every service trolley"], "a": 2, "ex": "التوحيد = خدمة حسب إجراءات وسياسات ومعايير جودة معتمدة، مش حسب مزاج كل فرد.", "e": 1, "c": 1}, {"w": 0, "q": "One operational benefit of service standardization is", "o": ["Greater consistency and fewer errors", "Reduced coordination among employees", "Removal of all passenger service procedures", "Higher variation between crew members"], "a": 0, "ex": "التوحيد بيقلل الأخطاء ويثبّت مستوى الخدمة ويحسّن تنسيق الطاقم.", "e": 1, "c": 1}, {"w": 0, "q": "The service trolley is primarily used to transport and distribute", "o": ["Passenger passports and visas", "Aircraft tools and engine components", "Meals, beverages and passenger service items", "Emergency exits and safety signs"], "a": 2, "ex": "عربية الخدمة بتنقل وتوزع الوجبات والمشروبات ومستلزمات الركاب.", "e": 1, "c": 1}, {"w": 0, "q": "The typical Economy Class meal-service sequence places beverage service after", "o": ["Meal distribution", "Waste management", "Pre-flight inventory approval", "Cabin disembarkation"], "a": 0, "ex": "الترتيب عند الدكتور: تحضير ← عربية ← تحديد الراكب ← توزيع الوجبات ← خدمة المشروبات ← جمع ← مخلفات.", "e": 1, "c": 1}, {"w": 0, "q": "Food packaging, paper cups and food leftovers are examples of", "o": ["Passenger comfort amenities", "Common cabin waste", "Critical control limits", "Galley inventory records"], "a": 1, "ex": "تغليف الأكل وعلب البلاستيك والأكواب الورقية والمناديل والإزازات وبواقي الأكل = مخلفات الكابينة الشائعة.", "e": 1, "c": 1}, {"w": 0, "q": "Business Class passengers generally expect a higher level of comfort and", "o": ["Basic amenities only", "Standardized service with fewer choices", "Self-service without crew assistance", "Personalization and service quality"], "a": 3, "ex": "راكب رجال الأعمال بيتوقع راحة أعلى وتخصيص وجودة خدمة أعلى من الاقتصاد.", "e": 1, "c": 1}, {"w": 0, "q": "À la carte dining is characterized by offering passengers", "o": ["A selection of individual dishes from a menu", "One identical meal for every passenger", "Meals selected by cabin crew without a menu", "Only pre-packed snacks and drinks"], "a": 0, "ex": "آ لا كارت = منيو فيه أطباق فردية الراكب يختار منها، مش وجبة واحدة موحدة للكل.", "e": 1, "c": 1}, {"w": 0, "q": "An important element of À la carte service is", "o": ["Avoiding discussion of menu ingredients", "Presenting meals attractively with suitable tableware", "Serving every dish at one fixed temperature", "Ignoring passengers' dietary requirements"], "a": 1, "ex": "من خصائص الآ لا كارت تقديم الأكل بشكل جذاب بأدوات مائدة مناسبة.", "e": 1, "c": 1}, {"w": 0, "q": "Wine pairing refers to the practice of", "o": ["Matching wine labels with cabin seat numbers", "Mixing different wines into one beverage", "Selecting wine that complements a food dish", "Serving wine before checking passenger preference"], "a": 2, "ex": "الواين بيرنج اختيار نبيت يكمّل طبق معين.", "e": 1, "c": 1}, {"w": 0, "q": "Turndown service is designed to prepare the passenger's area for", "o": ["Immigration inspection", "Emergency evacuation", "Rest and sleep", "Meal collection"], "a": 2, "ex": "الترن داون بتجهز مكان الراكب للراحة والنوم: تحويل الكرسي لسرير، مخدة وبطانية، وأمينيتي كيت.", "e": 1, "c": 1}, {"w": 0, "q": "Addressing a passenger by name and anticipating individual needs are practices associated with", "o": ["Cabin waste collection", "Inventory checking", "Personalized passenger interaction", "Service trolley deployment"], "a": 2, "ex": "النداء بالاسم واستباق الاحتياجات = تعامل شخصي مع الراكب.", "e": 1, "c": 1}, {"w": 0, "q": "The relationship-management sequence in the material begins with observing the passenger and then", "o": ["Completing the flight report", "Identifying needs", "Collecting waste", "Securing the galley"], "a": 1, "ex": "ترتيب إدارة العلاقة: ملاحظة ← تحديد احتياجات ← تخصيص الخدمة ← متابعة ← تأكيد الرضا.", "e": 1, "c": 1}, {"w": 0, "q": "Business Class amenities should be available, clean, complete and", "o": ["Distributed without replenishment", "Properly presented", "Used only by cabin crew", "Stored without inspection"], "a": 1, "ex": "الأمينيتيز لازم تكون متوفرة ونظيفة وكاملة ومعروضة بشكل لائق، وبتتزود تاني عند الحاجة.", "e": 1, "c": 1}, {"w": 0, "q": "A cabin crew member explaining seat controls is performing a responsibility related to", "o": ["Airline commercial pricing", "Aircraft maintenance engineering", "Business Class seat management", "Airport baggage handling"], "a": 2, "ex": "شرح وظائف الكرسي ومساعدة الراكب في تعديله من مسؤوليات الطاقم في إدارة كراسي رجال الأعمال.", "e": 1, "c": 1}, {"w": 0, "q": "Movies, games, music and flight information are examples of", "o": ["HACCP monitoring records", "In-Flight Entertainment content", "Catering inventory", "Passenger profiling categories"], "a": 1, "ex": "أفلام وبرامج وموسيقى وألعاب ومعلومات الرحلة = محتوى الترفيه الجوي.", "e": 1, "c": 1}, {"w": 0, "q": "Luxury aviation focuses on creating a travel experience that is", "o": ["Limited to expensive meals", "Focused only on aircraft speed", "Exceptional, personalized and exclusive", "Identical to basic economy service"], "a": 2, "ex": "الفخامة تجربة استثنائية ومخصصة وحصرية، مش كراسي غالية وأكل فاخر وبس.", "e": 1, "c": 1}, {"w": 0, "q": "Private aviation provides passengers with greater flexibility, privacy and", "o": ["Customized travel arrangements", "Fixed group-tour schedules", "Mandatory shared seating", "Standard public ticketing only"], "a": 0, "ex": "الطيران الخاص بيدي مرونة وخصوصية وترتيبات سفر على مقاس الراكب.", "e": 1, "c": 1}, {"w": 0, "q": "A private suite is designed primarily to provide", "o": ["Storage for catering supplies", "A work area for ground handlers", "Privacy and comfort during flight", "Additional space for checked baggage"], "a": 2, "ex": "السويت مساحة مقفولة أو نص مقفولة، هدفها أقصى خصوصية وراحة أثناء الرحلة.", "e": 1, "c": 1}, {"w": 0, "q": "A fully flat bed, personal lighting and temperature controls are features of", "o": ["Economy service trolleys", "Private suites", "Charter flight manifests", "Airport lounges only"], "a": 1, "ex": "سرير فلات وإضاءة وتحكم في الحرارة وخاصية الترفيه من خصائص السويت الخاص.", "e": 1, "c": 1}, {"w": 0, "q": "Butler service is distinguished by a dedicated professional who", "o": ["Anticipates and responds to individual passenger needs", "Provides the same service without passenger interaction", "Handles aircraft navigation and dispatch", "Checks only the number of meals loaded"], "a": 0, "ex": "البتلر شخص مخصص بيستبق احتياجات الراكب ويستجيب ليها طول الرحلة.", "e": 1, "c": 1}, {"w": 0, "q": "Customized menus may reflect passengers' dietary requirements, cultural backgrounds and", "o": ["Crew scheduling preferences", "Airport security codes", "Aircraft registration numbers", "Culinary expectations"], "a": 3, "ex": "المنيو المخصص بيراعي الاحتياجات الغذائية والخلفية الثقافية والتوقعات الذوقية للراكب.", "e": 1, "c": 1}, {"w": 0, "q": "VIP protocol refers to professional procedures and arrangements for handling", "o": ["All catering suppliers at the airport", "Aircraft maintenance contractors", "Passengers purchasing low-cost tickets", "Very Important Persons during air travel"], "a": 3, "ex": "بروتوكول VIP = إجراءات وإتيكيت وترتيبات خاصة للتعامل مع الشخصيات المهمة في السفر الجوي.", "e": 1, "c": 1}, {"w": 0, "q": "Reviewing a VIP passenger's profile and confirming special requests before arrival are part of", "o": ["Waste management", "Pre-arrival preparation", "Meal-tray collection", "Post-flight aircraft maintenance"], "a": 1, "ex": "مراجعة بروفايل الراكب وتأكيد الطلبات الخاصة من خطوات التحضير قبل الوصول.", "e": 1, "c": 1}, {"w": 0, "q": "Avoiding unnecessary personal questions when welcoming a VIP passenger demonstrates", "o": ["Professional discretion", "Operational scheduling", "Inventory control", "Service standardization"], "a": 0, "ex": "تجنب الأسئلة الشخصية غير الضرورية في الترحيب = تحفظ وإتيكيت مهني.", "e": 1, "c": 1}, {"w": 0, "q": "Coordination with airport VIP lounges, FBOs, security personnel and transport providers supports", "o": ["Economy Class trolley service", "Integrated VIP service delivery", "HACCP record keeping", "Aircraft fuel efficiency"], "a": 1, "ex": "التنسيق مع صالات VIP والـFBOs والأمن والمواصلات بيدعم تقديم خدمة VIP متكاملة.", "e": 1, "c": 1}, {"w": 0, "q": "HACCP stands for", "o": ["Hospitality Assessment and Catering Control Process", "Health Analysis and Customer Care Policy", "Hazard Administration and Cabin Cleaning Programme", "Hazard Analysis and Critical Control Point"], "a": 3, "ex": "HACCP معناها تحليل المخاطر ونقاط التحكم الحرجة، والاسم ده هو نفسه الاختيار الصح.", "e": 1, "c": 1}, {"w": 0, "q": "The HACCP system is designed to control physical, chemical and", "o": ["Operational delays", "Passenger complaints", "Financial contamination", "Biological contamination"], "a": 3, "ex": "النظام بيمسك التلوث الفيزيائي والكيميائي والبيولوجي في كل مراحل تداول الأكل.", "e": 1, "c": 1}, {"w": 0, "q": "The first principle of HACCP requires food operators to", "o": ["Conduct a hazard analysis", "Keep accurate records", "Determine corrective actions", "Establish verification procedures"], "a": 0, "ex": "المبدأ الأول: تحليل المخاطر في كل مرحلة من الاستلام والتخزين والتحضير والطبخ لحد التقديم.", "e": 1, "c": 1}, {"w": 0, "q": "A Critical Control Point is a stage where control can prevent, eliminate or", "o": ["Shorten the aircraft turnaround time", "Improve the appearance of service equipment", "Increase the number of meals prepared", "Reduce a food-safety hazard to an acceptable level"], "a": 3, "ex": "نقطة التحكم الحرجة خطوة نقدر عندها نمنع الخطر أو نشيله أو نقلله لمستوى مقبول.", "e": 1, "c": 1}, {"w": 0, "q": "A critical limit is the maximum or minimum value used to control a hazard at a", "o": ["Passenger service zone", "Critical Control Point", "Galley loading station", "Cabin crew briefing"], "a": 1, "ex": "الحد الحرج أقصى أو أدنى قيمة للخطر عند نقطة التحكم الحرجة، زي حرارة الفرخة الداخلية اللي لازم توصلها.", "e": 1, "c": 1}, {"w": 0, "q": "Using a sanitized thermometer to check the internal temperature of cooked chicken is an example of", "o": ["Service standardization", "Passenger profiling", "Corrective action documentation", "Monitoring procedures"], "a": 3, "ex": "قياس حرارة الفرخة بميزان معقم من إجراءات المراقبة عند نقطة التحكم الحرجة (المبدأ الرابع).", "e": 1, "c": 1}, {"w": 0, "q": "When monitoring shows that a critical limit has not been met, the situation is called a", "o": ["Passenger request", "Service recovery", "Deviation", "Verification"], "a": 2, "ex": "عدم تحقق الحد الحرج وقت المراقبة اسمه انحراف (deviation).", "e": 1, "c": 1}, {"w": 0, "q": "Corrective actions under HACCP should include identifying the cause, correcting the problem where possible and", "o": ["Revising the flight route", "Documenting the deviation", "Replacing the cabin crew", "Changing the passenger manifest"], "a": 1, "ex": "الإجراء التصحيحي: تحديد سبب الانحراف، إصلاح المشكلة لو ممكن، وتوثيق الانحراف.", "e": 1, "c": 1}, {"w": 0, "q": "Periodic review of records and charts to determine whether the HACCP plan works effectively is part of", "o": ["Galley loading", "Verification", "Passenger profiling", "Meal distribution"], "a": 1, "ex": "المبدأ السادس: مراجعة السجلات والمخططات دوريًا للتأكد إن نظام HACCP شغال بفاعلية.", "e": 1, "c": 1}, {"w": 0, "q": "The FSMS principles listed in the material include interactive communication, system management and", "o": ["Private suite management", "Revenue management", "Prerequisite programmes", "Passenger entertainment"], "a": 2, "ex": "مبادئ FSMS عند الدكتور: تواصل تفاعلي، إدارة نظام، وبرامج مسبقة (prerequisite programmes).", "e": 1, "c": 1}, {"w": 0, "q": "International standards for in-flight services are intended to ensure services are safe, hygienic, reliable and", "o": ["High-quality", "Identical across all airlines", "Entirely automated", "Luxury-priced"], "a": 0, "ex": "المعايير الدولية هدفها خدمات آمنة وصحية وموثوقة وعالية الجودة.", "e": 1, "c": 1}, {"w": 0, "q": "Key Performance Indicators are measurable values used to evaluate the effectiveness, efficiency and", "o": ["Airport retail revenue", "Quality of in-flight services", "Passenger nationality distribution", "Aircraft paint condition"], "a": 1, "ex": "مؤشرات الأداء KPIs قيم قابلة للقياس لتقييم فعالية وكفاءة وجودة خدمات الرحلة.", "e": 1, "c": 1}, {"w": 0, "q": "The Passenger Satisfaction Rate may reflect cabin crew service, food quality, seat comfort, cleanliness and", "o": ["Airport runway length", "Crew annual leave", "Aircraft fuel consumption", "Entertainment systems"], "a": 3, "ex": "رضا الركاب بيغطي جودة خدمة الطاقم والأكل وراحة الكرسي ونظافة الكابينة وأنظمة الترفيه.", "e": 1, "c": 1}, {"w": 0, "q": "The Cabin Cleanliness Score evaluates areas such as seats, lavatories, galley and", "o": ["Aircraft engines", "Ticket counters", "Flight routes", "Tray tables"], "a": 3, "ex": "درجة النظافة بتقيس الكراسي والحمامات والجالي وطاولات الطعام والتخلص من المخلفات.", "e": 1, "c": 1}, {"w": 0, "q": "The percentage of correctly delivered meals is an example of measuring", "o": ["Crew personal appearance", "Cabin cleanliness score", "Passenger satisfaction rate", "Meal service accuracy"], "a": 3, "ex": "نسبة الوجبات اللي اتقدمت صح بتقيس دقة خدمة الوجبات (meal service accuracy).", "e": 1, "c": 1}];
 </script>
-<button class="langbtn" id="langBtn" type="button" aria-label="الترجمة">EN</button>
+<button class="langbtn" id="langBtn" type="button" aria-label="حوّل الصفحة للعربي">عربي</button>
 <script>
 (function(){
   var ALL = window.QUIZ || [];
@@ -144,25 +144,25 @@ window.QUIZ = [{"w": 0, "q": "The airline industry is primarily concerned with t
   var finishBtn = document.getElementById('finishBtn');
   var intro = document.getElementById('intro');
   var langBtn = document.getElementById('langBtn');
-  var LANG = 'en';
-  try{ if(localStorage.getItem('satr:lang') === 'ar') LANG = 'ar'; }catch(e){}
   /* Both languages are printed into the card once; the toggle only flips a
      class on <html>, so nothing is rebuilt on a tap. */
   function dual(en, ar){ return '<span class="en">' + esc(en) + '</span><span class="ar">' + esc(ar || en) + '</span>'; }
   function qhtml(item){ return dual(item.q, item.qa); }
   function ohtml(item, j){ return dual(item.o[j], item.oa && item.oa[j]); }
   var pt0=document.getElementById('ptot');
-  if(pt0) pt0.textContent=ar2(Q.length);
+  if(pt0) pt0.innerHTML=dual(String(Q.length), ar2(Q.length));
   var back=document.querySelector('.bar a');
   if(back) back.href='/#hospitality';
   if(W){
     var NAMES={1:'المقدمة والمنتج الجوي',2:'أصحاب المصلحة',3:'الأدوار والميزة التنافسية',4:'نظام التموين الجوي',5:'مواصفات التموين والورشة',6:'عمليات الجالي',7:'تخطيط المنيو',8:'سلامة الغذاء',9:'سلاسل الإمداد واللوجستيات',10:'التكلفة والهدر'};
+    var ENAMES={1:'Introduction and the onboard product',2:'Stakeholders',3:'Roles and competitive advantage',4:'The flight catering system',5:'Catering specification and workshop',6:'Galley operations',7:'Menu planning',8:'Food safety',9:'Supply chains and logistics',10:'Cost and waste'};
+
     var TOTALP={1:3,2:3,3:3,4:3,5:3,6:3,7:3,8:3,9:2,10:2};
     document.title='امتحان '+ar2(E)+' · المحاضرة '+ar2(W)+' | سطر';
     var h1=intro.querySelector('h1');
-    if(h1) h1.textContent='امتحان '+ar2(E)+' — '+(NAMES[W]||'');
+    if(h1) h1.innerHTML=dual('Exam '+E+' — '+(ENAMES[W]||''), 'امتحان '+ar2(E)+' — '+(NAMES[W]||''));
     var sb=intro.querySelector('.sub');
-    if(sb) sb.textContent=ar2(Q.length)+' أسئلة · المحاضرة '+ar2(W)+' من ١٠ · امتحان '+ar2(E)+' من '+ar2(TOTALP[W]||1);
+    if(sb) sb.innerHTML=dual(Q.length+' questions · Lecture '+W+' of 10 · Exam '+E+' of '+(TOTALP[W]||1), ar2(Q.length)+' أسئلة · المحاضرة '+ar2(W)+' من ١٠ · امتحان '+ar2(E)+' من '+ar2(TOTALP[W]||1));
     var lis=intro.querySelectorAll('li');
     if(lis.length>2 && lis[2].parentNode) lis[2].parentNode.removeChild(lis[2]);
   } else {
@@ -187,10 +187,10 @@ window.QUIZ = [{"w": 0, "q": "The airline industry is primarily concerned with t
     Q.forEach(function(item, i){
       if(item.w && item.w !== lastWeek){
         lastWeek = item.w;
-        html += '<div class="wkhead">المحاضرة ' + ar(item.w) + '<span>أسبوع ' + ar(item.w) + '</span></div>';
+        html += '<div class="wkhead">' + dual('Lecture ' + item.w, 'المحاضرة ' + ar(item.w)) + '<span>' + dual('Week ' + item.w, 'أسبوع ' + ar(item.w)) + '</span></div>';
       }
       html += '<div class="q" id="q' + i + '">';
-      html += '<div class="qn">سؤال ' + ar(i + 1) + '</div>';
+      html += '<div class="qn">' + dual('Question ' + (i + 1), 'سؤال ' + ar(i + 1)) + '</div>';
       html += '<div class="qt">' + qhtml(item) + '</div>';
       html += '<div class="opts">';
       item.o.forEach(function(opt, j){
@@ -214,7 +214,7 @@ window.QUIZ = [{"w": 0, "q": "The airline industry is primarily concerned with t
 
   function answered(){ return picked.filter(function(p){ return p > -1; }).length; }
   function updateProg(){
-    pnum.textContent = ar(answered());
+    pnum.innerHTML = dual(String(answered()), ar(answered()));
     finishBtn.disabled = answered() === 0;
   }
 
@@ -232,36 +232,37 @@ window.QUIZ = [{"w": 0, "q": "The airline industry is primarily concerned with t
         if(oi === picked[i] && picked[i] !== item.a) o.classList.add('wrong');
       });
       var ex = document.getElementById('ex' + i);
-      if(item.ex){ ex.hidden = false; ex.innerHTML = '<b>الإجابة: ' + 'ABCD'[item.a] + '</b> · ' + esc(item.ex); }
+      if(item.ex){ ex.hidden = false; ex.innerHTML = '<b>' + dual('Answer: ', 'الإجابة: ') + 'ABCD'[item.a] + '</b> · ' + esc(item.ex); }
       if(picked[i] === item.a){ right++; } else if(picked[i] > -1){ wrongList.push(i); }
     });
     var pct = Math.round(right / Q.length * 100);
-    var msg = pct >= 85 ? 'ممتاز، انت جاهز.' : pct >= 70 ? 'كويس، راجع الأخطاء وتبقى جاهز.' : pct >= 50 ? 'محتاج مراجعة للأخطاء قبل الامتحان.' : 'راجع الملخص تاني وبعدها عيد الامتحان.';
+    var msgAr = pct >= 85 ? 'ممتاز، انت جاهز.' : pct >= 70 ? 'كويس، راجع الأخطاء وتبقى جاهز.' : pct >= 50 ? 'محتاج مراجعة للأخطاء قبل الامتحان.' : 'راجع الملخص تاني وبعدها عيد الامتحان.';
+    var msgEn = pct >= 85 ? 'Excellent, you are ready.' : pct >= 70 ? 'Good, go over the mistakes and you are ready.' : pct >= 50 ? 'You need to go over the mistakes before the exam.' : 'Go through the summary again, then take the exam again.';
     var h = '';
-    h += '<div class="score"><div class="pct" dir="ltr">' + ar(pct) + '%</div><div class="of">' + ar(right) + ' صح من ' + ar(Q.length) + '</div>';
-    h += '<div class="msg">' + msg + '</div>';
-    h += '<div class="row2"><div><b style="color:var(--ok)">' + ar(right) + '</b><span>صح</span></div><div><b style="color:var(--bad)">' + ar(wrongList.length) + '</b><span>غلط</span></div><div><b>' + ar(Q.length - answered()) + '</b><span>متروك</span></div></div>';
-    h += '<div class="of" style="opacity:.72;font-size:12px">محاولتك الأخيرة محفوظة على جهازك</div>';
-    h += '<button class="start" id="againBtn" type="button" data-again="1">امتحان جديد</button></div>';
-    h += '<div class="sech">كل الأسئلة · ' + ar(Q.length) + '</div>';
+    h += '<div class="score"><div class="pct" dir="ltr">' + dual(pct + '%', ar(pct) + '%') + '</div><div class="of">' + dual(right + ' right of ' + Q.length, ar(right) + ' صح من ' + ar(Q.length)) + '</div>';
+    h += '<div class="msg">' + dual(msgEn, msgAr) + '</div>';
+    h += '<div class="row2"><div><b style="color:var(--ok)">' + dual(String(right), ar(right)) + '</b><span>' + dual('right', 'صح') + '</span></div><div><b style="color:var(--bad)">' + dual(String(wrongList.length), ar(wrongList.length)) + '</b><span>' + dual('wrong', 'غلط') + '</span></div><div><b>' + dual(String(Q.length - answered()), ar(Q.length - answered())) + '</b><span>' + dual('skipped', 'متروك') + '</span></div></div>';
+    h += '<div class="of" style="opacity:.72;font-size:12px">' + dual('Your last attempt is saved on your device', 'محاولتك الأخيرة محفوظة على جهازك') + '</div>';
+    h += '<button class="start" id="againBtn" type="button" data-again="1">' + dual('New exam', 'امتحان جديد') + '</button></div>';
+    h += '<div class="sech">' + dual('All questions · ' + Q.length, 'كل الأسئلة · ' + ar(Q.length)) + '</div>';
     Q.forEach(function(item, i){
       var mine = picked[i], ok = mine === item.a;
-      h += '<div class="q"><div class="qn">سؤال ' + ar(i + 1) + (item.w ? ' · محاضرة ' + ar(item.w) : '') + '</div>';
+      h += '<div class="q"><div class="qn">' + dual('Question ' + (i + 1) + (item.w ? ' · Lecture ' + item.w : ''), 'سؤال ' + ar(i + 1) + (item.w ? ' · محاضرة ' + ar(item.w) : '')) + '</div>';
       h += '<div class="qt">' + qhtml(item) + '</div>';
       h += '<div class="opts">';
       if(mine > -1){
         h += '<button class="opt ' + (ok ? 'right' : 'wrong') + '" type="button" disabled><span class="k">' + (ok ? '✓' : '✕') + '</span><span>' + ohtml(item, mine) + '</span></button>';
       } else {
-        h += '<button class="opt wrong" type="button" disabled><span class="k">✕</span><span>متروك</span></button>';
+        h += '<button class="opt wrong" type="button" disabled><span class="k">✕</span><span>' + dual('Skipped', 'متروك') + '</span></button>';
       }
       if(!ok){
         h += '<button class="opt right" type="button" disabled><span class="k">✓</span><span>' + ohtml(item, item.a) + '</span></button>';
       }
       h += '</div>';
-      if(item.ex){ h += '<div class="ex"><b>الإجابة: ' + 'ABCD'[item.a] + '</b> · ' + esc(item.ex) + '</div>'; }
+      if(item.ex){ h += '<div class="ex"><b>' + dual('Answer: ', 'الإجابة: ') + 'ABCD'[item.a] + '</b> · ' + esc(item.ex) + '</div>'; }
       h += '</div>';
     });
-    h += '<button class="start" type="button" data-again="1" style="margin-top:14px">امتحان جديد</button>';
+    h += '<button class="start" type="button" data-again="1" style="margin-top:14px">' + dual('New exam', 'امتحان جديد') + '</button>';
     resWrap.innerHTML = h;
     resWrap.hidden = false;
     finishBar.hidden = true;
@@ -295,32 +296,16 @@ window.QUIZ = [{"w": 0, "q": "The airline industry is primarily concerned with t
     var left = Q.length - answered();
     if(left > 0 && !confirmStage){
       confirmStage = true;
-      finishBtn.textContent = 'فاضل ' + ar(left) + ' — اضغط تاني للتصحيح';
+      finishBtn.innerHTML = dual(left + ' left — tap again to check', 'فاضل ' + ar(left) + ' — اضغط تاني للتصحيح');
       setTimeout(function(){
-        if(!graded){ confirmStage = false; finishBtn.textContent = 'صحّح'; }
+        if(!graded){ confirmStage = false; finishBtn.innerHTML = dual('Check answers', 'صحّح'); }
       }, 6000);
       return;
     }
     grade();
   });
 
-  pnum.textContent = ar(0);
-  function syncLangBtn(){
-    document.documentElement.setAttribute('data-lang', LANG);
-    document.documentElement.setAttribute('lang', LANG);
-    if(langBtn){ langBtn.textContent = (LANG === 'en') ? 'EN' : 'عربي'; langBtn.style.fontSize = (LANG === 'en') ? '12px' : '10px'; }
-  }
-  syncLangBtn();
-  /* The floating translate button steps aside while the page moves. */
-  if(langBtn){ var hideT=null; window.addEventListener('scroll', function(){
-    langBtn.style.opacity='0'; langBtn.style.pointerEvents='none'; langBtn.style.transform='translateY(6px)';
-    clearTimeout(hideT); hideT=setTimeout(function(){ langBtn.style.opacity=''; langBtn.style.pointerEvents=''; langBtn.style.transform=''; },340);
-  }, {passive:true}); }
-  if(langBtn) langBtn.addEventListener('click', function(){
-    LANG = (LANG === 'en') ? 'ar' : 'en';
-    syncLangBtn();                                 /* label and class flip in this frame */
-    try{ localStorage.setItem('satr:lang', LANG); }catch(e){}
-  });
+  pnum.innerHTML = dual('0', ar(0));
   var savedAttempt = loadAttempt();
   if(savedAttempt){
     picked = savedAttempt.p.slice();
@@ -332,6 +317,8 @@ window.QUIZ = [{"w": 0, "q": "The airline industry is primarily concerned with t
 })();
 </script>
 <script data-goatcounter="https://lnutools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>window.SATR_LANG={page:"en"};</script>
+<script src="lang.js" defer></script>
 <script src="theme.js" defer></script>
 </body>
 </html>

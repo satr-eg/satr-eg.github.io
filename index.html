@@ -246,7 +246,7 @@ body{background:var(--bg);color:var(--ink);font-family:'Cairo',system-ui,sans-se
     fromHash(); return;
   }
   var c=cards[k];
-  var shLink=c.querySelector('a[href^="rescue"]'), exLink=c.querySelector('a[href*="-exams.html"]');
+  var shLink=c.querySelector('a[href^="rescue"]'), exLink=c.querySelector('a[href*="-exams.html"], a[href^="quiz"]');
   var bS=document.getElementById('nextSheet'), bE=document.getElementById('nextExam');
   if(bS){ if(shLink){bS.href=shLink.getAttribute('href');} else {bS.style.display='none';} }
   if(bE){ if(exLink){bE.href=exLink.getAttribute('href');} else {bE.style.display='none';} }
