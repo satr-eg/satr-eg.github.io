@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>توقعات المقالي — إدارة خدمات الضيافة الجوية | سطر</title>
+<meta name="theme-color" content="#0b1526">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://satr-eg.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1526;--surface:#122036;--surface2:#17273f;--ink:#e9eef8;--ink2:#a9b8ce;--meta:#8b9ab2;
+--accent:#8fb2f7;--accent-soft:rgba(143,178,247,.16);
+--sh:inset 0 1px 0 rgba(200,218,242,.07),0 14px 34px -20px rgba(3,8,20,.85);
+--r:16px}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Cairo',system-ui,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;justify-content:center}
+.app{width:100%;max-width:440px;padding-bottom:calc(34px + env(safe-area-inset-bottom))}
+.bar{position:sticky;top:0;z-index:9;display:flex;align-items:center;gap:10px;padding:calc(14px + env(safe-area-inset-top)) 20px 12px;background:rgba(11,21,38,.88);backdrop-filter:blur(14px)}
+.bar a{color:var(--meta);text-decoration:none;font-size:18px;line-height:1}
+.mark{font-size:15px;font-weight:800;line-height:1}
+.bar .ttl{margin-inline-start:auto;font-size:11.5px;font-weight:600;color:var(--ink2);background:#16233a;border-radius:999px;padding:7px 12px;box-shadow:inset 0 1px 0 rgba(200,218,242,.075)}
+.pad{padding:0 20px}
+.intro{background:var(--surface);border-radius:20px;padding:18px;box-shadow:var(--sh);margin-top:8px}
+.intro h1{font-size:17px;font-weight:800;line-height:1.5}
+.intro .sub{font-size:12px;font-weight:600;color:var(--ink2);margin-top:6px}
+.intro .lead{font-size:12.5px;font-weight:600;color:var(--ink2);line-height:1.9;margin-top:10px}
+.tools{display:flex;gap:8px;margin-top:14px}
+.tools button{flex:1;min-height:42px;border:0;border-radius:12px;background:var(--accent-soft);color:var(--accent);font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer}
+.tools button:active{transform:scale(.99)}
+.sech{margin:20px 4px 2px;font-size:12px;font-weight:700;color:var(--meta)}
+
+/* one question = one card, the question always visible, the answer one tap away */
+.qcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);margin-top:9px;overflow:hidden;background-image:linear-gradient(180deg,rgba(200,218,242,.055),rgba(200,218,242,0))}
+.qhead{display:flex;align-items:flex-start;gap:11px;padding:14px 15px;cursor:pointer;list-style:none}
+.qhead::-webkit-details-marker{display:none}
+.qnum{flex:none;width:26px;height:26px;border-radius:9px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:12px;font-weight:800;font-variant-numeric:tabular-nums}
+.qhead .qtxt{flex:1;min-width:0;font-size:13.5px;font-weight:700;line-height:1.6;color:var(--ink);direction:ltr;text-align:left}
+.qhead .qchev{flex:none;width:15px;height:15px;margin-top:5px;stroke:var(--meta);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .28s cubic-bezier(.22,.61,.36,1),stroke .2s}
+.qcard[open] .qchev{transform:rotate(180deg);stroke:var(--accent)}
+.qcard[open] .qhead{padding-bottom:12px}
+.qbody{padding:0 15px 15px;border-top:1px solid var(--line);margin-top:0}
+.qbody>*:first-child{margin-top:12px}
+.qbody p,.qbody li{font-size:13px;font-weight:600;line-height:1.85;color:var(--ink2);direction:ltr;text-align:left}
+.qbody p+p{margin-top:9px}
+.qbody ol,.qbody ul{margin:8px 0 0;padding-inline-start:22px;direction:ltr;text-align:left}
+.qbody li{margin-bottom:7px;padding-inline-start:2px}
+.qbody li:last-child{margin-bottom:0}
+.qbody li::marker{color:var(--accent);font-weight:800}
+.qbody b{color:var(--ink);font-weight:800}
+.qbody .t{display:block;font-size:12px;font-weight:800;color:var(--accent);margin-top:12px;direction:ltr;text-align:left}
+.foot{margin:24px 0 8px;text-align:center;font-size:11px;font-weight:600;color:var(--meta)}
+@media(min-width:680px){.app{max-width:620px}}
+@media print{
+ @page{size:A4;margin:12mm}
+ body{display:block;background:var(--bg)}
+ .app{max-width:none;width:100%;padding:0}
+ .bar,.tools,.foot{display:none}
+ .intro{margin-top:0;break-inside:avoid}
+ .qcard{break-inside:avoid;page-break-inside:avoid;box-shadow:none}
+}
+</style>
+<script id="langEarly">(function(){var l='ar';try{l=(localStorage.getItem('satr:lang')==='en')?'en':'ar'}catch(e){}var d=document.documentElement;d.setAttribute('data-lang',l);d.setAttribute('dir',l==='ar'?'rtl':'ltr')})()</script>
+<link rel="stylesheet" href="theme.css">
+<script id="themeEarly">(function(){var t="light";try{var v=localStorage.getItem("satr:theme");if(v==="light"||v==="dark"){t=v}else if(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}}catch(e){}document.documentElement.setAttribute("data-theme",t)})()</script>
+</head>
+<body data-lang="ar">
+<div class="app">
+  <div class="bar">
+    <a href="/#hospitality" aria-label="رجوع"><span class="ar">&#8250;</span><span class="en">&#8249;</span></a>
+    <span class="mark"><span class="ar">سطر</span><span class="en">Satr</span></span>
+    <span class="ttl"><span class="ar">الضيافة الجوية</span><span class="en">Air hospitality</span></span>
+  </div>
+
+  <div class="pad">
+    <div class="intro">
+      <h1><span class="ar">توقعات المقالي — إدارة خدمات الضيافة الجوية</span><span class="en">Predicted essay questions — Air hospitality services management</span></h1>
+      <div class="sub"><span class="ar">١١ سؤال · الإجابة كاملة تحت كل سؤال · الأسئلة والإجابات بالإنجليزي</span><span class="en">11 questions &middot; full answer under each one &middot; questions and answers in English</span></div>
+      <div class="lead"><span class="ar">أسئلة مقالية متوقعة في ضيافة الطيران، مرتّبة من الأرجح للأقل، وكل سؤال وتحته الإجابة الكاملة من كلام الدكتور.</span><span class="en">Predicted essay questions in air hospitality, ordered from most likely to least, with the full answer under each question, in the doctor&rsquo;s own words.</span></div>
+      <div class="tools">
+        <button type="button" id="openAll"><span class="ar">افتح كل الإجابات</span><span class="en">Open all answers</span></button>
+        <button type="button" id="closeAll"><span class="ar">اقفلهم</span><span class="en">Close them</span></button>
+      </div>
+    </div>
+
+    <div class="sech"><span class="ar">الأسئلة</span><span class="en">The questions</span></div>
+
+    <details class="qcard">
+      <summary class="qhead"><span class="qnum">1</span><span class="qtxt">Explain the HACCP system and its seven principles.</span><svg class="qchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+      <div class="qbody">
+        <p>HACCP (Hazard Analysis and Critical Control Point) is a self-inspection system designed to control physical, chemical and biological contamination at all points in food processing. Its goal is to eliminate or reduce the incidence of foodborne illness and prevent food adulteration.</p>
+        <p>The seven principles are:</p>
+        <ol>
+          <li><b>Conduct a hazard analysis:</b> identify the potential hazards at all stages, from receiving, storing, preparing, cooking and serving until the point of consumption. Hazards are chemical, physical or biological.</li>
+          <li><b>Determine the Critical Control Points (CCPs):</b> a point, step or procedure at which control can be applied so that a food safety hazard is prevented, eliminated or reduced to an acceptable level, such as receiving foods from suppliers, storing, handling and preparing, cooking and reheating, and transporting prepared food.</li>
+          <li><b>Establish critical limits:</b> the maximum or minimum value to which a hazard must be controlled at a CCP. Example: raw chicken must be cooked to an internal temperature of 165&deg;F for 15 seconds.</li>
+          <li><b>Establish monitoring procedures:</b> at each CCP, check that the critical limits are in effect, for example temperatures during cooking and refrigerator and freezer temperatures, using a cleaned and sanitized thermometer at the thickest part of the chicken breast.</li>
+          <li><b>Establish corrective actions:</b> if a critical limit is not met this is a deviation; determine the cause, correct it if possible, and document the deviation.</li>
+          <li><b>Verify that the HACCP system works effectively:</b> re-evaluate and revise the system periodically, revising records, documentation and charts.</li>
+          <li><b>Keep accurate records and documentation:</b> to demonstrate that the HACCP plan has been effectively managed and implemented.</li>
+        </ol>
+      </div>
+    </details>
+
+    <details class="qcard">
+      <summary class="qhead"><span class="qnum">2</span><span class="qtxt">Define KPIs and discuss the major KPIs for in-flight services.</span><svg class="qchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+      <div class="qbody">
+        <p>Key Performance Indicators are measurable values used by airlines to evaluate the effectiveness, efficiency and quality of their in-flight services. They help management identify operational weaknesses, monitor service performance and improve passenger satisfaction. KPIs are important because they measure the quality of cabin services, evaluate cabin crew performance, monitor passenger satisfaction, identify service problems and support management decisions.</p>
+        <p>The five major KPIs are:</p>
+        <ol>
+          <li><b>Passenger Satisfaction Rate:</b> the level of satisfaction with the overall in-flight experience, including cabin crew service quality, food and beverage quality, seat comfort, cabin cleanliness and entertainment systems.</li>
+          <li><b>On-time Service Delivery:</b> whether onboard services are delivered according to the planned service schedule, including timely meal distribution, timely beverage service, efficient collection of meal trays and proper coordination between crew members.</li>
+          <li><b>Cabin Cleanliness Score:</b> seat cleanliness, lavatory hygiene, galley cleanliness, tray tables and proper waste disposal.</li>
+          <li><b>Food and Beverage Quality Score:</b> food taste and presentation, temperature, meal variety, availability of special meals and accuracy of meal distribution.</li>
+          <li><b>Cabin Crew Service Performance:</b> communication skills, courtesy and professionalism, response time, problem-solving ability, teamwork and personal appearance.</li>
+        </ol>
+        <p>Measurement examples: passenger satisfaction as the percentage of satisfied passengers, cabin cleanliness as an inspection or audit score, meal service accuracy as the percentage of correctly delivered meals, complaint resolution as the percentage of complaints resolved, service delivery time as the average time to complete a service, food safety compliance as the percentage of compliant inspections, and crew service quality from passenger feedback and performance evaluations.</p>
+      </div>
+    </details>
+
+    <details class="qcard">
+      <summary class="qhead"><span class="qnum">3</span><span class="qtxt">Explain the importance of international standards for in-flight services and the operational areas they cover.</span><svg class="qchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+      <div class="qbody">
+        <p>International standards for in-flight services are established principles, procedures and performance requirements designed to ensure that airlines deliver safe, hygienic, reliable and high-quality services to passengers during flights. The aviation industry is highly competitive, and passenger satisfaction depends not only on flight safety and punctuality but also on the quality of hospitality services provided onboard.</p>
+        <p>Airlines must therefore maintain standards covering cabin service quality; food safety and catering operations; personal hygiene and sanitation; passenger health and safety; cabin security; the professional performance of cabin crew; and passenger comfort and satisfaction.</p>
+      </div>
+    </details>
+
+    <details class="qcard">
+      <summary class="qhead"><span class="qnum">4</span><span class="qtxt">Describe the pre-flight briefing: its content and its main objective.</span><svg class="qchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+      <div class="qbody">
+        <p>A pre-flight briefing is a meeting held before the flight to ensure that all cabin crew members understand their responsibilities, safety procedures and service requirements. It usually covers:</p>
+        <ul>
+          <li><b>Safety procedures:</b> emergency procedures, emergency exits, safety equipment, evacuation procedures and the responsibility of each crew member.</li>
+          <li><b>Service flow:</b> the sequence of in-flight services, including passenger boarding, welcome service, meal and beverage service, cabin preparation and landing procedures.</li>
+          <li><b>Special requests:</b> passengers who require special services, such as VIP passengers, passengers with reduced mobility, children travelling alone and passengers with special dietary requirements.</li>
+          <li><b>Crew responsibilities:</b> assigning specific duties and positions to each cabin crew member.</li>
+          <li><b>Flight information:</b> the flight route, expected flight conditions, flight duration and any operational issues that may affect the service.</li>
+        </ul>
+        <p>The main objective is to ensure that the cabin crew work as one coordinated team and provide safe, efficient and consistent service.</p>
+      </div>
+    </details>
+
+    <details class="qcard">
+      <summary class="qhead"><span class="qnum">5</span><span class="qtxt">Discuss the major types of airlines and the characteristics of the airline industry.</span><svg class="qchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+      <div class="qbody">
+        <p>The airline industry is a sector of the transportation industry that provides air transportation services for passengers and cargo between different destinations, using aircraft over short, medium and long distances.</p>
+        <p>Its main characteristics are: global nature, high operating costs for fuel, maintenance, labour, airport fees, insurance and technology; safety sensitivity; high competitiveness in prices, routes, service quality, schedules and customer experience; time-sensitive operations; a service-oriented product in which customer experience is part of the product; and heavy dependence on technology.</p>
+        <p>The major types are: full-service airlines, which provide travel classes, baggage allowances, food and beverages, in-flight entertainment, frequent-flyer programmes, lounges and connections; low-cost airlines, which offer low basic fares and charge separately for checked baggage, food and beverages, seat selection and priority boarding, with cost efficiency, simplified operations and high aircraft utilization; regional airlines, which operate shorter routes and connect smaller cities or regional airports with larger airports; and charter airlines, which operate flights arranged for specific groups, organisations or travel programmes such as tourism packages, seasonal travel, sports teams, special events and group travel.</p>
+      </div>
+    </details>
+
+    <details class="qcard">
+      <summary class="qhead"><span class="qnum">6</span><span class="qtxt">Explain how Economy Class cabin operations achieve efficiency, speed and standardization.</span><svg class="qchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+      <div class="qbody">
+        <p>Economy Class is the highest passenger-density section of most commercial aircraft, and its service requires a balance between operational efficiency, service speed, safety, standardization, passenger comfort, service quality and resource utilization.</p>
+        <p>Operational efficiency is the ability of cabin crew to achieve service objectives while making effective use of time, human resources, equipment, food and beverage supplies and cabin space. Efficient practices include dividing the cabin into service zones, assigning specific responsibilities to individual crew members, preparing equipment before service, organizing food and beverages according to the service sequence, coordinating between crew members and minimizing unnecessary movement through the aisles.</p>
+        <p>Service speed matters because many passengers must be served in a limited period; it is affected by the number of passengers, the number of cabin crew, the type of meal service, passenger requests, special meals and flight duration.</p>
+        <p>Standardization means providing services according to established procedures, policies and quality standards; it reduces errors, improves consistency, increases efficiency, facilitates crew coordination, improves passenger confidence, maintains service quality and supports safety and regulatory compliance.</p>
+        <p>The service trolley is the essential tool for transporting and distributing meals, snacks, beverages, tea and coffee, condiments, cutlery and service items. Meal distribution follows a planned sequence: preparation, trolley deployment, passenger identification, meal distribution, beverage service, collection and waste management. Waste management covers food packaging, plastic containers, paper cups, napkins, plastic bottles and food leftovers.</p>
+      </div>
+    </details>
+
+    <details class="qcard">
+      <summary class="qhead"><span class="qnum">7</span><span class="qtxt">Describe the premium service standards in Business Class and the crew&rsquo;s responsibilities for amenities, seats and IFE.</span><svg class="qchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+      <div class="qbody">
+        <p>Business Class passengers expect a higher level of comfort, personalization, efficiency and service quality than Economy Class, so crew must follow premium standards throughout the journey.</p>
+        <p>À la carte dining means offering a selection of individual dishes rather than one standardized meal: a high-quality designed menu, choices of appetizers, main courses, desserts and beverages, attractive presentation with appropriate tableware, attention to meal preferences and special dietary requirements, service at the passenger&rsquo;s preferred timing where operationally possible, correct food temperature, presentation and hygiene, and professional knowledge of ingredients and preparation methods.</p>
+        <p>Wine pairing is selecting a suitable wine to complement a dish; crew should know red and white wine characteristics, appropriate wine-food combinations, correct serving procedures, presentation and pouring techniques, and passenger preferences and responsible service.</p>
+        <p>Turndown service prepares the seating or sleeping area for rest: converting the seat to fully flat or reclining, providing a pillow and high-quality blanket, preparing the sleeping area, offering an amenity kit, providing sleepwear where available and adjusting the personal area for comfort.</p>
+        <p>Personalized interaction means addressing passengers by name, listening carefully, recognizing preferences, providing proactive assistance, anticipating needs and communicating respectfully. Relationship management follows: observe, identify needs, personalize the service, follow up and ensure satisfaction.</p>
+        <p>Amenities must be available, clean, complete, properly presented and replenished when required. For seats, crew should explain the basic seat functions, assist with adjustment, explain the sleeping position, help locate controls, respond to seat problems and ensure seats comply with safety requirements during critical phases of flight. For IFE, crew should explain basic operation, help select content, assist with headphones and audio, troubleshoot simple problems, explain connectivity services, report technical problems and ensure safe use.</p>
+      </div>
+    </details>
+
+    <details class="qcard">
+      <summary class="qhead"><span class="qnum">8</span><span class="qtxt">Explain ultra-luxury service standards in First Class.</span><svg class="qchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+      <div class="qbody">
+        <p>First Class and luxury aviation represent the highest level of passenger service; they are not simply expensive seats or premium food but a complete journey in which every detail is designed to meet the expectations of high-profile passengers.</p>
+        <p>Luxury aviation includes first class commercial aviation with private suites, luxury dining and highly personalized care; private aviation using privately operated aircraft with greater flexibility and privacy; and charter aviation, where aircraft are hired for a specific journey or period.</p>
+        <p>Ultra-luxury standards are delivered through exclusive facilities, professional staff, personalization and attention to detail. Private suites are enclosed or semi-enclosed spaces with sliding doors, fully flat beds, personal lighting and temperature controls, individual entertainment screens, storage compartments, premium bedding and personal wardrobes in selected products.</p>
+        <p>Butler service is a highly personalized approach in which a dedicated professional welcomes passengers personally, assists with luggage and belongings, understands individual preferences, coordinates meal and beverage service, prepares the sleeping area and provides assistance throughout the flight.</p>
+        <p>Customized menus reflect individual preferences, dietary requirements, cultural backgrounds and culinary expectations, with à la carte dining, gourmet meals by professional chefs, premium ingredients, special dietary menus, personalized meal timing, high-quality presentation and premium beverages.</p>
+      </div>
+    </details>
+
+    <details class="qcard">
+      <summary class="qhead"><span class="qnum">9</span><span class="qtxt">Explain the five elements of VIP protocol in luxury aviation.</span><svg class="qchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+      <div class="qbody">
+        <p>VIP protocol refers to the professional procedures, etiquette and special arrangements followed when handling Very Important Persons during air travel. VIP passengers include government officials and diplomats, business executives and investors, royal family members, celebrities and public figures, international delegations and high-net-worth individuals.</p>
+        <ol>
+          <li><b>Pre-arrival preparation:</b> review the passenger&rsquo;s profile and preferences, confirm flight details and special requests, prepare the cabin and personal amenities, coordinate transportation and ground services and ensure all arrangements are completed.</li>
+          <li><b>Professional greeting and reception:</b> welcome passengers respectfully, use appropriate forms of address, maintain professional body language, avoid unnecessary personal questions and assist without being intrusive.</li>
+          <li><b>Personalized passenger handling:</b> preferred seating, customized food and beverage service, special entertainment preferences, flexible service timing and assistance with personal belongings.</li>
+          <li><b>Coordination with ground operations:</b> airport VIP lounges, ground handling companies, private terminal operators, security personnel, transportation providers and flight operations teams.</li>
+          <li><b>Professional etiquette:</b> respect and courtesy, communication skills, cultural awareness, professional appearance, confidentiality and emotional intelligence.</li>
+        </ol>
+      </div>
+    </details>
+
+    <details class="qcard">
+      <summary class="qhead"><span class="qnum">10</span><span class="qtxt">Discuss the role of airlines in global transportation and tourism and the major stakeholders in the airline industry.</span><svg class="qchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+      <div class="qbody">
+        <p>Airlines connect people, destinations and markets. They contribute to tourism by connecting tourists with international and domestic destinations, supporting the growth of tourist destinations, facilitating international tourism, making remote destinations more accessible, supporting hotels, restaurants, travel agencies and tour operators, and contributing to the economic development of destinations.</p>
+        <p>A stakeholder is an individual, organization or group that affects or is affected by airline operations. The major stakeholders are passengers, the primary users with expectations of safety, price, comfort, punctuality and service quality; airline employees, including pilots, cabin crew, engineers, ground staff, customer service staff and managers; airports, which provide infrastructure and passenger processing; governments and aviation authorities, which set regulations on safety, security, licensing, consumer protection and environment; aircraft manufacturers; travel agencies and tour operators, which distribute tickets and build packages; and suppliers of fuel, catering, aircraft parts, technology and cleaning.</p>
+      </div>
+    </details>
+
+    <details class="qcard">
+      <summary class="qhead"><span class="qnum">11</span><span class="qtxt">Explain food safety management in aviation catering: HACCP and FSMS.</span><svg class="qchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+      <div class="qbody">
+        <p>Food safety relates to the presence of food safety hazards at the time of consumption, and hazards can occur at any stage of the food chain, so adequate control throughout the chain is essential and food safety is ensured through the combined efforts of all parties in the food chain.</p>
+        <p>HACCP is the self-inspection system described above, built on its seven principles and used to control physical, chemical and biological contamination at all points in food processing.</p>
+        <p>FSMS, the Food Safety Management System, is built on interactive communication, system management and prerequisite programmes, and works together with HACCP to control hazards from the supplier through storage, preparation, cooking, transport and service on board.</p>
+      </div>
+    </details>
+
+    <div class="foot"><span class="ar">سطر · إدارة خدمات الضيافة الجوية</span><span class="en">Satr &middot; Air hospitality services management</span></div>
+  </div>
+</div>
+<script src="lang.js" defer></script>
+<script src="theme.js" defer></script>
+<script>
+(function(){
+  function all(){ return [].slice.call(document.querySelectorAll('details.qcard')); }
+  var o=document.getElementById('openAll'), c=document.getElementById('closeAll');
+  if(o) o.addEventListener('click',function(){ all().forEach(function(d){ d.open=true; }); });
+  if(c) c.addEventListener('click',function(){ all().forEach(function(d){ d.open=false; }); });
+  window.addEventListener('beforeprint',function(){ all().forEach(function(d){ if(!d.open){ d.setAttribute('data-autoclose','1'); d.open=true; } }); });
+  window.addEventListener('afterprint',function(){ [].forEach.call(document.querySelectorAll('details.qcard[data-autoclose]'),function(d){ d.open=false; d.removeAttribute('data-autoclose'); }); });
+})();
+</script>
+</body>
+</html>
