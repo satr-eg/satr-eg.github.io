@@ -3,7 +3,7 @@
    - الملفات الكبيرة (PDF): من الشبكة بس، مش بتتخزن
    - أي حاجة تانية على نفس الموقع: الكاش الأول ويتحدث في الخلفية
    غيّر رقم النسخة مع كل نشر علشان الكاش القديم يتمسح. */
-const VERSION = '2026-12-28.81';
+const VERSION = '2026-12-28.82';
 const CACHE = 'am-' + VERSION;
 
 /* العنوان القديم lnu-tools.github.io اتقفل. أي فتحة عليه من أيقونة متسطبة
@@ -15,10 +15,8 @@ const PRECACHE = [
   '/',
   '/index.html',
   '/exam-night.html',
-  '/quiz-air-catering.html',
   '/materials.html',
   '/exams.html',
-  '/air-catering-exams.html',
   '/manifest.json',
   '/favicon.svg',
   '/icon-192.png',
@@ -28,29 +26,7 @@ const PRECACHE = [
   '/lang.js',
   '/theme.css',
   '/theme.js',
-  '/rescue-sheets.html',
-  '/random-test.html',
-  '/videos.html',
-  '/rescue-01.html',
-  '/rescue-02.html',
-  '/rescue-03.html',
-  '/rescue-04.html',
-  '/rescue-05.html',
-  '/rescue-06.html',
-  '/rescue-07.html',
-  '/rescue-08.html',
-  '/rescue-09.html',
-  '/rescue-10.html',
-  '/essay-hospitality.html',
-  '/quiz-hospitality-70.html',
-  '/etiquette-bank.html',
-  '/rescue-hospitality.html',
-  '/rescue-h01.html',
-  '/rescue-h02.html',
-  '/rescue-h05.html',
-  '/rescue-h06.html',
-  '/rescue-h07.html',
-  '/rescue-h08.html'
+  '/etiquette-bank.html'
 ];
 
 self.addEventListener('install', event => {
