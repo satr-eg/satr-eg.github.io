@@ -81,3 +81,15 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', inject);
   else inject();
 })();
+
+/* The exam pages show "answered of total" in the fixed score bar, but the
+   total was never written: it read "0 of 0". Fill it from the question list. */
+(function () {
+  function ar(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]})}
+  function set(){
+    var t=document.getElementById('ptot');
+    if(!t||!window.QUIZ||!window.QUIZ.length) return;
+    t.innerHTML='<span class="en">'+window.QUIZ.length+'</span><span class="ar">'+ar(window.QUIZ.length)+'</span>';
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',set);else set();
+})();
