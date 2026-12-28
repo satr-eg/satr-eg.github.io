@@ -20,11 +20,11 @@
 <script id="themeEarly">(function(){var t="light";try{var v=localStorage.getItem("satr:theme");if(v==="light"||v==="dark"){t=v}else if(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}}catch(e){}document.documentElement.setAttribute("data-theme",t)})()</script>
 <style>
 :root{
-  --right:#2E5AA8; --right-soft:rgba(46,90,168,.11); --right-line:rgba(46,90,168,.42);
+  --right:#1B7A4A; --right-soft:rgba(27,122,74,.12); --right-line:rgba(27,122,74,.42);
   --ease:cubic-bezier(.22,.61,.36,1); --rr:18px;
 }
 html[data-theme="dark"]{
-  --right:#8FC0FF; --right-soft:rgba(143,192,255,.15); --right-line:rgba(143,192,255,.45);
+  --right:#5FD39B; --right-soft:rgba(95,211,155,.16); --right-line:rgba(95,211,155,.45);
 }
 /* the primary action keeps the site's terracotta in both themes */
 :root{ --cta:#A65C3B; --cta-ink:#FFFFFF; }
@@ -114,9 +114,9 @@ html[dir="ltr"] .bar .back svg{transform:scaleX(-1)}
 .phead .track i{display:block;height:100%;border-radius:99px;background:var(--accent);transition:width .35s var(--ease)}
 
 /* question card */
-.q{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--sh);padding:13px 14px 14px;display:flex;flex-direction:column;min-height:calc(100vh - 250px);min-height:calc(100dvh - 250px)}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--sh);padding:14px 15px 15px;display:flex;flex-direction:column}
 .q .qtop{display:flex;align-items:center;gap:8px}
-.q .qn{font-size:10.5px;font-weight:800;color:var(--meta);letter-spacing:.2px}
+.q .qn{flex:none;font-size:11.5px;font-weight:800;color:var(--accent-ink);background:var(--accent-soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px;line-height:1.6;font-variant-numeric:tabular-nums}
 .q .qsec{font-size:10.5px;font-weight:700;color:var(--meta);line-height:1.4;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .q .star,.revcard .star{margin-inline-start:auto;flex:none;display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 9px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--meta);cursor:pointer;font-size:10.5px;font-weight:800;line-height:1}
 .q .star svg,.revcard .star svg{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
@@ -145,28 +145,31 @@ html[data-theme="dark"] .opt.wrong .k{color:#2A0E0E}
 .q[data-done="1"] .opt:not(.right):not(.wrong){opacity:.62}
 
 /* verdict + reveal */
-.verdict{display:flex;align-items:flex-start;gap:9px;margin-top:12px;border-radius:14px;padding:11px 12px;font-size:12px;font-weight:700;line-height:1.65}
-.verdict.good{background:var(--right-soft);color:var(--right)}
-.verdict.bad{background:var(--bad-soft);color:var(--bad)}
+.verdict{display:flex;align-items:flex-start;gap:10px;margin-top:13px;border-radius:15px;padding:12px 13px;font-size:12.5px;font-weight:700;line-height:1.7;color:var(--ink2)}
+.verdict.good{background:var(--right-soft);border:1px solid var(--right-line)}
+.verdict.bad{background:var(--bad-soft);border:1px solid rgba(169,58,44,.34)}
+.verdict .vi{flex:none;font-size:17px;line-height:1.35}
 .verdict .vt2{flex:1;min-width:0}
-.verdict b{display:block;font-size:13px;font-weight:800;line-height:1.5}
-.verdict svg{flex:none;width:17px;height:17px;margin-top:1px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.rev{margin-top:11px;border-top:1px dashed var(--line);padding-top:12px;animation:rise .22s var(--ease) both}
-.rev .answer{background:var(--right-soft);border:1px solid var(--right-line);border-radius:12px;padding:9px 11px}
-.rev .answer .r2{display:flex;align-items:flex-start;gap:8px;margin-top:4px}
-.rev .answer .lbl{font-size:10px;font-weight:800;color:var(--right);letter-spacing:.2px}
-.rev .answer .kbadge{width:19px;height:19px;border-radius:6px;background:var(--right);color:var(--on-solid);font-size:10.5px;font-weight:800;display:grid;place-items:center;flex:none}
-html[data-theme="dark"] .rev .answer .kbadge{color:#141033}
-.rev .answer .atext{font-size:12.5px;font-weight:700;color:var(--ink);direction:ltr;text-align:left;line-height:1.5}
-.rev .blk{margin-top:10px}
-.rev .lbl2{display:block;font-size:10px;font-weight:800;color:var(--accent-ink);letter-spacing:.2px;margin-bottom:3px}
-.rev .blk p{font-size:13.5px;font-weight:600;color:var(--ink2);line-height:1.9}
-.rev .blk.tr p{font-size:14px;color:var(--ink);line-height:1.85}
-.rev ul{list-style:none;display:flex;flex-direction:column;gap:6px}
-.rev li{display:flex;gap:8px;font-size:12.5px;font-weight:600;color:var(--ink2);line-height:1.75}
-.rev li .k{display:none}
-.rev li .x{flex:1}
-.rev li .x b{display:block;font-size:11.5px;font-weight:700;color:var(--meta);direction:ltr;text-align:left;line-height:1.5;margin-bottom:1px}
+.verdict b{display:block;font-size:14.5px;font-weight:800;line-height:1.45;margin-bottom:2px}
+.verdict.good b{color:var(--right)}
+.verdict.bad b{color:var(--bad)}
+.rev{margin-top:13px;border-top:1px solid var(--line);padding-top:13px;display:flex;flex-direction:column;gap:9px;animation:rise .22s var(--ease) both}
+.rblk{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.rlab{display:block;font-size:10.5px;font-weight:800;letter-spacing:.2px;color:var(--accent-ink);margin-bottom:6px;line-height:1.4}
+.rblk.rans{background:var(--right-soft);border-color:var(--right-line)}
+.rblk.rans .rlab{color:var(--right)}
+.rblk .rrow2{display:flex;align-items:flex-start;gap:9px}
+.rblk .kbadge{flex:none;width:22px;height:22px;border-radius:7px;background:var(--right);color:var(--on-solid);font-size:11px;font-weight:800;display:grid;place-items:center;line-height:1}
+html[data-theme="dark"] .rblk .kbadge{color:#0E2A1D}
+.rblk .atext{flex:1;min-width:0;font-size:14.5px;font-weight:800;color:var(--ink);direction:ltr;text-align:left;line-height:1.6}
+.rblk p{font-size:13.5px;font-weight:600;line-height:1.95;color:var(--ink2)}
+.rblk p.rtr{font-size:14.5px;color:var(--ink)}
+.rwl{list-style:none;display:flex;flex-direction:column;gap:10px}
+.rwl li{display:flex;gap:9px;align-items:flex-start}
+.rwl .wk{flex:none;width:22px;height:22px;border-radius:7px;background:var(--bad-soft);color:var(--bad);font-size:11px;font-weight:800;display:grid;place-items:center;margin-top:1px;line-height:1}
+.rwl .wx{flex:1;min-width:0}
+.rwl .wx b{display:block;font-size:12px;font-weight:700;color:var(--ink2);direction:ltr;text-align:left;line-height:1.5}
+.rwl .wx span{display:block;font-size:13.5px;font-weight:600;color:var(--ink2);line-height:1.8;margin-top:2px}
 @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
 /* dock */
@@ -291,7 +294,7 @@ html[data-lang="en"] .ar{display:none}
   <div id="view"></div>
 </div>
 <div class="dock" id="dock" hidden><div class="inner" id="dockInner"></div></div>
-<div class="exported" id="toast" role="status" aria-live="polite"><div class="tcard"><span class="ti">&#10003;</span><div class="tt"><b></b><small></small></div></div></div>
+<div class="exported" id="toast" role="status" aria-live="polite"><div class="tcard"><span class="ti">📄</span><div class="tt"><b></b><small></small></div></div></div>
 <script id="data" type="application/json">{
 "sections": [
 {
@@ -3621,7 +3624,7 @@ function viewStudy(){
 function cardHTML(q, r, curAns){
   var answered = !!curAns;
   var h = '<article class="q" data-id="' + q.id + '" data-done="' + (answered ? '1' : '0') + '">';
-  h += '<div class="qtop"><span class="qn">' + L('سؤال ' + q.id, 'Question ' + q.id) + '</span><span class="qsec">' + secName(q.sec) + '</span>';
+  h += '<div class="qtop"><span class="qn">' + L('سؤال ' + q.id + ' من ' + N, 'Question ' + q.id + ' of ' + N) + '</span><span class="qsec">' + secName(q.sec) + '</span>';
   h += '<button class="star" type="button" data-act="star" data-id="' + q.id + '" aria-pressed="' + (r && r.star ? 'true' : 'false') + '" aria-label="ميّز السؤال">' + ICON.star + '<span class="off">' + L('ميّز', 'Star') + '</span><span class="on">' + L('مميز', 'Starred') + '</span></button></div>';
   if (!answered && r.c) {
     h += '<div class="qback">' + ICON.back2 + (r.c !== q.key
@@ -3641,15 +3644,15 @@ function cardHTML(q, r, curAns){
   h += '</div>';
   if (answered) {
     var good = curAns === q.key;
-    h += '<div class="verdict ' + (good ? 'good' : 'bad') + '">' + (good ? ICON.tick : ICON.cross) + '<span class="vt2"><b>' + (good ? L('صح', 'Right') : L('غلط', 'Wrong')) + '</b>' + (good
-      ? (r.m ? L('السؤال ده اتقن — جوابته صح مرتين.', 'Mastered — right twice.') : L('محتاج تجاوبه صح مرة كمان ويثبت.', 'One more correct answer and it sticks.'))
+    h += '<div class="verdict ' + (good ? 'good' : 'bad') + '"><span class="vi" aria-hidden="true">' + (good ? '\u2705' : '\u274C') + '</span><span class="vt2"><b>' + (good ? L('صح', 'Right') : L('غلط', 'Wrong')) + '</b>' + (good
+      ? (r.m ? L('\uD83C\uDF89 السؤال ده اتقن — جوابته صح مرتين.', '\uD83C\uDF89 Mastered — right twice.') : L('محتاج تجاوبه صح مرة كمان ويثبت.', 'One more correct answer and it sticks.'))
       : L('هيرجعلك بعد كام سؤال لحد ما تجاوبه صح مرتين.', 'It comes back in a few questions until you get it right twice.')) + '</span></div>';
     h += '<div class="rev">';
-    h += '<div class="answer"><span class="lbl">' + L('الإجابة الصح', 'Correct answer') + '</span><div class="r2"><span class="kbadge">' + q.key + '</span><span class="atext">' + esc(q.ansText) + '</span></div></div>';
-    h += '<div class="blk tr"><span class="lbl2">' + L('الترجمة', 'Translation') + '</span><p>' + esc(q.tr) + '</p></div>';
-    h += '<div class="blk"><span class="lbl2">' + L('ليه دي صح', 'Why it is right') + '</span><p>' + esc(q.why) + '</p></div>';
-    h += '<div class="blk"><span class="lbl2">' + L('ليه الباقي غلط', 'Why the others are wrong') + '</span><ul>';
-    q.wrongs.forEach(function(w){ h += '<li><span class="x"><b>' + w.k + ' — ' + esc(w.t) + '</b>' + esc(w.note) + '</span></li>'; });
+    h += '<div class="rblk rans"><span class="rlab">' + L('الإجابة الصح', 'Correct answer') + '</span><div class="rrow2"><span class="kbadge">' + q.key + '</span><span class="atext">' + esc(q.ansText) + '</span></div></div>';
+    h += '<div class="rblk"><span class="rlab">' + L('الترجمة', 'Translation') + '</span><p class="rtr">' + esc(q.tr) + '</p></div>';
+    h += '<div class="rblk"><span class="rlab">' + L('ليه دي صح', 'Why it is right') + '</span><p>' + esc(q.why) + '</p></div>';
+    h += '<div class="rblk"><span class="rlab">' + L('ليه الباقي غلط', 'Why the others are wrong') + '</span><ul class="rwl">';
+    q.wrongs.forEach(function(w){ h += '<li><span class="wk">' + w.k + '</span><span class="wx"><b>' + esc(w.t) + '</b><span>' + esc(w.note) + '</span></span></li>'; });
     h += '</ul></div></div>';
   } else {
     h += '<div class="skipnote">' + L('مش عارف؟ اضغط «تخطي» وهيرجعلك في آخر الجولة.', 'Not sure? Tap Skip and it comes back at the end of the round.') + '</div>';
@@ -3920,7 +3923,7 @@ window.SATR_BANK = window.__BANK;
 'use strict';
 var W = 1240, H = 1754, M = 92;          /* A4 at 150 dpi */
 var INK = '#211D19', INK2 = '#4A423B', META = '#6E635A';
-var ACC = '#A65C3B', IND = '#3A3F8F', BAD = '#B3402F', LINE = '#E7DFD6';
+var ACC = '#A65C3B', IND = '#1B7A4A', BAD = '#B3402F', LINE = '#E7DFD6';
 var IND_SOFT = '#EEF0FA', IND_LINE = '#BFC4E4';
 
 function font(ctx, size, weight){ ctx.font = weight + ' ' + size + 'px Cairo, system-ui, sans-serif'; }
