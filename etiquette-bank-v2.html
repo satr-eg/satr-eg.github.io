@@ -1,0 +1,4153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-title-ar="بنك أسئلة الإتيكيت | سطر" data-title-en="Etiquette question bank | Satr">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>بنك أسئلة الإتيكيت | سطر</title>
+<meta name="theme-color" content="#FAF6F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#150F2B" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://satr-eg.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script id="langEarly">(function(){var l='ar';try{l=(localStorage.getItem('satr:lang')==='en')?'en':'ar'}catch(e){}var d=document.documentElement;d.setAttribute('data-lang',l);d.setAttribute('dir',l==='ar'?'rtl':'ltr')})()</script>
+<link rel="stylesheet" href="theme.css">
+<script id="themeEarly">(function(){var t="light";try{var v=localStorage.getItem("satr:theme");if(v==="light"||v==="dark"){t=v}else if(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches){t="dark"}}catch(e){}document.documentElement.setAttribute("data-theme",t)})()</script>
+<style>
+:root{
+  --right:#2E5AA8; --right-soft:rgba(46,90,168,.11); --right-line:rgba(46,90,168,.42);
+  --ease:cubic-bezier(.22,.61,.36,1); --rr:18px;
+}
+html[data-theme="dark"]{
+  --right:#8FC0FF; --right-soft:rgba(143,192,255,.15); --right-line:rgba(143,192,255,.45);
+}
+/* the primary action keeps the site's terracotta in both themes */
+:root{ --cta:#A65C3B; --cta-ink:#FFFFFF; }
+html[data-theme="dark"]{ --cta:#C4744B; --cta-ink:#1B0F08; --meta:#C2BADF; }
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{overflow-x:hidden}
+body{font-family:'Cairo',system-ui,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;justify-content:center}
+.app{width:100%;max-width:460px;padding-top:calc(62px + env(safe-area-inset-top));padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.app.nodock{padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+.pad{padding:0 15px}
+button{font-family:inherit}
+
+/* top bar */
+.bar{position:fixed;top:0;left:50%;transform:translateX(-50%);width:100%;max-width:460px;z-index:30;display:flex;align-items:center;gap:9px;padding:calc(11px + env(safe-area-inset-top)) 16px 10px;background:var(--bar);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.bar .back{width:34px;height:34px;flex:none;border:1px solid var(--line);background:var(--surface2);border-radius:11px;display:grid;place-items:center;color:var(--meta);font-size:17px;line-height:1;cursor:pointer;padding:0}
+.bar .back svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+html[dir="ltr"] .bar .back svg{transform:scaleX(-1)}
+.bar .mark{font-size:14.5px;font-weight:800;color:var(--ink);line-height:1}
+.bar .ttl{margin-inline-start:auto;font-size:11px;font-weight:700;color:var(--ink2);background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:5px 11px;line-height:1.6}
+
+/* generic card */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--sh)}
+
+/* hero */
+.hero{margin-top:6px;padding:18px 17px 16px;position:relative;overflow:hidden}
+.hero .kick{font-size:10.5px;font-weight:800;letter-spacing:.3px;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:3px 9px;display:inline-block}
+.hero h1{font-size:20px;font-weight:800;line-height:1.5;margin-top:9px;color:var(--ink)}
+.hero .sub{font-size:12px;font-weight:600;color:var(--meta);margin-top:2px;line-height:1.7}
+.ringwrap{display:flex;align-items:center;gap:15px;margin-top:15px}
+.ring{position:relative;width:86px;height:86px;flex:none}
+.ring svg{transform:rotate(-90deg);display:block}
+.ring .track{stroke:var(--track)}
+.ring .fill{stroke:var(--accent);stroke-linecap:round;transition:stroke-dashoffset .5s var(--ease)}
+.ring .mid{position:absolute;inset:0;display:grid;place-content:center;text-align:center;line-height:1.15}
+.ring .mid b{display:block;font-size:19px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}
+.ring .mid span{font-size:9.5px;font-weight:700;color:var(--meta)}
+.kgrid{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.kt{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:7px 10px;position:relative;overflow:hidden}
+.kt b{display:block;font-size:17px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.25}
+.kt span{display:block;font-size:10px;font-weight:700;color:var(--meta);line-height:1.4}
+.kt.ok b{color:var(--right)} .kt.bad b{color:var(--bad)} .kt.alt b{color:var(--accent-ink)}
+
+/* primary action */
+.cta{display:flex;align-items:center;gap:10px;width:100%;margin-top:14px;min-height:54px;padding:11px 16px;border:0;border-radius:15px;background:var(--cta);color:var(--cta-ink);font-size:14.5px;font-weight:800;cursor:pointer;text-align:start}
+.cta:active{transform:scale(.995)}
+.cta .arw2{margin-inline-start:auto;font-size:16px;opacity:.85}
+.cta small{display:block;font-size:10.5px;font-weight:600;opacity:.9;line-height:1.45;margin-top:1px}
+.cta.quiet{background:var(--surface2);color:var(--ink2);border:1px solid var(--line);min-height:46px;font-size:13px;margin-top:8px}
+.cta.quiet small{opacity:1;color:var(--meta)}
+.cta b{white-space:nowrap}
+
+/* mode list */
+.modes{margin-top:16px;display:flex;flex-direction:column;gap:9px}
+.mode{display:flex;align-items:center;gap:12px;width:100%;padding:13px 14px;border-radius:16px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--sh);cursor:pointer;text-align:start}
+.mode:active{background:var(--surface2)}
+.mode .ic{flex:none;width:38px;height:38px;border-radius:12px;background:var(--accent-soft);color:var(--accent-ink);display:grid;place-items:center}
+.mode .ic svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.mode .tx{flex:1;min-width:0}
+.mode .tx b{display:block;font-size:14px;font-weight:800;color:var(--ink);line-height:1.45}
+.mode .tx span{display:block;font-size:11px;font-weight:600;color:var(--meta);line-height:1.55;margin-top:1px}
+.mode .n{flex:none;font-size:11px;font-weight:800;color:var(--accent-ink);background:var(--accent-soft);border-radius:999px;padding:4px 9px;font-variant-numeric:tabular-nums}
+.mode .n.off{color:var(--meta);background:var(--chip)}
+.mode .chev{flex:none;width:15px;height:15px;color:var(--meta);opacity:.7}
+.mode[aria-disabled="true"]{opacity:.55}
+
+/* section list */
+.shead2{display:flex;align-items:baseline;gap:8px;margin:20px 4px 9px}
+.shead2 b{font-size:12.5px;font-weight:800;color:var(--ink2)}
+.shead2 em{flex:1;height:1px;background:var(--line);font-style:normal}
+.shead2 span{font-size:10.5px;font-weight:700;color:var(--meta)}
+.secs{display:flex;flex-direction:column;gap:7px}
+.sec{display:flex;align-items:center;gap:10px;width:100%;padding:11px 13px;border-radius:14px;border:1px solid var(--line);background:var(--surface);cursor:pointer;text-align:start}
+.sec:active{background:var(--surface2)}
+.sec .tx{flex:1;min-width:0}
+.sec .tx b{display:block;font-size:12.5px;font-weight:700;color:var(--ink);line-height:1.5}
+.sec .tx .track{height:4px;border-radius:99px;background:var(--track);margin-top:6px;overflow:hidden}
+.sec .tx .track i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .4s var(--ease)}
+.sec .num{flex:none;font-size:10.5px;font-weight:800;color:var(--meta);font-variant-numeric:tabular-nums}
+.foot{margin:22px 4px 0;text-align:center;font-size:10.5px;font-weight:600;color:var(--meta);line-height:1.9}
+
+/* progress head in session */
+.phead{position:sticky;top:calc(56px + env(safe-area-inset-top));z-index:20;background:var(--bar);backdrop-filter:blur(14px);padding:9px 15px 8px;margin:0 -15px 10px}
+.phead .row1{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:700;color:var(--meta)}
+.phead .row1 b{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
+.phead .row1 .sp{margin-inline-start:auto}
+.phead .track{height:5px;border-radius:99px;background:var(--chip);margin-top:7px;overflow:hidden}
+.phead .track i{display:block;height:100%;border-radius:99px;background:var(--accent);transition:width .35s var(--ease)}
+
+/* question card */
+.q{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--sh);padding:13px 14px 14px;display:flex;flex-direction:column;min-height:calc(100vh - 250px);min-height:calc(100dvh - 250px)}
+.q .qtop{display:flex;align-items:center;gap:8px}
+.q .qn{font-size:10.5px;font-weight:800;color:var(--meta);letter-spacing:.2px}
+.q .qsec{font-size:10.5px;font-weight:700;color:var(--meta);line-height:1.4;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.q .star,.revcard .star{margin-inline-start:auto;flex:none;display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 9px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--meta);cursor:pointer;font-size:10.5px;font-weight:800;line-height:1}
+.q .star svg,.revcard .star svg{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.star .on{display:none}
+.star[aria-pressed="true"] .on{display:inline}
+.star[aria-pressed="true"] .off{display:none}
+.q .star[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink)}
+.q .star[aria-pressed="true"] svg{fill:currentColor}
+.q .qt{font-size:17px;font-weight:600;line-height:1.6;margin-top:6px;color:var(--ink);direction:ltr;text-align:left}
+.qback{display:flex;align-items:center;gap:5px;margin-top:7px;font-size:10.5px;font-weight:700;color:var(--meta);line-height:1.6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qback svg{flex:none;width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.opts{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.opt{display:flex;align-items:flex-start;gap:10px;width:100%;background:var(--surface2);border:1px solid transparent;border-radius:13px;padding:11px 12px;font-size:14px;font-weight:600;color:var(--ink2);cursor:pointer;line-height:1.55;direction:ltr;text-align:left;transition:background .16s var(--ease),border-color .16s var(--ease),color .16s var(--ease)}
+.opt .k{flex:none;width:20px;height:20px;border-radius:7px;background:var(--chip);display:grid;place-items:center;font-size:10.5px;font-weight:800;color:var(--meta)}
+.opt .t{flex:1}
+.opt .mk{flex:none;font-size:13px;font-weight:800;line-height:1.5;opacity:0;transition:opacity .16s var(--ease)}
+.opt.right{background:var(--right-soft);border-color:var(--right-line);color:var(--ink)}
+.opt.right .k{background:var(--right);color:var(--on-solid)}
+html[data-theme="dark"] .opt.right .k{color:#141033}
+.opt.right .mk{opacity:1;color:var(--right)}
+.opt.wrong{background:var(--bad-soft);border-color:rgba(179,64,47,.42);color:var(--ink)}
+.opt.wrong .k{background:var(--bad);color:#fff}
+html[data-theme="dark"] .opt.wrong .k{color:#2A0E0E}
+.opt.wrong .mk{opacity:1;color:var(--bad)}
+.q[data-done="1"] .opt{cursor:default}
+.q[data-done="1"] .opt:not(.right):not(.wrong){opacity:.62}
+
+/* verdict + reveal */
+.verdict{display:flex;align-items:flex-start;gap:9px;margin-top:12px;border-radius:14px;padding:11px 12px;font-size:12px;font-weight:700;line-height:1.65}
+.verdict.good{background:var(--right-soft);color:var(--right)}
+.verdict.bad{background:var(--bad-soft);color:var(--bad)}
+.verdict .vt2{flex:1;min-width:0}
+.verdict b{display:block;font-size:13px;font-weight:800;line-height:1.5}
+.verdict svg{flex:none;width:17px;height:17px;margin-top:1px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.rev{margin-top:11px;border-top:1px dashed var(--line);padding-top:12px;animation:rise .22s var(--ease) both}
+.rev .answer{background:var(--right-soft);border:1px solid var(--right-line);border-radius:12px;padding:9px 11px}
+.rev .answer .r2{display:flex;align-items:flex-start;gap:8px;margin-top:4px}
+.rev .answer .lbl{font-size:10px;font-weight:800;color:var(--right);letter-spacing:.2px}
+.rev .answer .kbadge{width:19px;height:19px;border-radius:6px;background:var(--right);color:var(--on-solid);font-size:10.5px;font-weight:800;display:grid;place-items:center;flex:none}
+html[data-theme="dark"] .rev .answer .kbadge{color:#141033}
+.rev .answer .atext{font-size:12.5px;font-weight:700;color:var(--ink);direction:ltr;text-align:left;line-height:1.5}
+.rev .blk{margin-top:10px}
+.rev .lbl2{display:block;font-size:10px;font-weight:800;color:var(--accent-ink);letter-spacing:.2px;margin-bottom:3px}
+.rev .blk p{font-size:13.5px;font-weight:600;color:var(--ink2);line-height:1.9}
+.rev .blk.tr p{font-size:14px;color:var(--ink);line-height:1.85}
+.rev ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+.rev li{display:flex;gap:8px;font-size:12.5px;font-weight:600;color:var(--ink2);line-height:1.75}
+.rev li .k{display:none}
+.rev li .x{flex:1}
+.rev li .x b{display:block;font-size:11.5px;font-weight:700;color:var(--meta);direction:ltr;text-align:left;line-height:1.5;margin-bottom:1px}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* dock */
+.dock{position:fixed;inset-inline:0;bottom:0;z-index:40;padding:10px 15px calc(12px + env(safe-area-inset-bottom));background:var(--bar);backdrop-filter:blur(16px);border-top:1px solid var(--line)}
+.dock .inner{max-width:460px;margin:0 auto;display:flex;align-items:center;gap:9px}
+.dock .ghost{flex:none;min-height:46px;padding:0 14px;border-radius:13px;border:1px solid var(--line);background:var(--surface2);color:var(--ink2);font-size:12.5px;font-weight:700;cursor:pointer}
+.dock .main{flex:1;min-height:48px;border:0;border-radius:13px;background:var(--cta);color:var(--cta-ink);font-size:14px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:7px}
+.dock .main[disabled]{background:var(--surface2);color:var(--meta);border:1px solid var(--line);cursor:default}
+.dock .main:active,.dock .ghost:active{transform:scale(.995)}
+
+/* list rows (starred / mistakes) */
+.rows{display:flex;flex-direction:column;gap:8px}
+.lrow{display:flex;align-items:flex-start;gap:10px;width:100%;padding:12px 13px;border-radius:15px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--sh);cursor:pointer;text-align:start}
+.lrow:active{background:var(--surface2)}
+.lrow .tx{flex:1;min-width:0}
+.lrow .qh{font-size:9.5px;font-weight:800;color:var(--meta);letter-spacing:.2px;line-height:1.6}
+.lrow .tx b{display:block;font-size:13px;font-weight:600;color:var(--ink);line-height:1.62;direction:ltr;text-align:left;margin-top:3px}
+.lrow .meta{display:flex;align-items:center;gap:5px;font-size:10.5px;font-weight:700;color:var(--meta);margin-top:7px;line-height:1}
+.lrow .meta i{font-style:normal;min-width:17px;height:17px;border-radius:5px;display:grid;place-items:center;font-size:9.5px;font-weight:800;padding:0 3px}
+.lrow .meta i.ok{background:var(--right-soft);color:var(--right);box-shadow:inset 0 0 0 1px var(--right-line)}
+.lrow .meta i.bad{background:var(--bad-soft);color:var(--bad);box-shadow:inset 0 0 0 1px rgba(179,64,47,.4)}
+.lrow .ans{font-size:10.5px;font-weight:600;color:var(--meta);margin-top:5px;direction:ltr;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lrow .pick{display:flex;align-items:flex-start;gap:7px;margin-top:6px;font-size:11.5px;font-weight:600;line-height:1.65;direction:ltr;text-align:left}
+.lrow .pick .pl{flex:none;font-style:normal;font-size:10px;font-weight:800;color:var(--meta);direction:rtl;line-height:1.9}
+.lrow .pick i{flex:none;min-width:18px;height:18px;border-radius:5px;display:grid;place-items:center;font-style:normal;font-size:9.5px;font-weight:800}
+.lrow .pick span{flex:1;min-width:0}
+.lrow .pick.bad{color:var(--bad)} .lrow .pick.bad i{background:var(--bad-soft);box-shadow:inset 0 0 0 1px rgba(169,58,44,.4)}
+.lrow .pick.ok{color:var(--right)} .lrow .pick.ok i{background:var(--right-soft);box-shadow:inset 0 0 0 1px var(--right-line)}
+.lrow .st{flex:none;width:32px;height:32px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--meta);display:grid;place-items:center;padding:0;cursor:pointer}
+.lrow .st svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.lrow .st[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink)}
+.lrow .st[aria-pressed="true"] svg{fill:currentColor}
+
+/* empty state */
+.empty{margin-top:12px;padding:26px 18px;text-align:center;border:1px dashed var(--line);border-radius:16px;color:var(--meta);font-size:12px;font-weight:600;line-height:1.9}
+.empty b{display:block;font-size:13.5px;color:var(--ink);font-weight:800;margin-bottom:3px}
+
+/* review card */
+.revcard{padding:18px 16px}
+.revcard .qn2{font-size:11px;font-weight:800;color:var(--accent-ink);letter-spacing:.3px;flex:1}
+.revcard .qt2{font-size:17px;font-weight:600;line-height:1.62;color:var(--ink);direction:ltr;text-align:left;margin-top:8px}
+.revcard .ans{margin-top:14px;background:var(--right-soft);border:1px solid var(--right-line);border-radius:14px;padding:12px 13px}
+.revcard .ans .l{font-size:10px;font-weight:800;color:var(--right);letter-spacing:.2px}
+.revcard .ans .v{display:flex;gap:9px;align-items:flex-start;margin-top:5px}
+.revcard .ans .kb{flex:none;width:22px;height:22px;border-radius:7px;background:var(--right);color:var(--on-solid);font-size:11px;font-weight:800;display:grid;place-items:center}
+html[data-theme="dark"] .revcard .ans .kb{color:#141033}
+.revcard .ans .vt{font-size:14px;font-weight:700;color:var(--ink);direction:ltr;text-align:left;line-height:1.55}
+.revcard .tr2{margin-top:12px;font-size:13px;font-weight:600;color:var(--ink2);line-height:1.9}
+.revcard .qtop{display:flex;align-items:center;gap:8px}
+.revcard .star{flex:none;margin-inline-start:auto;width:34px;height:34px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--meta);display:grid;place-items:center;cursor:pointer;padding:0}
+.revcard .star svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.revcard .star[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink)}
+.revcard .star[aria-pressed="true"] svg{fill:currentColor}
+.revcard .qn2{line-height:1.5}
+
+/* map */
+.mapgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;margin-top:6px}
+.mapgrid button{aspect-ratio:1;min-height:44px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink2);font-size:12.5px;font-weight:800;cursor:pointer;padding:0;display:grid;place-items:center;font-variant-numeric:tabular-nums;position:relative}
+.mapgrid button.m{background:var(--right-soft);border-color:var(--right-line);color:var(--right)}
+.mapgrid button.w{background:rgba(179,64,47,.15);border-color:rgba(179,64,47,.5);color:var(--bad)}
+.mapgrid button.m::before{content:"\2713";position:absolute;bottom:1px;inset-inline-start:4px;font-size:8.5px;opacity:.9;line-height:1}
+.mapgrid button.w::before{content:"\2715";position:absolute;bottom:1px;inset-inline-start:4px;font-size:8.5px;opacity:.9;line-height:1}
+.mapgrid button.s::after{content:"\2605";position:absolute;top:1px;inset-inline-end:3px;font-size:9px;line-height:1;color:var(--accent)}
+.mapkey{display:grid;grid-template-columns:1fr 1fr;gap:9px 12px;margin-top:15px;font-size:11.5px;font-weight:700;color:var(--meta)}
+.mapkey span{display:flex;align-items:center;line-height:1.4}
+.mapkey i{width:21px;height:21px;border-radius:6px;display:inline-grid;place-items:center;margin-inline-end:7px;flex:none;font-style:normal;font-size:11px;font-weight:800}
+.mapkey .a{background:var(--chip);color:var(--meta)} .mapkey .b{background:var(--right-soft);color:var(--right);box-shadow:inset 0 0 0 1px var(--right-line)} .mapkey .c{background:var(--bad-soft);color:var(--bad);box-shadow:inset 0 0 0 1px rgba(169,58,44,.4)} .mapkey .d{background:var(--accent-soft);color:var(--accent-ink)}
+
+/* misc */
+.note{margin-top:12px;font-size:11px;font-weight:600;color:var(--meta);line-height:1.9;background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:11px 12px}
+.note b{color:var(--ink2);font-weight:800}
+.exported{position:fixed;inset-inline:0;bottom:calc(80px + env(safe-area-inset-bottom));z-index:60;display:flex;justify-content:center;padding:0 15px;pointer-events:none}
+.tcard{width:100%;max-width:430px;display:flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);border-radius:15px;padding:11px 13px;box-shadow:0 14px 32px -16px rgba(0,0,0,.65);opacity:0;transform:translateY(10px);transition:opacity .24s var(--ease),transform .24s var(--ease)}
+.exported.on .tcard{opacity:1;transform:none}
+.tcard .ti{flex:none;width:27px;height:27px;border-radius:9px;display:grid;place-items:center;background:rgba(128,128,128,.22);font-size:13px;font-weight:800;line-height:1}
+.tcard .tt{flex:1;min-width:0}
+.tcard b{display:block;font-size:12px;font-weight:800;line-height:1.5}
+.tcard small{display:block;font-size:10.5px;font-weight:600;opacity:.88;line-height:1.5;direction:ltr;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* study header */
+.phead .row1 b.bump{display:inline-block;animation:bump .5s var(--ease)}
+@keyframes bump{0%{transform:scale(1)}45%{transform:scale(1.28)}100%{transform:scale(1)}}
+.rule{margin:0 2px 10px;font-size:10.5px;font-weight:700;color:var(--meta);line-height:1.75}
+.skipnote{margin-top:auto;padding-top:10px;text-align:center;font-size:10.5px;font-weight:600;color:var(--meta);line-height:1.7}
+
+/* home: one unit (questions) everywhere */
+.klist{flex:1;display:flex;flex-direction:column;gap:7px;min-width:0}
+.krow{display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;color:var(--meta);line-height:1.5}
+.krow b{margin-inline-start:auto;font-size:14.5px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}
+.krow.bad b{color:var(--bad)} .krow.alt b{color:var(--accent-ink)}
+.ringleg{margin-top:10px;font-size:10.5px;font-weight:700;color:var(--meta);line-height:1.7}
+
+/* section rows say what a tap does */
+.sec .tx .hint{display:block;font-style:normal;font-size:10px;font-weight:700;color:var(--meta);margin-top:5px;line-height:1.5}
+
+/* clearing everything asks first */
+.resetbox{margin-top:16px;display:flex;flex-direction:column;align-items:center;gap:9px}
+.resetbox button{min-height:40px;padding:0 15px;border-radius:12px;border:1px solid var(--line);background:var(--surface2);color:var(--meta);font-size:11.5px;font-weight:700;cursor:pointer}
+.resetbox p{font-size:11.5px;font-weight:700;color:var(--ink2);line-height:1.85;text-align:center;max-width:300px}
+.resetbox .rrow{display:flex;gap:9px}
+.resetbox button.danger{background:var(--bad-soft);border-color:rgba(169,58,44,.42);color:var(--bad);font-weight:800}
+
+/* the language switch lives in the top bar on this page, so nothing floats
+   over the question or the answer text */
+#langBtn{display:none!important}
+.langchip{flex:none;min-width:38px;height:30px;padding:0 9px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink2);font-size:11px;font-weight:800;cursor:pointer;line-height:1}
+
+html[data-lang="ar"] .en{display:none}
+html[data-lang="en"] .ar{display:none}
+@media(min-width:680px){.app{max-width:620px}.bar{max-width:620px}.dock .inner{max-width:620px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <div class="bar">
+    <button class="back" id="backBtn" type="button" aria-label="رجوع"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg></button>
+    <span class="mark"><span class="ar">سطر</span><span class="en">Satr</span></span>
+    <span class="ttl"><span class="ar">فن الإتيكيت</span><span class="en">Etiquette</span></span>
+    <button class="langchip" id="langChip" type="button" aria-label="Switch language">EN</button>
+  </div>
+  <div id="view"></div>
+</div>
+<div class="dock" id="dock" hidden><div class="inner" id="dockInner"></div></div>
+<div class="exported" id="toast" role="status" aria-live="polite"><div class="tcard"><span class="ti">&#10003;</span><div class="tt"><b></b><small></small></div></div></div>
+<script id="data" type="application/json">{
+"sections": [
+{
+"sid": "sec1",
+"ar": "آداب عامة وآداب العمل",
+"en": "General and business etiquette",
+"n": 13
+},
+{
+"sid": "sec2",
+"ar": "آداب المقابلة الشخصية",
+"en": "Interview etiquette",
+"n": 12
+},
+{
+"sid": "sec3",
+"ar": "آداب الاجتماعات",
+"en": "Meeting etiquette",
+"n": 13
+},
+{
+"sid": "sec4",
+"ar": "آداب السوشيال ميديا",
+"en": "Social media etiquette",
+"n": 6
+},
+{
+"sid": "sec5",
+"ar": "آداب المحاضرات",
+"en": "Classroom etiquette",
+"n": 5
+},
+{
+"sid": "sec6",
+"ar": "آداب المكتبة",
+"en": "Library etiquette",
+"n": 5
+},
+{
+"sid": "sec7",
+"ar": "البروتوكول",
+"en": "Protocol",
+"n": 16
+}
+],
+"questions": [
+{
+"id": 1,
+"sec": "sec1",
+"q": "A receptionist continues a private conversation while a guest approaches the desk. The most appropriate response is to:",
+"opts": [
+{
+"k": "A",
+"t": "Finish the conversation first"
+},
+{
+"k": "B",
+"t": "Pause and give the guest full attention"
+},
+{
+"k": "C",
+"t": "Ask the guest to return later"
+},
+{
+"k": "D",
+"t": "Continue talking while checking the booking"
+}
+],
+"key": "B",
+"ansText": "Pause and give the guest full attention",
+"tr": "موظف استقبال يكمل حديثًا خاصًا بينما يقترب ضيف من المكتب. التصرف الأنسب أن:",
+"why": "الضيف أولًا: يتوقف عن الحديث ويمنحه انتباهه الكامل",
+"wrongs": [
+{
+"k": "A",
+"t": "Finish the conversation first",
+"note": "إنهاء الحديث الخاص أولًا يؤخّر الضيف بلا مبرر"
+},
+{
+"k": "C",
+"t": "Ask the guest to return later",
+"note": "طلب عودته لاحقًا غير لائق بضيف حاضر"
+},
+{
+"k": "D",
+"t": "Continue talking while checking the booking",
+"note": "الكلام مع انتباه ناقص أسوأ من الاثنين"
+}
+]
+},
+{
+"id": 2,
+"sec": "sec1",
+"q": "A hotel employee disagrees with a supervisor's suggestion during a briefing. Professional conduct requires the employee to:",
+"opts": [
+{
+"k": "A",
+"t": "Raise the concern calmly and respectfully"
+},
+{
+"k": "B",
+"t": "Make a joke about the suggestion"
+},
+{
+"k": "C",
+"t": "Complain to colleagues afterwards"
+},
+{
+"k": "D",
+"t": "Interrupt the supervisor repeatedly"
+}
+],
+"key": "A",
+"ansText": "Raise the concern calmly and respectfully",
+"tr": "موظف في فندق يختلف مع اقتراح مشرفه في اجتماع قصير. السلوك المهني يقتضي أن:",
+"why": "يعبّر عن اعتراضه بهدوء واحترام، وهو نص آداب العمل",
+"wrongs": [
+{
+"k": "B",
+"t": "Make a joke about the suggestion",
+"note": "السخرية من اقتراح المشرف قلة احترام"
+},
+{
+"k": "C",
+"t": "Complain to colleagues afterwards",
+"note": "الشكوى خلف الظهر من سياسات العمل المرفوضة"
+},
+{
+"k": "D",
+"t": "Interrupt the supervisor repeatedly",
+"note": "المقاطعة المتكررة تنافي احترام الرؤساء"
+}
+]
+},
+{
+"id": 3,
+"sec": "sec1",
+"q": "An employee needs to enter the hotel manager's office. The appropriate first action is to:",
+"opts": [
+{
+"k": "A",
+"t": "Enter without making a sound"
+},
+{
+"k": "B",
+"t": "Look through the window"
+},
+{
+"k": "C",
+"t": "Knock and wait for permission"
+},
+{
+"k": "D",
+"t": "Ask a colleague to open the door"
+}
+],
+"key": "C",
+"ansText": "Knock and wait for permission",
+"tr": "موظف يحتاج دخول مكتب مدير الفندق. أول تصرف صحيح أن:",
+"why": "يطرق وينتظر الإذن، وهذا نص قاعدة آداب العمل",
+"wrongs": [
+{
+"k": "A",
+"t": "Enter without making a sound",
+"note": "الدخول بصمت انتهاك لخصوصية المكتب"
+},
+{
+"k": "B",
+"t": "Look through the window",
+"note": "التلصص من النافذة انتهاك للخصوصية"
+},
+{
+"k": "D",
+"t": "Ask a colleague to open the door",
+"note": "توكيل زميل لا يُغني عن الاستئذان"
+}
+]
+},
+{
+"id": 4,
+"sec": "sec1",
+"q": "A staff member's phone rings loudly at the reception desk. The best preventive practice is to:",
+"opts": [
+{
+"k": "A",
+"t": "Use the loudest ringtone"
+},
+{
+"k": "B",
+"t": "Answer every call immediately"
+},
+{
+"k": "C",
+"t": "Keep the phone on silent or vibration mode"
+},
+{
+"k": "D",
+"t": "Leave the phone ringing"
+}
+],
+"key": "C",
+"ansText": "Keep the phone on silent or vibration mode",
+"tr": "هاتف موظف يرن بصوت عالٍ على مكتب الاستقبال. أفضل وقاية أن:",
+"why": "الصامت أو الاهتزاز هو المطلوب في مكان العمل",
+"wrongs": [
+{
+"k": "A",
+"t": "Use the loudest ringtone",
+"note": "أعلى نغمة أسوأ خيار على الإطلاق"
+},
+{
+"k": "B",
+"t": "Answer every call immediately",
+"note": "الرد على كل مكالمة فورًا غير عملي"
+},
+{
+"k": "D",
+"t": "Leave the phone ringing",
+"note": "تركه يرن يزعج الضيوف والزملاء"
+}
+]
+},
+{
+"id": 5,
+"sec": "sec1",
+"q": "A colleague leaves a file on a shared desk. Another employee needs its contents. The appropriate action is to:",
+"opts": [
+{
+"k": "A",
+"t": "Ask permission before opening it"
+},
+{
+"k": "B",
+"t": "Read it because the desk is shared"
+},
+{
+"k": "C",
+"t": "Photograph the pages"
+},
+{
+"k": "D",
+"t": "Take it to another department"
+}
+],
+"key": "A",
+"ansText": "Ask permission before opening it",
+"tr": "زميل ترك ملفًا على مكتب مشترك، وموظف آخر يحتاج محتواه. التصرف الصحيح أن:",
+"why": "الاستئذان قبل الفتح هو القاعدة",
+"wrongs": [
+{
+"k": "B",
+"t": "Read it because the desk is shared",
+"note": "المكتب المشترك لا يبيح قراءة ملفات الغير"
+},
+{
+"k": "C",
+"t": "Photograph the pages",
+"note": "التصوير بلا إذن أسوأ من القراءة"
+},
+{
+"k": "D",
+"t": "Take it to another department",
+"note": "نقله لقسم آخر بلا إذن غير مقبول"
+}
+]
+},
+{
+"id": 6,
+"sec": "sec1",
+"q": "A food-and-beverage employee coughs while serving guests. The appropriate response is to:",
+"opts": [
+{
+"k": "A",
+"t": "Continue serving without covering the mouth"
+},
+{
+"k": "B",
+"t": "Turn away and cover the mouth with a tissue"
+},
+{
+"k": "C",
+"t": "Touch service items after covering the mouth by hand"
+},
+{
+"k": "D",
+"t": "Make a joke to the guests"
+}
+],
+"key": "B",
+"ansText": "Turn away and cover the mouth with a tissue",
+"tr": "موظف أغذية ومشروبات يسعل وهو يخدم الضيوف. التصرف الصحيح أن:",
+"why": "يستدير ويغطي فمه بمنديل، وهو نص التوجيه",
+"wrongs": [
+{
+"k": "A",
+"t": "Continue serving without covering the mouth",
+"note": "السعال دون تغطية الفم مخالف صريح"
+},
+{
+"k": "C",
+"t": "Touch service items after covering the mouth by hand",
+"note": "تغطية الفم باليد ثم لمس أدوات الخدمة ينقل التلوث"
+},
+{
+"k": "D",
+"t": "Make a joke to the guests",
+"note": "التعليق المضحك لا يصلح أمام الضيوف"
+}
+]
+},
+{
+"id": 7,
+"sec": "sec1",
+"q": "Two hotel employees disagree about shift arrangements. A constructive approach is to:",
+"opts": [
+{
+"k": "A",
+"t": "Blame each other in front of guests"
+},
+{
+"k": "B",
+"t": "Discuss the issue calmly and seek agreement"
+},
+{
+"k": "C",
+"t": "Spread the disagreement among coworkers"
+},
+{
+"k": "D",
+"t": "Stop communicating"
+}
+],
+"key": "B",
+"ansText": "Discuss the issue calmly and seek agreement",
+"tr": "موظفان يختلفان على ترتيب المناوبات. الأسلوب البنّاء أن:",
+"why": "المناقشة الهادئة والوصول لاتفاق مقبول للطرفين",
+"wrongs": [
+{
+"k": "A",
+"t": "Blame each other in front of guests",
+"note": "تبادل اللوم أمام الضيوف يهدم الثقة"
+},
+{
+"k": "C",
+"t": "Spread the disagreement among coworkers",
+"note": "نشر الخلاف بين الزملاء سياسة عمل سيئة"
+},
+{
+"k": "D",
+"t": "Stop communicating",
+"note": "قطع التواصل لا يحل الخلاف"
+}
+]
+},
+{
+"id": 8,
+"sec": "sec1",
+"q": "A workstation is cluttered with unlabelled documents. The best improvement is to:",
+"opts": [
+{
+"k": "A",
+"t": "Keep every paper on the desk"
+},
+{
+"k": "B",
+"t": "Organise documents in labelled storage and remove waste"
+},
+{
+"k": "C",
+"t": "Move documents to a colleague's desk"
+},
+{
+"k": "D",
+"t": "Discard all files immediately"
+}
+],
+"key": "B",
+"ansText": "Organise documents in labelled storage and remove waste",
+"tr": "مكان عمل مزدحم بأوراق بلا عناوين. أفضل تحسين أن:",
+"why": "ترتيبها في أماكن معنونة والتخلص من الفائض",
+"wrongs": [
+{
+"k": "A",
+"t": "Keep every paper on the desk",
+"note": "إبقاء كل الأوراق يزيد الفوضى"
+},
+{
+"k": "C",
+"t": "Move documents to a colleague's desk",
+"note": "نقلها لمكتب زميل ليس حلًا"
+},
+{
+"k": "D",
+"t": "Discard all files immediately",
+"note": "إتلاف كل الملفات فورًا تصرف متهور"
+}
+]
+},
+{
+"id": 9,
+"sec": "sec1",
+"q": "An employee arrives late for a scheduled operations meeting. This behaviour most directly affects:",
+"opts": [
+{
+"k": "A",
+"t": "Room occupancy"
+},
+{
+"k": "B",
+"t": "Menu planning"
+},
+{
+"k": "C",
+"t": "Professional discipline and respect for colleagues' time"
+},
+{
+"k": "D",
+"t": "Flag arrangement"
+}
+],
+"key": "C",
+"ansText": "Professional discipline and respect for colleagues' time",
+"tr": "موظف يتأخر عن اجتماع تشغيلي مجدول. هذا السلوك يؤثر مباشرة على:",
+"why": "الانضباط المهني واحترام وقت الزملاء",
+"wrongs": [
+{
+"k": "A",
+"t": "Room occupancy",
+"note": "نسبة إشغال الغرف لا علاقة لها بالتأخر"
+},
+{
+"k": "B",
+"t": "Menu planning",
+"note": "تخطيط القوائم لا علاقة له بالتأخر"
+},
+{
+"k": "D",
+"t": "Flag arrangement",
+"note": "ترتيب الأعلام لا علاقة له بالتأخر"
+}
+]
+},
+{
+"id": 10,
+"sec": "sec1",
+"q": "During a staff meal, one employee begins eating before others receive their food. A more considerate practice is to:",
+"opts": [
+{
+"k": "A",
+"t": "Wait until the others have received their meals"
+},
+{
+"k": "B",
+"t": "Ask others to hurry"
+},
+{
+"k": "C",
+"t": "Start eating without speaking"
+},
+{
+"k": "D",
+"t": "Leave the table"
+}
+],
+"key": "A",
+"ansText": "Wait until the others have received their meals",
+"tr": "في وجبة الموظفين، بدأ أحدهم الأكل قبل أن يستلم الباقي طعامهم. الأكثر مراعاة أن:",
+"why": "ينتظر حتى يستلم الآخرون طعامهم، وهو نص التوجيه",
+"wrongs": [
+{
+"k": "B",
+"t": "Ask others to hurry",
+"note": "استعجال الآخرين قلة ذوق"
+},
+{
+"k": "C",
+"t": "Start eating without speaking",
+"note": "الأكل بصمت دون انتظار مخالف"
+},
+{
+"k": "D",
+"t": "Leave the table",
+"note": "ترك المائدة تصرف غير مبرر"
+}
+]
+},
+{
+"id": 11,
+"sec": "sec1",
+"q": "An outside acquaintance requests confidential guest information. The employee should:",
+"opts": [
+{
+"k": "A",
+"t": "Share the room number only"
+},
+{
+"k": "B",
+"t": "Decline to disclose information to an unauthorised person"
+},
+{
+"k": "C",
+"t": "Send the information through a personal account"
+},
+{
+"k": "D",
+"t": "Ask another employee to provide it"
+}
+],
+"key": "B",
+"ansText": "Decline to disclose information to an unauthorised person",
+"tr": "شخص من خارج الفندق يطلب معلومات سرية عن ضيف. على الموظف أن:",
+"why": "يرفض الإفصاح لغير المصرح لهم",
+"wrongs": [
+{
+"k": "A",
+"t": "Share the room number only",
+"note": "رقم الغرفة وحده معلومة سرية لا تُشارك"
+},
+{
+"k": "C",
+"t": "Send the information through a personal account",
+"note": "الإرسال من حساب شخصي تسريب صريح"
+},
+{
+"k": "D",
+"t": "Ask another employee to provide it",
+"note": "توكيل زميل لا يبيح التسريب"
+}
+]
+},
+{
+"id": 12,
+"sec": "sec1",
+"q": "An employee takes office stationery home for personal use. This conflicts with the principle that:",
+"opts": [
+{
+"k": "A",
+"t": "Employees should label personal belongings"
+},
+{
+"k": "B",
+"t": "Stationery belongs at reception"
+},
+{
+"k": "C",
+"t": "Personal tasks should be done during breaks"
+},
+{
+"k": "D",
+"t": "Office resources are intended for work purposes"
+}
+],
+"key": "D",
+"ansText": "Office resources are intended for work purposes",
+"tr": "موظف يأخذ أدوات مكتبية إلى البيت للاستخدام الشخصي. هذا يتعارض مع مبدأ أن:",
+"why": "موارد المكتب للعمل فقط، وأخذها كالسرقة",
+"wrongs": [
+{
+"k": "A",
+"t": "Employees should label personal belongings",
+"note": "وسم المتعلقات الشخصية لا علاقة له بالموضوع"
+},
+{
+"k": "B",
+"t": "Stationery belongs at reception",
+"note": "لا قاعدة تقول إن الأدوات تبقى في الاستقبال"
+},
+{
+"k": "C",
+"t": "Personal tasks should be done during breaks",
+"note": "المهام الشخصية في الاستراحة لا علاقة لها"
+}
+]
+},
+{
+"id": 13,
+"sec": "sec1",
+"q": "At closing time, an employee leaves lights and office equipment running unnecessarily. The appropriate practice is to:",
+"opts": [
+{
+"k": "A",
+"t": "Leave them on for the next shift"
+},
+{
+"k": "B",
+"t": "Ask security to manage every device"
+},
+{
+"k": "C",
+"t": "Switch off equipment and lights as required"
+},
+{
+"k": "D",
+"t": "Unplug equipment while it is operating"
+}
+],
+"key": "C",
+"ansText": "Switch off equipment and lights as required",
+"tr": "في نهاية اليوم، يترك موظف الأنوار والأجهزة تعمل بلا داعٍ. التصرف الصحيح أن:",
+"why": "إطفاء الأجهزة والأنوار كما هو مطلوب",
+"wrongs": [
+{
+"k": "A",
+"t": "Leave them on for the next shift",
+"note": "تركها للوردية التالية إسراف في الطاقة"
+},
+{
+"k": "B",
+"t": "Ask security to manage every device",
+"note": "الأمن ليس مسؤولًا عن كل جهاز"
+},
+{
+"k": "D",
+"t": "Unplug equipment while it is operating",
+"note": "فصل الجهاز وهو يعمل يضر به"
+}
+]
+},
+{
+"id": 14,
+"sec": "sec2",
+"q": "A candidate is scheduled for a telephone interview for a hotel position. Suitable preparation includes:",
+"opts": [
+{
+"k": "A",
+"t": "Taking the call in a noisy restaurant"
+},
+{
+"k": "B",
+"t": "Avoiding written notes"
+},
+{
+"k": "C",
+"t": "Asking for a call back without reason"
+},
+{
+"k": "D",
+"t": "Keeping the resume nearby and moving to a quiet place"
+}
+],
+"key": "D",
+"ansText": "Keeping the resume nearby and moving to a quiet place",
+"tr": "مرشح لديه مقابلة هاتفية لوظيفة في فندق. التحضير المناسب يشمل:",
+"why": "السيرة أمامه ومكان هادئ، وهو نص التوجيه",
+"wrongs": [
+{
+"k": "A",
+"t": "Taking the call in a noisy restaurant",
+"note": "مكان صاخب يفسد المقابلة"
+},
+{
+"k": "B",
+"t": "Avoiding written notes",
+"note": "تجنّب الملاحظات المكتوبة خطأ، والمنهج يشجع القلم والورقة"
+},
+{
+"k": "C",
+"t": "Asking for a call back without reason",
+"note": "طلب إعادة الاتصال بلا سبب غير مقبول"
+}
+]
+},
+{
+"id": 15,
+"sec": "sec2",
+"q": "A candidate reaches the interview venue late because transport was not arranged. A more professional approach would have been to:",
+"opts": [
+{
+"k": "A",
+"t": "Arrive at the end of the interview"
+},
+{
+"k": "B",
+"t": "Ask another candidate to explain"
+},
+{
+"k": "C",
+"t": "Plan the journey and arrive before the scheduled time"
+},
+{
+"k": "D",
+"t": "Wait outside until called"
+}
+],
+"key": "C",
+"ansText": "Plan the journey and arrive before the scheduled time",
+"tr": "وصل مرشح إلى مكان المقابلة متأخرًا لأن المواصلات لم تُرتّب. الأنسب كان أن:",
+"why": "التخطيط للرحلة والحضور قبل الموعد",
+"wrongs": [
+{
+"k": "A",
+"t": "Arrive at the end of the interview",
+"note": "الحضور في نهاية المقابلة خاطئ"
+},
+{
+"k": "B",
+"t": "Ask another candidate to explain",
+"note": "تكليف مرشح آخر بالشرح غير مقبول"
+},
+{
+"k": "D",
+"t": "Wait outside until called",
+"note": "الانتظار بالخارج دون إبلاغ ليس حلًا"
+}
+]
+},
+{
+"id": 16,
+"sec": "sec2",
+"q": "A hotel applicant is selecting clothes for an interview. The most appropriate choice is:",
+"opts": [
+{
+"k": "A",
+"t": "Beachwear"
+},
+{
+"k": "B",
+"t": "Clothing chosen only for fashion"
+},
+{
+"k": "C",
+"t": "Sportswear"
+},
+{
+"k": "D",
+"t": "Professional, neat clothing and polished shoes"
+}
+],
+"key": "D",
+"ansText": "Professional, neat clothing and polished shoes",
+"tr": "متقدم لوظيفة في فندق يختار ملابس المقابلة. الأنسب:",
+"why": "ملابس مهنية أنيقة وحذاء ملمّع",
+"wrongs": [
+{
+"k": "A",
+"t": "Beachwear",
+"note": "ملابس الشاطئ غير لائقة إطلاقًا"
+},
+{
+"k": "B",
+"t": "Clothing chosen only for fashion",
+"note": "الاختيار للموضة وحدها غير مهني"
+},
+{
+"k": "C",
+"t": "Sportswear",
+"note": "الملابس الرياضية غير لائقة للمقابلة"
+}
+]
+},
+{
+"id": 17,
+"sec": "sec2",
+"q": "On entering the interview room, a candidate should create a positive impression by:",
+"opts": [
+{
+"k": "A",
+"t": "Discussing salary immediately"
+},
+{
+"k": "B",
+"t": "Greeting the interviewer warmly and confidently"
+},
+{
+"k": "C",
+"t": "Sitting before being invited"
+},
+{
+"k": "D",
+"t": "Avoiding any greeting"
+}
+],
+"key": "B",
+"ansText": "Greeting the interviewer warmly and confidently",
+"tr": "عند دخول غرفة المقابلة، يترك المرشح انطباعًا إيجابيًا بأن:",
+"why": "يسلّم على المُحاوِر بحرارة وثقة",
+"wrongs": [
+{
+"k": "A",
+"t": "Discussing salary immediately",
+"note": "مناقشة الراتب فورًا غير لائقة"
+},
+{
+"k": "C",
+"t": "Sitting before being invited",
+"note": "الجلوس قبل الدعوة مخالف للتوجيه"
+},
+{
+"k": "D",
+"t": "Avoiding any greeting",
+"note": "تجاهل التحية خطأ واضح"
+}
+]
+},
+{
+"id": 18,
+"sec": "sec2",
+"q": "The interviewer has not yet offered a seat. The candidate should:",
+"opts": [
+{
+"k": "A",
+"t": "Wait until invited to sit"
+},
+{
+"k": "B",
+"t": "Sit in the interviewer's chair"
+},
+{
+"k": "C",
+"t": "Remain standing throughout"
+},
+{
+"k": "D",
+"t": "Choose any seat"
+}
+],
+"key": "A",
+"ansText": "Wait until invited to sit",
+"tr": "لم يعرض المُحاوِر مقعدًا بعد. على المرشح أن:",
+"why": "ينتظر حتى يُدعى للجلوس",
+"wrongs": [
+{
+"k": "B",
+"t": "Sit in the interviewer's chair",
+"note": "الجلوس على مقعد المُحاوِر تجاوز"
+},
+{
+"k": "C",
+"t": "Remain standing throughout",
+"note": "الوقوف طوال المقابلة غير مطلوب"
+},
+{
+"k": "D",
+"t": "Choose any seat",
+"note": "اختيار أي مقعد مخالف للقاعدة"
+}
+]
+},
+{
+"id": 19,
+"sec": "sec2",
+"q": "A candidate wants to demonstrate attentiveness during an interview. Suitable non-verbal behaviour includes:",
+"opts": [
+{
+"k": "A",
+"t": "Appropriate eye contact and attentive posture"
+},
+{
+"k": "B",
+"t": "Looking repeatedly at the door"
+},
+{
+"k": "C",
+"t": "Checking messages"
+},
+{
+"k": "D",
+"t": "Turning away from the interviewer"
+}
+],
+"key": "A",
+"ansText": "Appropriate eye contact and attentive posture",
+"tr": "مرشح يريد إظهار انتباهه في المقابلة. السلوك غير اللفظي المناسب:",
+"why": "تواصل بصري مناسب وجلسة منتبهة",
+"wrongs": [
+{
+"k": "B",
+"t": "Looking repeatedly at the door",
+"note": "النظر للباب باستمرار يشتت الانتباه"
+},
+{
+"k": "C",
+"t": "Checking messages",
+"note": "تفقد الرسائل قلة احترام"
+},
+{
+"k": "D",
+"t": "Turning away from the interviewer",
+"note": "الالتفاف بعيدًا عن المُحاوِر خطأ"
+}
+]
+},
+{
+"id": 20,
+"sec": "sec2",
+"q": "An interviewer asks about a skill the candidate does not possess. The most ethical response is to:",
+"opts": [
+{
+"k": "A",
+"t": "Invent an example"
+},
+{
+"k": "B",
+"t": "Blame a former employer"
+},
+{
+"k": "C",
+"t": "Answer honestly and explain willingness to learn"
+},
+{
+"k": "D",
+"t": "Change the subject"
+}
+],
+"key": "C",
+"ansText": "Answer honestly and explain willingness to learn",
+"tr": "سُئل المرشح عن مهارة لا يملكها. الإجابة الأكثر أخلاقية أن:",
+"why": "يجيب بصدق ويشرح استعداده للتعلم",
+"wrongs": [
+{
+"k": "A",
+"t": "Invent an example",
+"note": "اختراع مثال كذب صريح"
+},
+{
+"k": "B",
+"t": "Blame a former employer",
+"note": "لوم صاحب عمل سابق غير مهني"
+},
+{
+"k": "D",
+"t": "Change the subject",
+"note": "تغيير الموضوع مراوغة"
+}
+]
+},
+{
+"id": 21,
+"sec": "sec2",
+"q": "A candidate uses slang throughout a formal interview. A more appropriate approach is to:",
+"opts": [
+{
+"k": "A",
+"t": "Speak more loudly"
+},
+{
+"k": "B",
+"t": "Use unexplained technical terms"
+},
+{
+"k": "C",
+"t": "Use professional and polite language"
+},
+{
+"k": "D",
+"t": "Avoid complete sentences"
+}
+],
+"key": "C",
+"ansText": "Use professional and polite language",
+"tr": "مرشح يستخدم لغة عامية طوال مقابلة رسمية. الأنسب أن:",
+"why": "لغة مهنية ومهذبة، وهو نص التوجيه",
+"wrongs": [
+{
+"k": "A",
+"t": "Speak more loudly",
+"note": "رفع الصوت لا يصلح العامية"
+},
+{
+"k": "B",
+"t": "Use unexplained technical terms",
+"note": "مصطلحات غير مشروحة تربك المُحاوِر"
+},
+{
+"k": "D",
+"t": "Avoid complete sentences",
+"note": "تجنب الجمل الكاملة خطأ"
+}
+]
+},
+{
+"id": 22,
+"sec": "sec2",
+"q": "A candidate's phone rings during an interview. This could have been prevented by:",
+"opts": [
+{
+"k": "A",
+"t": "Leaving the phone with another candidate"
+},
+{
+"k": "B",
+"t": "Setting it to silent before the interview"
+},
+{
+"k": "C",
+"t": "Keeping it on speaker"
+},
+{
+"k": "D",
+"t": "Answering quickly"
+}
+],
+"key": "B",
+"ansText": "Setting it to silent before the interview",
+"tr": "رنّ هاتف المرشح داخل المقابلة. كان يمكن تفادي ذلك بـ:",
+"why": "وضعه على الصامت قبل المقابلة",
+"wrongs": [
+{
+"k": "A",
+"t": "Leaving the phone with another candidate",
+"note": "تركه مع مرشح آخر غير آمن"
+},
+{
+"k": "C",
+"t": "Keeping it on speaker",
+"note": "السماعة الخارجية أسوأ الخيارات"
+},
+{
+"k": "D",
+"t": "Answering quickly",
+"note": "الرد السريع غير مقبول داخل المقابلة"
+}
+]
+},
+{
+"id": 23,
+"sec": "sec2",
+"q": "A candidate arrives with a folded resume and loose certificates. Better preparation involves:",
+"opts": [
+{
+"k": "A",
+"t": "Leaving documents at reception"
+},
+{
+"k": "B",
+"t": "Carrying only a photograph"
+},
+{
+"k": "C",
+"t": "Keeping the resume in a folder with relevant documents"
+},
+{
+"k": "D",
+"t": "Handing over papers in any order"
+}
+],
+"key": "C",
+"ansText": "Keeping the resume in a folder with relevant documents",
+"tr": "جاء المرشح بسيرة مطوية وشهادات مبعثرة. التحضير الأفضل يشمل:",
+"why": "السيرة في ملف مع المستندات اللازمة",
+"wrongs": [
+{
+"k": "A",
+"t": "Leaving documents at reception",
+"note": "ترك المستندات في الاستقبال خطأ"
+},
+{
+"k": "B",
+"t": "Carrying only a photograph",
+"note": "صورة شخصية فقط لا تكفي"
+},
+{
+"k": "D",
+"t": "Handing over papers in any order",
+"note": "تسليم الأوراق بأي ترتيب غير منظم"
+}
+]
+},
+{
+"id": 24,
+"sec": "sec2",
+"q": "A candidate finishes an interview and prepares to leave. Appropriate closing behaviour is to:",
+"opts": [
+{
+"k": "A",
+"t": "Thank the interviewer"
+},
+{
+"k": "B",
+"t": "Ask the interviewer to complete the application"
+},
+{
+"k": "C",
+"t": "Leave without speaking"
+},
+{
+"k": "D",
+"t": "Criticise the questions"
+}
+],
+"key": "A",
+"ansText": "Thank the interviewer",
+"tr": "انتهت المقابلة ويستعد المرشح للمغادرة. سلوك الختام المناسب أن:",
+"why": "يشكر المُحاوِر",
+"wrongs": [
+{
+"k": "B",
+"t": "Ask the interviewer to complete the application",
+"note": "مطالبته بإكمال الطلب تجاوز"
+},
+{
+"k": "C",
+"t": "Leave without speaking",
+"note": "الخروج دون كلام خطأ"
+},
+{
+"k": "D",
+"t": "Criticise the questions",
+"note": "نقد الأسئلة غير لائق"
+}
+]
+},
+{
+"id": 25,
+"sec": "sec2",
+"q": "A candidate becomes nervous after a difficult question. The most suitable response is to:",
+"opts": [
+{
+"k": "A",
+"t": "Rush into an unrelated answer"
+},
+{
+"k": "B",
+"t": "Remain calm and respond thoughtfully"
+},
+{
+"k": "C",
+"t": "End the interview"
+},
+{
+"k": "D",
+"t": "Pretend not to hear"
+}
+],
+"key": "B",
+"ansText": "Remain calm and respond thoughtfully",
+"tr": "ارتّبك المرشح بعد سؤال صعب. الأنسب أن:",
+"why": "يهدأ ويرد بعد تفكير",
+"wrongs": [
+{
+"k": "A",
+"t": "Rush into an unrelated answer",
+"note": "الاندفاع لإجابة غير متعلقة خطأ"
+},
+{
+"k": "C",
+"t": "End the interview",
+"note": "إنهاء المقابلة تصرف متسرع"
+},
+{
+"k": "D",
+"t": "Pretend not to hear",
+"note": "التظاهر بعدم السماع مراوغة"
+}
+]
+},
+{
+"id": 26,
+"sec": "sec3",
+"q": "A hotel department head invites staff to a meeting about improving guest service. Before attending, employees should:",
+"opts": [
+{
+"k": "A",
+"t": "Prepare notes after the meeting"
+},
+{
+"k": "B",
+"t": "Wait for colleagues to explain the agenda"
+},
+{
+"k": "C",
+"t": "Attend without knowing the topic"
+},
+{
+"k": "D",
+"t": "Find out the purpose and prepare in advance"
+}
+],
+"key": "D",
+"ansText": "Find out the purpose and prepare in advance",
+"tr": "رئيس قسم في فندق يدعو الموظفين لاجتماع عن تحسين خدمة الضيوف. قبل الحضور عليهم أن:",
+"why": "يعرفوا الغرض ويحضّروا مسبقًا",
+"wrongs": [
+{
+"k": "A",
+"t": "Prepare notes after the meeting",
+"note": "تحضير الملاحظات بعد الاجتماع متأخر"
+},
+{
+"k": "B",
+"t": "Wait for colleagues to explain the agenda",
+"note": "انتظار الزملاء لشرح الأجندة سلبي"
+},
+{
+"k": "C",
+"t": "Attend without knowing the topic",
+"note": "الحضور دون معرفة الموضوع خطأ"
+}
+]
+},
+{
+"id": 27,
+"sec": "sec3",
+"q": "A meeting organiser circulates an agenda before the meeting. This enables participants to:",
+"opts": [
+{
+"k": "A",
+"t": "Avoid attending"
+},
+{
+"k": "B",
+"t": "Prepare for the issues to be discussed"
+},
+{
+"k": "C",
+"t": "Replace the meeting minutes"
+},
+{
+"k": "D",
+"t": "Choose the chairperson"
+}
+],
+"key": "B",
+"ansText": "Prepare for the issues to be discussed",
+"tr": "منظّم الاجتماع يوزّع جدول الأعمال قبل الاجتماع. هذا يتيح للمشاركين:",
+"why": "الاستعداد للموضوعات المطروحة",
+"wrongs": [
+{
+"k": "A",
+"t": "Avoid attending",
+"note": "تفادي الحضور ليس الغرض"
+},
+{
+"k": "C",
+"t": "Replace the meeting minutes",
+"note": "استبدال المحضر غير صحيح"
+},
+{
+"k": "D",
+"t": "Choose the chairperson",
+"note": "اختيار الرئيس ليس الغرض"
+}
+]
+},
+{
+"id": 28,
+"sec": "sec3",
+"q": "A meeting has no clear agenda and discussion repeatedly moves away from its purpose. The best improvement is to:",
+"opts": [
+{
+"k": "A",
+"t": "Set clear issues and keep discussion focused"
+},
+{
+"k": "B",
+"t": "Allow unlimited discussion"
+},
+{
+"k": "C",
+"t": "End without decisions"
+},
+{
+"k": "D",
+"t": "Invite unrelated departments"
+}
+],
+"key": "A",
+"ansText": "Set clear issues and keep discussion focused",
+"tr": "اجتماع بلا أجندة واضحة والنقاش يخرج عن غرضه باستمرار. أفضل تحسين أن:",
+"why": "تحديد موضوعات واضحة والالتزام بها",
+"wrongs": [
+{
+"k": "B",
+"t": "Allow unlimited discussion",
+"note": "ترك النقاش مفتوحًا يزيد الفوضى"
+},
+{
+"k": "C",
+"t": "End without decisions",
+"note": "الانتهاء دون قرارات إهدار للوقت"
+},
+{
+"k": "D",
+"t": "Invite unrelated departments",
+"note": "دعوة أقسام غير معنية تشتيت"
+}
+]
+},
+{
+"id": 29,
+"sec": "sec3",
+"q": "A participant's phone rings during a meeting. Respect for the group requires the participant to:",
+"opts": [
+{
+"k": "A",
+"t": "Answer immediately"
+},
+{
+"k": "B",
+"t": "Keep the phone on silent or vibration mode"
+},
+{
+"k": "C",
+"t": "Use speaker mode"
+},
+{
+"k": "D",
+"t": "Ask the chairperson to pause"
+}
+],
+"key": "B",
+"ansText": "Keep the phone on silent or vibration mode",
+"tr": "رنّ هاتف مشارك داخل الاجتماع. احترام الجماعة يقتضي أن:",
+"why": "يضع الهاتف على الصامت أو الاهتزاز",
+"wrongs": [
+{
+"k": "A",
+"t": "Answer immediately",
+"note": "الرد فورًا مخالف للتوجيه"
+},
+{
+"k": "C",
+"t": "Use speaker mode",
+"note": "السماعة الخارجية أسوأ"
+},
+{
+"k": "D",
+"t": "Ask the chairperson to pause",
+"note": "طلب إيقاف الاجتماع بلا داعٍ غير مبرر"
+}
+]
+},
+{
+"id": 30,
+"sec": "sec3",
+"q": "A participant receives an urgent call during a meeting. According to the course guidance, answering is appropriate when:",
+"opts": [
+{
+"k": "A",
+"t": "The call is an emergency"
+},
+{
+"k": "B",
+"t": "The participant is bored"
+},
+{
+"k": "C",
+"t": "The caller is a friend"
+},
+{
+"k": "D",
+"t": "The discussion is important"
+}
+],
+"key": "A",
+"ansText": "The call is an emergency",
+"tr": "تلقى مشارك مكالمة عاجلة داخل الاجتماع. حسب المنهج، الرد يكون مناسبًا عندما:",
+"why": "تكون المكالمة حالة طارئة، وهو الاستثناء الوحيد",
+"wrongs": [
+{
+"k": "B",
+"t": "The participant is bored",
+"note": "شعور المشارك بالملل ليس سببًا"
+},
+{
+"k": "C",
+"t": "The caller is a friend",
+"note": "كون المتصل صديقًا ليس سببًا"
+},
+{
+"k": "D",
+"t": "The discussion is important",
+"note": "أهمية النقاش لا تبرر الرد"
+}
+]
+},
+{
+"id": 31,
+"sec": "sec3",
+"q": "An employee enters after a meeting has started and causes a disturbance. The main problem is that this action:",
+"opts": [
+{
+"k": "A",
+"t": "Improves the meeting's energy"
+},
+{
+"k": "B",
+"t": "Helps manage time"
+},
+{
+"k": "C",
+"t": "Repeats the agenda"
+},
+{
+"k": "D",
+"t": "Interrupts and distracts participants"
+}
+],
+"key": "D",
+"ansText": "Interrupts and distracts participants",
+"tr": "دخل موظف بعد بدء الاجتماع وأحدث إزعاجًا. المشكلة الأساسية أن هذا التصرف:",
+"why": "يقاطع المشاركين ويشتت انتباههم",
+"wrongs": [
+{
+"k": "A",
+"t": "Improves the meeting's energy",
+"note": "تحسين طاقة الاجتماع غير صحيح"
+},
+{
+"k": "B",
+"t": "Helps manage time",
+"note": "مساعدة إدارة الوقت غير صحيحة"
+},
+{
+"k": "C",
+"t": "Repeats the agenda",
+"note": "تكرار الأجندة غير صحيح"
+}
+]
+},
+{
+"id": 32,
+"sec": "sec3",
+"q": "An employee wants to contribute to a discussion. The most appropriate behaviour is to:",
+"opts": [
+{
+"k": "A",
+"t": "Interrupt the speaker"
+},
+{
+"k": "B",
+"t": "Speak over colleagues"
+},
+{
+"k": "C",
+"t": "Listen and wait for an appropriate turn"
+},
+{
+"k": "D",
+"t": "Speak continuously"
+}
+],
+"key": "C",
+"ansText": "Listen and wait for an appropriate turn",
+"tr": "موظف يريد المشاركة في النقاش. السلوك الأنسب أن:",
+"why": "ينصت وينتظر دوره",
+"wrongs": [
+{
+"k": "A",
+"t": "Interrupt the speaker",
+"note": "مقاطعة المتحدث خطأ"
+},
+{
+"k": "B",
+"t": "Speak over colleagues",
+"note": "الحديث فوق الزملاء خطأ"
+},
+{
+"k": "D",
+"t": "Speak continuously",
+"note": "الكلام باستمرار استحواذ على الاجتماع"
+}
+]
+},
+{
+"id": 33,
+"sec": "sec3",
+"q": "The chairperson is presenting important instructions to hotel staff. Effective delivery requires:",
+"opts": [
+{
+"k": "A",
+"t": "Speaking as quickly as possible"
+},
+{
+"k": "B",
+"t": "A clear voice and suitable tone"
+},
+{
+"k": "C",
+"t": "Facing away from the group"
+},
+{
+"k": "D",
+"t": "Using a very low voice"
+}
+],
+"key": "B",
+"ansText": "A clear voice and suitable tone",
+"tr": "رئيس الجلسة يشرح تعليمات مهمة لموظفي الفندق. التوصيل الفعّال يتطلب:",
+"why": "صوتًا واضحًا ونبرة مناسبة",
+"wrongs": [
+{
+"k": "A",
+"t": "Speaking as quickly as possible",
+"note": "السرعة القصوى تُفقد المعلومة"
+},
+{
+"k": "C",
+"t": "Facing away from the group",
+"note": "مواجهة الحضور بالظهر خطأ"
+},
+{
+"k": "D",
+"t": "Using a very low voice",
+"note": "صوتًا خافتًا جدًا غير مسموع"
+}
+]
+},
+{
+"id": 34,
+"sec": "sec3",
+"q": "A meeting is intended to develop solutions to a service problem. An effective format is:",
+"opts": [
+{
+"k": "A",
+"t": "A one-way speech"
+},
+{
+"k": "B",
+"t": "A session limited to complaints"
+},
+{
+"k": "C",
+"t": "An interactive discussion allowing suggestions and feedback"
+},
+{
+"k": "D",
+"t": "A meeting without a defined topic"
+}
+],
+"key": "C",
+"ansText": "An interactive discussion allowing suggestions and feedback",
+"tr": "اجتماع هدفه وضع حلول لمشكلة خدمة. الشكل الفعّال أن يكون:",
+"why": "نقاشًا تفاعليًا يقبل المقترحات والتغذية الراجعة",
+"wrongs": [
+{
+"k": "A",
+"t": "A one-way speech",
+"note": "خطاب من طرف واحد غير تفاعلي"
+},
+{
+"k": "B",
+"t": "A session limited to complaints",
+"note": "جلسة شكاوى فقط لا تنتج حلولًا"
+},
+{
+"k": "D",
+"t": "A meeting without a defined topic",
+"note": "اجتماعًا بلا موضوع محدد"
+}
+]
+},
+{
+"id": 35,
+"sec": "sec3",
+"q": "At the end of a departmental meeting, employees need a reliable record of decisions. The appropriate document is:",
+"opts": [
+{
+"k": "A",
+"t": "The minutes of the meeting"
+},
+{
+"k": "B",
+"t": "A personal diary"
+},
+{
+"k": "C",
+"t": "An informal text message"
+},
+{
+"k": "D",
+"t": "A refreshments list"
+}
+],
+"key": "A",
+"ansText": "The minutes of the meeting",
+"tr": "في نهاية اجتماع قسم يحتاج الموظفون سجلًا موثوقًا للقرارات. المستند المناسب:",
+"why": "محضر الاجتماع",
+"wrongs": [
+{
+"k": "B",
+"t": "A personal diary",
+"note": "المفكرة الشخصية غير رسمية"
+},
+{
+"k": "C",
+"t": "An informal text message",
+"note": "الرسالة النصية غير رسمية"
+},
+{
+"k": "D",
+"t": "A refreshments list",
+"note": "قائمة المرطبات لا علاقة لها"
+}
+]
+},
+{
+"id": 36,
+"sec": "sec3",
+"q": "A training manager uses slides, graphs, and a projector during a staff meeting. These tools are intended to:",
+"opts": [
+{
+"k": "A",
+"t": "Replace preparation"
+},
+{
+"k": "B",
+"t": "Make the meeting longer"
+},
+{
+"k": "C",
+"t": "Prevent questions"
+},
+{
+"k": "D",
+"t": "Improve clarity and understanding"
+}
+],
+"key": "D",
+"ansText": "Improve clarity and understanding",
+"tr": "مدرب يستخدم شرائح ورسومًا بيانية وجهاز عرض في اجتماع للموظفين. هذه الأدوات هدفها:",
+"why": "تحسين الوضوح والفهم",
+"wrongs": [
+{
+"k": "A",
+"t": "Replace preparation",
+"note": "استبدال التحضير غير صحيح"
+},
+{
+"k": "B",
+"t": "Make the meeting longer",
+"note": "إطالة الاجتماع ليس الهدف"
+},
+{
+"k": "C",
+"t": "Prevent questions",
+"note": "منع الأسئلة خطأ"
+}
+]
+},
+{
+"id": 37,
+"sec": "sec3",
+"q": "A participant strongly disagrees with a colleague during a meeting. Professional conduct requires the participant to:",
+"opts": [
+{
+"k": "A",
+"t": "Make the discussion personal"
+},
+{
+"k": "B",
+"t": "Insult the colleague"
+},
+{
+"k": "C",
+"t": "Express disagreement politely and respect colleagues"
+},
+{
+"k": "D",
+"t": "Leave without explanation"
+}
+],
+"key": "C",
+"ansText": "Express disagreement politely and respect colleagues",
+"tr": "مشارك يختلف بقوة مع زميل داخل الاجتماع. السلوك المهني يقتضي أن:",
+"why": "يعبّر عن الاختلاف بأدب ويحترم الزملاء",
+"wrongs": [
+{
+"k": "A",
+"t": "Make the discussion personal",
+"note": "تحويل النقاش لشخصي خطأ"
+},
+{
+"k": "B",
+"t": "Insult the colleague",
+"note": "إهانة الزميل غير مقبولة"
+},
+{
+"k": "D",
+"t": "Leave without explanation",
+"note": "المغادرة دون توضيح غير مهني"
+}
+]
+},
+{
+"id": 38,
+"sec": "sec3",
+"q": "A participant attends a formal workplace meeting in very casual clothes. The more appropriate choice is:",
+"opts": [
+{
+"k": "A",
+"t": "Leisure clothing"
+},
+{
+"k": "B",
+"t": "A uniform from another job"
+},
+{
+"k": "C",
+"t": "Professional attire suitable for the workplace"
+},
+{
+"k": "D",
+"t": "Any clothing regardless of occasion"
+}
+],
+"key": "C",
+"ansText": "Professional attire suitable for the workplace",
+"tr": "حضر مشارك اجتماع عمل رسمي بملابس غير رسمية جدًا. الأنسب أن تكون:",
+"why": "ملابس مهنية تناسب مكان العمل",
+"wrongs": [
+{
+"k": "A",
+"t": "Leisure clothing",
+"note": "ملابس ترفيهية غير لائقة"
+},
+{
+"k": "B",
+"t": "A uniform from another job",
+"note": "زي وظيفة أخرى غير مناسب"
+},
+{
+"k": "D",
+"t": "Any clothing regardless of occasion",
+"note": "أي ملابس بغض النظر عن المناسبة خطأ"
+}
+]
+},
+{
+"id": 39,
+"sec": "sec4",
+"q": "A hotel manager wants departments to act on meeting decisions. The minutes should be:",
+"opts": [
+{
+"k": "A",
+"t": "Kept only by the chairperson"
+},
+{
+"k": "B",
+"t": "Shared only with friends"
+},
+{
+"k": "C",
+"t": "Discarded after the meeting"
+},
+{
+"k": "D",
+"t": "Prepared and circulated to relevant departments"
+}
+],
+"key": "D",
+"ansText": "Prepared and circulated to relevant departments",
+"tr": "مدير فندق يريد أن تنفّذ الأقسام قرارات الاجتماع. يجب أن يكون المحضر:",
+"why": "مُعدًّا وموزعًا على الأقسام المعنية",
+"wrongs": [
+{
+"k": "A",
+"t": "Kept only by the chairperson",
+"note": "حفظه عند الرئيس فقط لا ينفّذ القرارات"
+},
+{
+"k": "B",
+"t": "Shared only with friends",
+"note": "مشاركته مع الأصدقاء فقط خطأ"
+},
+{
+"k": "C",
+"t": "Discarded after the meeting",
+"note": "إتلافه بعد الاجتماع خطأ"
+}
+]
+},
+{
+"id": 40,
+"sec": "sec4",
+"q": "A hotel employee is about to send a public social media message. The best final step is to:",
+"opts": [
+{
+"k": "A",
+"t": "Forward it without checking"
+},
+{
+"k": "B",
+"t": "Add recipients automatically"
+},
+{
+"k": "C",
+"t": "Read the message carefully before sending"
+},
+{
+"k": "D",
+"t": "Publish it several times"
+}
+],
+"key": "C",
+"ansText": "Read the message carefully before sending",
+"tr": "موظف فندق على وشك إرسال رسالة عامة على السوشيال ميديا. أفضل خطوة أخيرة أن:",
+"why": "يقرأ الرسالة بعناية قبل الإرسال",
+"wrongs": [
+{
+"k": "A",
+"t": "Forward it without checking",
+"note": "إعادة الإرسال دون مراجعة خطأ"
+},
+{
+"k": "B",
+"t": "Add recipients automatically",
+"note": "إضافة المستقبلين تلقائيًا خطر"
+},
+{
+"k": "D",
+"t": "Publish it several times",
+"note": "نشرها عدة مرات إزعاج"
+}
+]
+},
+{
+"id": 41,
+"sec": "sec4",
+"q": "A student joins a professional hospitality discussion online. A suitable first action is to:",
+"opts": [
+{
+"k": "A",
+"t": "Introduce themselves appropriately"
+},
+{
+"k": "B",
+"t": "Post unrelated advertisements"
+},
+{
+"k": "C",
+"t": "Request private details"
+},
+{
+"k": "D",
+"t": "Send repeated greetings"
+}
+],
+"key": "A",
+"ansText": "Introduce themselves appropriately",
+"tr": "طالب ينضم لنقاش مهني عن الضيافة على الإنترنت. أول خطوة مناسبة أن:",
+"why": "يعرّف عن نفسه بطريقة لائقة",
+"wrongs": [
+{
+"k": "B",
+"t": "Post unrelated advertisements",
+"note": "نشر إعلانات غير متعلقة خطأ"
+},
+{
+"k": "C",
+"t": "Request private details",
+"note": "طلب تفاصيل خاصة انتهاك للخصوصية"
+},
+{
+"k": "D",
+"t": "Send repeated greetings",
+"note": "تكرار التحيات إزعاج"
+}
+]
+},
+{
+"id": 42,
+"sec": "sec4",
+"q": "A hotel employee wants to share a guest's photograph on a personal account. Respect for privacy requires the employee to:",
+"opts": [
+{
+"k": "A",
+"t": "Post it if attractive"
+},
+{
+"k": "B",
+"t": "Share it only with colleagues"
+},
+{
+"k": "C",
+"t": "Tag the guest without asking"
+},
+{
+"k": "D",
+"t": "Ask permission before sharing the picture"
+}
+],
+"key": "D",
+"ansText": "Ask permission before sharing the picture",
+"tr": "موظف فندق يريد نشر صورة ضيف على حسابه الشخصي. احترام الخصوصية يقتضي أن:",
+"why": "يستأذن قبل نشر الصورة",
+"wrongs": [
+{
+"k": "A",
+"t": "Post it if attractive",
+"note": "جمال الصورة ليس مبررًا للنشر"
+},
+{
+"k": "B",
+"t": "Share it only with colleagues",
+"note": "مشاركتها مع الزملاء فقط لا تكفي"
+},
+{
+"k": "C",
+"t": "Tag the guest without asking",
+"note": "وسم الضيف دون إذن خطأ"
+}
+]
+},
+{
+"id": 43,
+"sec": "sec4",
+"q": "A hotel promotes a package through social media. Ethical communication requires the hotel to:",
+"opts": [
+{
+"k": "A",
+"t": "Hide important conditions"
+},
+{
+"k": "B",
+"t": "Use exaggerated claims"
+},
+{
+"k": "C",
+"t": "Avoid customer questions"
+},
+{
+"k": "D",
+"t": "Present the offer honestly"
+}
+],
+"key": "D",
+"ansText": "Present the offer honestly",
+"tr": "فندق يعلن عرضًا عبر السوشيال ميديا. التواصل الأخلاقي يقتضي أن:",
+"why": "يعرض العرض بصدق",
+"wrongs": [
+{
+"k": "A",
+"t": "Hide important conditions",
+"note": "إخفاء الشروط المهمة تضليل"
+},
+{
+"k": "B",
+"t": "Use exaggerated claims",
+"note": "المبالغة في الوعود غير أخلاقية"
+},
+{
+"k": "C",
+"t": "Avoid customer questions",
+"note": "تجاهل أسئلة العملاء خطأ"
+}
+]
+},
+{
+"id": 44,
+"sec": "sec4",
+"q": "A user repeatedly posts insulting comments about another person online. This conflicts with the principle of:",
+"opts": [
+{
+"k": "A",
+"t": "Sharing useful information"
+},
+{
+"k": "B",
+"t": "Introducing oneself"
+},
+{
+"k": "C",
+"t": "Checking messages before sending"
+},
+{
+"k": "D",
+"t": "Respectful communication and avoiding online bullying"
+}
+],
+"key": "D",
+"ansText": "Respectful communication and avoiding online bullying",
+"tr": "مستخدم يكرر نشر تعليقات مسيئة عن شخص آخر على الإنترنت. هذا يتعارض مع مبدأ:",
+"why": "التواصل المحترم وتجنب التنمر الإلكتروني",
+"wrongs": [
+{
+"k": "A",
+"t": "Sharing useful information",
+"note": "مشاركة المعلومات المفيدة لا علاقة لها"
+},
+{
+"k": "B",
+"t": "Introducing oneself",
+"note": "التعريف بالنفس لا علاقة له"
+},
+{
+"k": "C",
+"t": "Checking messages before sending",
+"note": "مراجعة الرسائل قبل الإرسال لا علاقة لها"
+}
+]
+},
+{
+"id": 45,
+"sec": "sec5",
+"q": "A student enters a lecture while the professor is explaining a topic. Appropriate classroom behaviour is to:",
+"opts": [
+{
+"k": "A",
+"t": "Start talking with a friend"
+},
+{
+"k": "B",
+"t": "Listen attentively and take notes"
+},
+{
+"k": "C",
+"t": "Use a phone for unrelated content"
+},
+{
+"k": "D",
+"t": "Leave immediately"
+}
+],
+"key": "B",
+"ansText": "Listen attentively and take notes",
+"tr": "طالب يدخل المحاضرة والأستاذ يشرح موضوعًا. السلوك الصفي المناسب أن:",
+"why": "ينصت ويدوّن الملاحظات",
+"wrongs": [
+{
+"k": "A",
+"t": "Start talking with a friend",
+"note": "الكلام مع صديق خطأ"
+},
+{
+"k": "C",
+"t": "Use a phone for unrelated content",
+"note": "استخدام الهاتف في غير المحاضرة خطأ"
+},
+{
+"k": "D",
+"t": "Leave immediately",
+"note": "المغادرة فورًا خطأ"
+}
+]
+},
+{
+"id": 46,
+"sec": "sec5",
+"q": "A student is preparing for a hospitality lecture. A useful action before class is to:",
+"opts": [
+{
+"k": "A",
+"t": "Wait until the examination"
+},
+{
+"k": "B",
+"t": "Avoid reviewing the topic"
+},
+{
+"k": "C",
+"t": "Read the assigned material"
+},
+{
+"k": "D",
+"t": "Ask another student to attend"
+}
+],
+"key": "C",
+"ansText": "Read the assigned material",
+"tr": "طالب يحضّر لمحاضرة في الضيافة. خطوة مفيدة قبل الحصة أن:",
+"why": "يقرأ المادة المقررة",
+"wrongs": [
+{
+"k": "A",
+"t": "Wait until the examination",
+"note": "الانتظار حتى الامتحان خطأ"
+},
+{
+"k": "B",
+"t": "Avoid reviewing the topic",
+"note": "تجنب مراجعة الموضوع خطأ"
+},
+{
+"k": "D",
+"t": "Ask another student to attend",
+"note": "تكليف زميل بالحضور خطأ"
+}
+]
+},
+{
+"id": 47,
+"sec": "sec5",
+"q": "A student does not understand an explanation about service etiquette. The appropriate response is to:",
+"opts": [
+{
+"k": "A",
+"t": "Guess silently"
+},
+{
+"k": "B",
+"t": "Ask the professor a relevant question"
+},
+{
+"k": "C",
+"t": "Interrupt with an unrelated story"
+},
+{
+"k": "D",
+"t": "Leave the classroom"
+}
+],
+"key": "B",
+"ansText": "Ask the professor a relevant question",
+"tr": "طالب لم يفهم شرحًا عن آداب الخدمة. الاستجابة المناسبة أن:",
+"why": "يسأل الأستاذ سؤالًا متعلقًا بالموضوع",
+"wrongs": [
+{
+"k": "A",
+"t": "Guess silently",
+"note": "التخمين بصمت خطأ"
+},
+{
+"k": "C",
+"t": "Interrupt with an unrelated story",
+"note": "المقاطعة بقصة غير متعلقة خطأ"
+},
+{
+"k": "D",
+"t": "Leave the classroom",
+"note": "مغادرة القاعة خطأ"
+}
+]
+},
+{
+"id": 48,
+"sec": "sec5",
+"q": "A student expects an important call during class. The appropriate arrangement is to:",
+"opts": [
+{
+"k": "A",
+"t": "Keep the ringtone loud"
+},
+{
+"k": "B",
+"t": "Answer during the lecture"
+},
+{
+"k": "C",
+"t": "Ask classmates to answer"
+},
+{
+"k": "D",
+"t": "Inform the professor in advance"
+}
+],
+"key": "D",
+"ansText": "Inform the professor in advance",
+"tr": "طالب يتوقع مكالمة مهمة أثناء الحصة. الترتيب المناسب أن:",
+"why": "يبلغ الأستاذ مسبقًا",
+"wrongs": [
+{
+"k": "A",
+"t": "Keep the ringtone loud",
+"note": "نغمة عالية إزعاج للمحاضرة"
+},
+{
+"k": "B",
+"t": "Answer during the lecture",
+"note": "الرد أثناء المحاضرة خطأ"
+},
+{
+"k": "C",
+"t": "Ask classmates to answer",
+"note": "تكليف الزملاء بالرد خطأ"
+}
+]
+},
+{
+"id": 49,
+"sec": "sec5",
+"q": "A student needs to leave a lecture early for a valid reason. The appropriate procedure is to:",
+"opts": [
+{
+"k": "A",
+"t": "Leave without being noticed"
+},
+{
+"k": "B",
+"t": "Wait until the next class"
+},
+{
+"k": "C",
+"t": "Ask classmates to sign out"
+},
+{
+"k": "D",
+"t": "Request the professor's permission first"
+}
+],
+"key": "D",
+"ansText": "Request the professor's permission first",
+"tr": "طالب يحتاج مغادرة المحاضرة مبكرًا لسبب مقبول. الإجراء المناسب أن:",
+"why": "يطلب إذن الأستاذ أولًا",
+"wrongs": [
+{
+"k": "A",
+"t": "Leave without being noticed",
+"note": "الخروج دون ملاحظة خطأ"
+},
+{
+"k": "B",
+"t": "Wait until the next class",
+"note": "الانتظار للحصة القادمة ليس حلًا"
+},
+{
+"k": "C",
+"t": "Ask classmates to sign out",
+"note": "توقيع الزملاء نيابة عنه خطأ"
+}
+]
+},
+{
+"id": 50,
+"sec": "sec6",
+"q": "A student enters the library to prepare an assignment. Behaviour that supports a suitable study environment is to:",
+"opts": [
+{
+"k": "A",
+"t": "Discuss loudly"
+},
+{
+"k": "B",
+"t": "Play audio from a phone"
+},
+{
+"k": "C",
+"t": "Invite friends to eat"
+},
+{
+"k": "D",
+"t": "Maintain silence"
+}
+],
+"key": "D",
+"ansText": "Maintain silence",
+"tr": "طالب يدخل المكتبة لتحضير واجب. السلوك الداعم لبيئة دراسة مناسبة أن:",
+"why": "يلتزم بالصمت",
+"wrongs": [
+{
+"k": "A",
+"t": "Discuss loudly",
+"note": "النقاش بصوت عالٍ خطأ"
+},
+{
+"k": "B",
+"t": "Play audio from a phone",
+"note": "تشغيل الصوت من الهاتف خطأ"
+},
+{
+"k": "C",
+"t": "Invite friends to eat",
+"note": "دعوة الأصدقاء للأكل خطأ"
+}
+]
+},
+{
+"id": 51,
+"sec": "sec6",
+"q": "A visitor enters the library while their phone is ringing. The appropriate action is to:",
+"opts": [
+{
+"k": "A",
+"t": "Answer loudly"
+},
+{
+"k": "B",
+"t": "Continue the call near readers"
+},
+{
+"k": "C",
+"t": "Use speaker mode"
+},
+{
+"k": "D",
+"t": "Switch the phone to silent mode"
+}
+],
+"key": "D",
+"ansText": "Switch the phone to silent mode",
+"tr": "زائر يدخل المكتبة وهاتفه يرن. التصرف المناسب أن:",
+"why": "يضع الهاتف على الصامت",
+"wrongs": [
+{
+"k": "A",
+"t": "Answer loudly",
+"note": "الرد بصوت عالٍ خطأ"
+},
+{
+"k": "B",
+"t": "Continue the call near readers",
+"note": "إكمال المكالمة قرب القراء خطأ"
+},
+{
+"k": "C",
+"t": "Use speaker mode",
+"note": "السماعة الخارجية أسوأ"
+}
+]
+},
+{
+"id": 52,
+"sec": "sec6",
+"q": "A student borrows a reference book. Responsible use requires the student to:",
+"opts": [
+{
+"k": "A",
+"t": "Mark pages with a pen"
+},
+{
+"k": "B",
+"t": "Check it out properly and handle it carefully"
+},
+{
+"k": "C",
+"t": "Tear out a useful page"
+},
+{
+"k": "D",
+"t": "Leave it on a public table"
+}
+],
+"key": "B",
+"ansText": "Check it out properly and handle it carefully",
+"tr": "طالب يستعير كتابًا مرجعيًا. الاستخدام المسؤول يقتضي أن:",
+"why": "يستعيره بالطريقة الصحيحة ويتعامل معه بعناية",
+"wrongs": [
+{
+"k": "A",
+"t": "Mark pages with a pen",
+"note": "تعليم الصفحات بالقلم إتلاف للمادة"
+},
+{
+"k": "C",
+"t": "Tear out a useful page",
+"note": "تمزيق صفحة إتلاف صريح"
+},
+{
+"k": "D",
+"t": "Leave it on a public table",
+"note": "تركه على طاولة عامة خطأ"
+}
+]
+},
+{
+"id": 53,
+"sec": "sec6",
+"q": "A student plans to study in the library while eating and drinking. The course rules require the student to:",
+"opts": [
+{
+"k": "A",
+"t": "Eat quietly at the desk"
+},
+{
+"k": "B",
+"t": "Share snacks with staff"
+},
+{
+"k": "C",
+"t": "Drink only during silent periods"
+},
+{
+"k": "D",
+"t": "Keep food and drinks outside the library"
+}
+],
+"key": "D",
+"ansText": "Keep food and drinks outside the library",
+"tr": "طالب ينوي الدراسة في المكتبة مع الأكل والشرب. القواعد تفرض أن:",
+"why": "يبقي الطعام والشراب خارج المكتبة",
+"wrongs": [
+{
+"k": "A",
+"t": "Eat quietly at the desk",
+"note": "الأكل بهدوء على المكتب مخالف"
+},
+{
+"k": "B",
+"t": "Share snacks with staff",
+"note": "مشاركة الوجبات مع الموظفين لا تبيح الأكل"
+},
+{
+"k": "C",
+"t": "Drink only during silent periods",
+"note": "الشرب في أوقات الصمت فقط غير صحيح"
+}
+]
+},
+{
+"id": 54,
+"sec": "sec6",
+"q": "A student has borrowed books and the return deadline is approaching. Responsible library use requires the student to:",
+"opts": [
+{
+"k": "A",
+"t": "Ignore the deadline"
+},
+{
+"k": "B",
+"t": "Keep books until reminded"
+},
+{
+"k": "C",
+"t": "Pass them to another student without checking"
+},
+{
+"k": "D",
+"t": "Return books by the deadline"
+}
+],
+"key": "D",
+"ansText": "Return books by the deadline",
+"tr": "طالب استعار كتبًا واقترب موعد الإعادة. الاستخدام المسؤول يقتضي أن:",
+"why": "يعيد الكتب في الموعد",
+"wrongs": [
+{
+"k": "A",
+"t": "Ignore the deadline",
+"note": "تجاهل الموعد خطأ"
+},
+{
+"k": "B",
+"t": "Keep books until reminded",
+"note": "الاحتفاظ بها حتى التذكير خطأ"
+},
+{
+"k": "C",
+"t": "Pass them to another student without checking",
+"note": "تسليمها لطالب آخر دون تسجيل خطأ"
+}
+]
+},
+{
+"id": 55,
+"sec": "sec7",
+"q": "A university is hosting an official ceremony with local and international representatives. The formal rules governing arrangements are best described as:",
+"opts": [
+{
+"k": "A",
+"t": "Protocol"
+},
+{
+"k": "B",
+"t": "Casual social habits"
+},
+{
+"k": "C",
+"t": "Personal preferences"
+},
+{
+"k": "D",
+"t": "Informal workplace customs"
+}
+],
+"key": "A",
+"ansText": "Protocol",
+"tr": "جامعة تستضيف حفلًا رسميًا بممثلين محليين ودوليين. القواعد الرسمية المنظِّمة للترتيبات تُوصف بأنها:",
+"why": "البروتوكول: قواعد رسمية للأمور الرسمية والدبلوماسية",
+"wrongs": [
+{
+"k": "B",
+"t": "Casual social habits",
+"note": "عادات اجتماعية عابرة ليست رسمية"
+},
+{
+"k": "C",
+"t": "Personal preferences",
+"note": "تفضيلات شخصية لا تنظّم حفلًا رسميًا"
+},
+{
+"k": "D",
+"t": "Informal workplace customs",
+"note": "أعراف عمل غير رسمية ليست المقصودة"
+}
+]
+},
+{
+"id": 56,
+"sec": "sec7",
+"q": "An event coordinator explains the origin of the word protocol. The Greek term in the course refers to:",
+"opts": [
+{
+"k": "A",
+"t": "A formal seating plan"
+},
+{
+"k": "B",
+"t": "A royal announcement"
+},
+{
+"k": "C",
+"t": "The first sheet of a papyrus roll"
+},
+{
+"k": "D",
+"t": "A national emblem"
+}
+],
+"key": "C",
+"ansText": "The first sheet of a papyrus roll",
+"tr": "منسّق حفل يشرح أصل كلمة protocol. المصطلح اليوناني في المنهج يشير إلى:",
+"why": "أول ورقة من لفة البردي",
+"wrongs": [
+{
+"k": "A",
+"t": "A formal seating plan",
+"note": "خطة الجلوس الرسمية ليست أصل الكلمة"
+},
+{
+"k": "B",
+"t": "A royal announcement",
+"note": "الإعلان الملكي ليس أصل الكلمة"
+},
+{
+"k": "D",
+"t": "A national emblem",
+"note": "الشعار الوطني ليس أصل الكلمة"
+}
+]
+},
+{
+"id": 57,
+"sec": "sec7",
+"q": "At a formal introduction, a young man is being introduced to an older woman. Under the general rule in the course, the appropriate presentation is:",
+"opts": [
+{
+"k": "A",
+"t": "The older woman is presented to the young man"
+},
+{
+"k": "B",
+"t": "Both are introduced to a third person"
+},
+{
+"k": "C",
+"t": "The young man is presented to the older woman"
+},
+{
+"k": "D",
+"t": "The introduction is omitted"
+}
+],
+"key": "C",
+"ansText": "The young man is presented to the older woman",
+"tr": "في تقديم رسمي، يُقدَّم شاب لسيّدة أكبر سنًا. حسب القاعدة العامة في المنهج:",
+"why": "يُقدَّم الشاب للسيّدة: الرجل يُقدَّم للمرأة دائمًا",
+"wrongs": [
+{
+"k": "A",
+"t": "The older woman is presented to the young man",
+"note": "عكس القاعدة تمامًا"
+},
+{
+"k": "B",
+"t": "Both are introduced to a third person",
+"note": "تقديم الاثنين لشخص ثالث ليس القاعدة"
+},
+{
+"k": "D",
+"t": "The introduction is omitted",
+"note": "حذف التقديم خطأ"
+}
+]
+},
+{
+"id": 58,
+"sec": "sec7",
+"q": "During a reception, a single guest arrives while a group is already present. The introduction protocol indicates that:",
+"opts": [
+{
+"k": "A",
+"t": "The group is introduced to the single guest"
+},
+{
+"k": "B",
+"t": "The single person is introduced to the group"
+},
+{
+"k": "C",
+"t": "Only the senior guest is introduced"
+},
+{
+"k": "D",
+"t": "No introduction is required"
+}
+],
+"key": "B",
+"ansText": "The single person is introduced to the group",
+"tr": "في حفل استقبال يصل ضيف منفرد ومجموعة موجودة بالفعل. بروتوكول التقديم يقتضي أن:",
+"why": "الفرد يُقدَّم للمجموعة",
+"wrongs": [
+{
+"k": "A",
+"t": "The group is introduced to the single guest",
+"note": "عكس القاعدة"
+},
+{
+"k": "C",
+"t": "Only the senior guest is introduced",
+"note": "تقديم كبير الضيوف فقط غير صحيح"
+},
+{
+"k": "D",
+"t": "No introduction is required",
+"note": "لا تقديم مطلوب خطأ"
+}
+]
+},
+{
+"id": 59,
+"sec": "sec7",
+"q": "An official procession is carrying the national flag. The flag bearer should hold the flag in the:",
+"opts": [
+{
+"k": "A",
+"t": "Right hand"
+},
+{
+"k": "B",
+"t": "Left hand"
+},
+{
+"k": "C",
+"t": "Both hands at shoulder level"
+},
+{
+"k": "D",
+"t": "Either hand by preference"
+}
+],
+"key": "A",
+"ansText": "Right hand",
+"tr": "موكب رسمي يحمل العلم الوطني. حامل العلم يجب أن يمسكه بـ:",
+"why": "اليد اليمنى، وهو نص قاعدة حمل العلم",
+"wrongs": [
+{
+"k": "B",
+"t": "Left hand",
+"note": "اليد اليسرى خطأ"
+},
+{
+"k": "C",
+"t": "Both hands at shoulder level",
+"note": "كلتا اليدين على مستوى الكتف غير مطلوب"
+},
+{
+"k": "D",
+"t": "Either hand by preference",
+"note": "أي يد حسب التفضيل خطأ"
+}
+]
+},
+{
+"id": 60,
+"sec": "sec7",
+"q": "An event team suggests using the national flag as a table cover. The course guidance requires the team to:",
+"opts": [
+{
+"k": "A",
+"t": "Use it only on the main table"
+},
+{
+"k": "B",
+"t": "Fold it under the table"
+},
+{
+"k": "C",
+"t": "Use it as a curtain"
+},
+{
+"k": "D",
+"t": "Avoid using the flag to cover tables or seats"
+}
+],
+"key": "D",
+"ansText": "Avoid using the flag to cover tables or seats",
+"tr": "فريق حفل يقترح استخدام العلم الوطني غطاءً للطاولات. التوجيه يقتضي أن:",
+"why": "يمتنعوا عن استخدام العلم لتغطية الطاولات أو المقاعد",
+"wrongs": [
+{
+"k": "A",
+"t": "Use it only on the main table",
+"note": "استخدامه على الطاولة الرئيسية فقط خطأ"
+},
+{
+"k": "B",
+"t": "Fold it under the table",
+"note": "طيه تحت الطاولة خطأ"
+},
+{
+"k": "C",
+"t": "Use it as a curtain",
+"note": "استخدامه ستارة ممنوع كذلك"
+}
+]
+},
+{
+"id": 61,
+"sec": "sec7",
+"q": "A conference organiser proposes displaying the national flag upside down as a distress signal. The course guidance states that the flag:",
+"opts": [
+{
+"k": "A",
+"t": "May be inverted in emergencies"
+},
+{
+"k": "B",
+"t": "May be inverted when other flags are present"
+},
+{
+"k": "C",
+"t": "Should not be flown upside down"
+},
+{
+"k": "D",
+"t": "Should be inverted indoors only"
+}
+],
+"key": "C",
+"ansText": "Should not be flown upside down",
+"tr": "منسّق مؤتمر يقترح رفع العلم الوطني مقلوبًا كإشارة استغاثة. التوجيه يقول إن العلم:",
+"why": "لا يُرفع مقلوبًا حتى كإشارة استغاثة",
+"wrongs": [
+{
+"k": "A",
+"t": "May be inverted in emergencies",
+"note": "القلب في الطوارئ ممنوع أيضًا"
+},
+{
+"k": "B",
+"t": "May be inverted when other flags are present",
+"note": "القلب عند وجود أعلام أخرى خطأ"
+},
+{
+"k": "D",
+"t": "Should be inverted indoors only",
+"note": "القلب في الداخل فقط خطأ"
+}
+]
+},
+{
+"id": 62,
+"sec": "sec7",
+"q": "An international conference displays the host country's flag, foreign flags, and international organisation flags. The general sequence begins with:",
+"opts": [
+{
+"k": "A",
+"t": "The city flag"
+},
+{
+"k": "B",
+"t": "The organisation's flag"
+},
+{
+"k": "C",
+"t": "The international organisation flags"
+},
+{
+"k": "D",
+"t": "The national flag of the host country"
+}
+],
+"key": "D",
+"ansText": "The national flag of the host country",
+"tr": "مؤتمر دولي يعرض علم الدولة المضيفة وأعلامًا أجنبية وأعلام منظمات دولية. الترتيب العام يبدأ بـ:",
+"why": "العلم الوطني للدولة المضيفة",
+"wrongs": [
+{
+"k": "A",
+"t": "The city flag",
+"note": "علم المدينة متأخر في الترتيب"
+},
+{
+"k": "B",
+"t": "The organisation's flag",
+"note": "علم المنظمة ليس الأول"
+},
+{
+"k": "C",
+"t": "The international organisation flags",
+"note": "أعلام المنظمات الدولية تأتي ثالثة"
+}
+]
+},
+{
+"id": 63,
+"sec": "sec7",
+"q": "Several foreign national flags are displayed together. Their order should be determined:",
+"opts": [
+{
+"k": "A",
+"t": "Alphabetically"
+},
+{
+"k": "B",
+"t": "By flag size"
+},
+{
+"k": "C",
+"t": "By arrival time"
+},
+{
+"k": "D",
+"t": "By number of delegates"
+}
+],
+"key": "A",
+"ansText": "Alphabetically",
+"tr": "تُعرض عدة أعلام دول أجنبية معًا. ترتيبها يُحدَّد:",
+"why": "بالترتيب الأبجدي للدول",
+"wrongs": [
+{
+"k": "B",
+"t": "By flag size",
+"note": "حسب حجم العلم خطأ"
+},
+{
+"k": "C",
+"t": "By arrival time",
+"note": "حسب وقت الوصول خطأ"
+},
+{
+"k": "D",
+"t": "By number of delegates",
+"note": "حسب عدد المندوبين خطأ"
+}
+]
+},
+{
+"id": 64,
+"sec": "sec7",
+"q": "After foreign national flags, the general flag order in the course places:",
+"opts": [
+{
+"k": "A",
+"t": "Flags of international or multilateral organisations"
+},
+{
+"k": "B",
+"t": "City flags"
+},
+{
+"k": "C",
+"t": "Company flags"
+},
+{
+"k": "D",
+"t": "Other flags"
+}
+],
+"key": "A",
+"ansText": "Flags of international or multilateral organisations",
+"tr": "بعد الأعلام الوطنية الأجنبية، يأتي في الترتيب العام:",
+"why": "أعلام المنظمات الدولية أو متعددة الأطراف",
+"wrongs": [
+{
+"k": "B",
+"t": "City flags",
+"note": "أعلام المدن تأتي بعدها"
+},
+{
+"k": "C",
+"t": "Company flags",
+"note": "أعلام الشركات تأتي متأخرة"
+},
+{
+"k": "D",
+"t": "Other flags",
+"note": "الأعلام الأخرى في آخر الترتيب"
+}
+]
+},
+{
+"id": 65,
+"sec": "sec7",
+"q": "A venue displays the national flag, foreign national flags, international organisation flags, provincial flag, city flag, and company flag. The company flag should appear:",
+"opts": [
+{
+"k": "A",
+"t": "Before the national flag"
+},
+{
+"k": "B",
+"t": "After the city flag"
+},
+{
+"k": "C",
+"t": "Before the provincial flag"
+},
+{
+"k": "D",
+"t": "Before the foreign national flags"
+}
+],
+"key": "B",
+"ansText": "After the city flag",
+"tr": "مكان يعرض العلم الوطني والأعلام الأجنبية وأعلام المنظمات الدولية وعلم المحافظة وعلم المدينة وعلم الشركة. علم الشركة يأتي:",
+"why": "بعد علم المدينة، فهو ما قبل الأخير",
+"wrongs": [
+{
+"k": "A",
+"t": "Before the national flag",
+"note": "قبل العلم الوطني خطأ"
+},
+{
+"k": "C",
+"t": "Before the provincial flag",
+"note": "قبل علم المحافظة خطأ"
+},
+{
+"k": "D",
+"t": "Before the foreign national flags",
+"note": "قبل الأعلام الأجنبية خطأ"
+}
+]
+},
+{
+"id": 66,
+"sec": "sec7",
+"q": "A formal dinner is arranged with a host, co-host, and distinguished guests. The seating plan should place the host and co-host:",
+"opts": [
+{
+"k": "A",
+"t": "Next to each other"
+},
+{
+"k": "B",
+"t": "Opposite each other"
+},
+{
+"k": "C",
+"t": "At the same end"
+},
+{
+"k": "D",
+"t": "Beside the entrance"
+}
+],
+"key": "B",
+"ansText": "Opposite each other",
+"tr": "عشاء رسمي بمضيف ومضيف مشارك وضيوف بارزين. خطة الجلوس تضع المضيف والمضيف المشارك:",
+"why": "متقابلين، وهو نص البروتوكول",
+"wrongs": [
+{
+"k": "A",
+"t": "Next to each other",
+"note": "بجوار بعضهما خطأ"
+},
+{
+"k": "C",
+"t": "At the same end",
+"note": "في نفس الطرف خطأ"
+},
+{
+"k": "D",
+"t": "Beside the entrance",
+"note": "بجانب المدخل خطأ"
+}
+]
+},
+{
+"id": 67,
+"sec": "sec7",
+"q": "The guest of honour arrives at a formal function. According to the seating protocol, the guest should be seated:",
+"opts": [
+{
+"k": "A",
+"t": "To the left of the co-host"
+},
+{
+"k": "B",
+"t": "Behind the host"
+},
+{
+"k": "C",
+"t": "To the right of the host"
+},
+{
+"k": "D",
+"t": "Opposite the host"
+}
+],
+"key": "C",
+"ansText": "To the right of the host",
+"tr": "وصل ضيف الشرف إلى حفل رسمي. حسب بروتوكول الجلوس يجلس:",
+"why": "يمين المضيف",
+"wrongs": [
+{
+"k": "A",
+"t": "To the left of the co-host",
+"note": "يسار المضيف المشارك خطأ"
+},
+{
+"k": "B",
+"t": "Behind the host",
+"note": "خلف المضيف خطأ"
+},
+{
+"k": "D",
+"t": "Opposite the host",
+"note": "مقابل المضيف خطأ"
+}
+]
+},
+{
+"id": 68,
+"sec": "sec7",
+"q": "A second highest-ranking guest is attending a formal dinner. The seating protocol assigns this guest a place:",
+"opts": [
+{
+"k": "A",
+"t": "To the host's left"
+},
+{
+"k": "B",
+"t": "Beside the guest of honour"
+},
+{
+"k": "C",
+"t": "At the end of the table"
+},
+{
+"k": "D",
+"t": "To the co-host's right"
+}
+],
+"key": "D",
+"ansText": "To the co-host's right",
+"tr": "ضيف ثاني أعلى مرتبة يحضر عشاءً رسميًا. البروتوكول يخصص له مكانًا:",
+"why": "يمين المضيف المشارك",
+"wrongs": [
+{
+"k": "A",
+"t": "To the host's left",
+"note": "يسار المضيف خطأ"
+},
+{
+"k": "B",
+"t": "Beside the guest of honour",
+"note": "بجوار ضيف الشرف خطأ"
+},
+{
+"k": "C",
+"t": "At the end of the table",
+"note": "في نهاية الطاولة خطأ"
+}
+]
+},
+{
+"id": 69,
+"sec": "sec7",
+"q": "After the principal guests have been seated, the remaining guests should be arranged:",
+"opts": [
+{
+"k": "A",
+"t": "Alternately on either side of the host and co-host"
+},
+{
+"k": "B",
+"t": "By arrival time only"
+},
+{
+"k": "C",
+"t": "In one row behind the host"
+},
+{
+"k": "D",
+"t": "Randomly around the room"
+}
+],
+"key": "A",
+"ansText": "Alternately on either side of the host and co-host",
+"tr": "بعد جلوس كبار الضيوف، يُرتَّب باقي الضيوف:",
+"why": "بالتبادل على جانبي المضيف والمضيف المشارك",
+"wrongs": [
+{
+"k": "B",
+"t": "By arrival time only",
+"note": "حسب وقت الوصول فقط خطأ"
+},
+{
+"k": "C",
+"t": "In one row behind the host",
+"note": "في صف واحد خلف المضيف خطأ"
+},
+{
+"k": "D",
+"t": "Randomly around the room",
+"note": "عشوائيًا في القاعة خطأ"
+}
+]
+},
+{
+"id": 70,
+"sec": "sec7",
+"q": "A hotel is hosting a diplomatic reception and must arrange introductions, flags, and seating. The most appropriate approach is to:",
+"opts": [
+{
+"k": "A",
+"t": "Apply the relevant protocol rules consistently"
+},
+{
+"k": "B",
+"t": "Use whichever arrangement is easiest"
+},
+{
+"k": "C",
+"t": "Allow each guest to choose flag order"
+},
+{
+"k": "D",
+"t": "Treat the event as an informal staff gathering"
+}
+],
+"key": "A",
+"ansText": "Apply the relevant protocol rules consistently",
+"tr": "فندق يستضيف استقبالًا دبلوماسيًا وعليه ترتيب التقديم والأعلام والجلوس. الأنسب أن:",
+"why": "يطبّق قواعد البروتوكول ذات الصلة بثبات",
+"wrongs": [
+{
+"k": "B",
+"t": "Use whichever arrangement is easiest",
+"note": "اختيار الأسهل يخالف البروتوكول"
+},
+{
+"k": "C",
+"t": "Allow each guest to choose flag order",
+"note": "ترك كل ضيف يختار ترتيب الأعلام خطأ"
+},
+{
+"k": "D",
+"t": "Treat the event as an informal staff gathering",
+"note": "معاملته كتجمع موظفين غير رسمي خطأ"
+}
+]
+}
+]
+}</script>
+<script>
+(function(){
+'use strict';
+var DB = JSON.parse(document.getElementById('data').textContent);
+var QS = DB.questions, SECS = DB.sections, N = QS.length;
+var byId = {}, secOf = {};
+QS.forEach(function(q){ byId[q.id] = q; });
+SECS.forEach(function(s){ secOf[s.sid] = s; });
+var ORDER = QS.map(function(q){ return q.id; });
+
+var KEY = 'satr:etq:bank.v2', OLDKEY = 'satr:etq:bank.v1';
+var S = { q: {} };
+
+function rec(id){
+  var r = S.q[id];
+  if (!r) { r = S.q[id] = { c: null, st: 0, m: 0, star: 0, w: 0 }; }
+  return r;
+}
+function load(){
+  try {
+    var raw = localStorage.getItem(KEY);
+    if (raw) { var o = JSON.parse(raw); if (o && o.q) S = o; }
+  } catch(e){}
+  if (!S.q) S.q = {};
+  /* carry over the answers saved by the first version of the page */
+  try {
+    var old = JSON.parse(localStorage.getItem(OLDKEY) || 'null');
+    if (old && typeof old === 'object') {
+      Object.keys(old).forEach(function(id){
+        var q = byId[id]; if (!q || !old[id]) return;
+        var r = rec(id);
+        if (r.c) return;
+        r.c = old[id];
+        if (old[id] === q.key) { r.st = 1; } else { r.w = 1; }
+      });
+    }
+  } catch(e){}
+  save();
+}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){} }
+
+function stats(){
+  var done = 0, right = 0, wrong = 0, mastered = 0, starred = 0;
+  ORDER.forEach(function(id){
+    var r = S.q[id] || null, q = byId[id];
+    if (r && r.star) starred++;
+    if (!r || !r.c) return;
+    done++; if (r.c === q.key) right++; else wrong++;
+    if (r.m) mastered++;
+  });
+  return { done: done, right: right, wrong: wrong, mastered: mastered, starred: starred, left: N - mastered };
+}
+function mistakeIds(){ return ORDER.filter(function(id){ var r = S.q[id]; return r && r.c && r.c !== byId[id].key; }); }
+function starIds(){ return ORDER.filter(function(id){ var r = S.q[id]; return r && r.star; }); }
+
+/* ---------- tiny helpers ---------- */
+function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function L(ar, en){ return '<span class="ar">' + ar + '</span><span class="en">' + en + '</span>'; }
+function secName(sid){ var s = secOf[sid]; return s ? L(esc(s.ar), esc(s.en)) : ''; }
+var ICON = {
+  study:'<svg viewBox="0 0 24 24"><path d="M12 6.5C10 4.8 7 4.4 4 5v13c3-.6 6-.2 8 1.5 2-1.7 5-2.1 8-1.5V5c-3-.6-6-.2-8 1.5z"/><path d="M12 6.5v13"/></svg>',
+  quick:'<svg viewBox="0 0 24 24"><path d="M13 2.5L4.5 13.5H11l-1 8L19.5 10H13z"/></svg>',
+  star:'<svg viewBox="0 0 24 24"><path d="M12 3.5l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 10l6.1-.9z"/></svg>',
+  wrong:'<svg viewBox="0 0 24 24"><path d="M12 3.5l9 16H3z"/><path d="M12 9.5v4M12 16.6v.1"/></svg>',
+  arrow:'<svg viewBox="0 0 24 24" class="chev"><path d="M9 5l7 7-7 7"/></svg>',
+  tick:'<svg viewBox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11"/></svg>',
+  cross:'<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  back2:'<svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1.5 6.5"/><path d="M4 4.5V10h5.5"/></svg>'
+};
+
+/* ---------- views ---------- */
+var view = document.getElementById('view');
+var dock = document.getElementById('dock');
+var dockInner = document.getElementById('dockInner');
+var app = document.getElementById('app');
+
+function setDock(html){
+  if (!html) { dock.hidden = true; dockInner.innerHTML = ''; app.classList.add('nodock'); return; }
+  dock.hidden = false; app.classList.remove('nodock'); dockInner.innerHTML = html;
+}
+
+function viewHome(){
+  var st = stats();
+  var circ = 2 * Math.PI * 36;
+  var frac = N ? st.mastered / N : 0;
+  var off = circ * (1 - frac);
+  var left = Math.max(0, N - st.mastered);
+  var cta;
+  if (st.mastered >= N) cta = '<b>' + L('راجع الـ' + N + ' كلهم', 'Review all ' + N) + '</b><small>' + L('جولة كاملة من غير ما يتغير سجلك', 'A full pass, your record stays as it is') + '</small>';
+  else if (st.done === 0) cta = '<b>' + L('ابدأ المذاكرة', 'Start studying') + '</b><small>' + L('سؤال ورا سؤال، والإجابة بتظهر على طول', 'One question at a time, the answer right away') + '</small>';
+  else cta = '<b>' + L('كمّل المذاكرة', 'Keep studying') + '</b><small>' + L('فاضل ' + left + ' سؤال من ' + N, left + ' of ' + N + ' still to master') + '</small>';
+  var h = '<div class="pad">';
+  h += '<section class="hero card">';
+  h += '<span class="kick">' + L('إتيكيت وبروتوكول', 'Etiquette and protocol') + '</span>';
+  h += '<h1>' + L('بنك أسئلة الإتيكيت', 'Etiquette question bank') + '</h1>';
+  h += '<div class="sub">' + L(N + ' سؤال اختيار من متعدد · أسئلة الدكتور بإجابتها', N + ' multiple-choice questions · the doctor\'s bank and key') + '</div>';
+  h += '<div class="ringwrap"><div class="ring">';
+  h += '<svg width="86" height="86" viewBox="0 0 86 86" aria-hidden="true"><circle class="track" cx="43" cy="43" r="36" fill="none" stroke-width="7"/><circle class="fill" cx="43" cy="43" r="36" fill="none" stroke-width="7" stroke-dasharray="' + circ.toFixed(1) + '" stroke-dashoffset="' + off.toFixed(1) + '"/></svg>';
+  h += '<div class="mid"><b>' + st.mastered + '</b><span>' + L('من ' + N, 'of ' + N) + '</span></div></div>';
+  h += '<div class="klist">';
+  h += '<div class="krow"><span>' + L('متقن', 'Mastered') + '</span><b>' + st.mastered + '</b></div>';
+  h += '<div class="krow"><span>' + L('فاضل', 'Still to master') + '</span><b>' + left + '</b></div>';
+  h += '<div class="krow bad"><span>' + L('محتاج مراجعة', 'Needs a look') + '</span><b>' + st.wrong + '</b></div>';
+  h += '<div class="krow alt"><span>' + L('مميز', 'Starred') + '</span><b>' + st.starred + '</b></div>';
+  h += '</div></div>';
+  h += '<div class="ringleg">' + L('الأرقام كلها أسئلة · «متقن» يعني جاوبته صح مرتين ورا بعض.', 'Every number is a question · mastered means right twice in a row.') + '</div>';
+  h += '<button class="cta" type="button" data-act="study">' + cta + '<span class="arw2">' + L('‹', '›') + '</span></button>';
+  h += '</section>';
+
+  h += '<div class="modes">';
+  h += modeBtn('review', ICON.quick, 'مراجعة سريعة', 'Quick review', 'السؤال والإجابة بس، من غير اختيارات', 'Question and answer only, no options', N, false);
+  h += modeBtn('starred', ICON.star, 'الأسئلة المميزة', 'Starred questions', st.starred ? 'اللي حطيت عليه نجمة تراجعه هنا' : 'حط نجمة على أي سؤال تحبه يظهر هنا', st.starred ? 'The ones you starred, in one list' : 'Star a question and it lands here', st.starred, !st.starred);
+  h += modeBtn('mistakes', ICON.wrong, 'أخطائي', 'My mistakes', st.wrong ? 'راجع اللي غلطت فيه، ونزّله PDF' : 'لسه مغلطتش في حاجة', st.wrong ? 'Revise them, and download them as a PDF' : 'Nothing wrong yet', st.wrong, !st.wrong);
+  h += '</div>';
+
+  h += '<div class="shead2"><b>' + L('الأقسام السبعة', 'The seven sections') + '</b><em></em><span>' + L('مذاكرة قسم لوحده', 'Study one section') + '</span></div>';
+  h += '<div class="secs">';
+  SECS.forEach(function(s){
+    var ids = ORDER.filter(function(id){ return byId[id].sec === s.sid; });
+    var m = ids.filter(function(id){ var r = S.q[id]; return r && r.m; }).length;
+    var pct = ids.length ? Math.round(m / ids.length * 100) : 0;
+    h += '<button class="sec" type="button" data-act="section" data-sec="' + s.sid + '"><span class="tx"><b>' + L(esc(s.ar), esc(s.en)) + '</b><span class="track"><i style="width:' + pct + '%"></i></span><em class="hint">' + L('اضغط تذاكر القسم ده لوحده · ' + ids.length + ' سؤال', 'Tap to study just this section · ' + ids.length + ' questions') + '</em></span><span class="num">' + m + '/' + ids.length + '</span></button>';
+  });
+  h += '</div>';
+  h += '<div class="note">' + L('<b>إزاي بتشتغل:</b> السؤال اللي تغلط فيه بيرجعلك تاني بعد كام سؤال، ويفضل يلف عليك لحد ما تجاوبه صح مرتين. إجاباتك ونجومك محفوظة على تليفونك، ومفيش حاجة بتتمسح لوحدها.', '<b>How it works:</b> a question you get wrong comes back a few questions later and keeps cycling until you answer it right twice. Answers and stars are saved on your phone, and nothing is ever cleared by itself.') + '</div>';
+  h += '<div class="foot">' + L('الأسئلة والاختيارات زي ملف الدكتور بالحرف، والإجابة من مفتاح التصحيح بتاعه.', 'Questions and options are word for word from the doctor\'s file, marked with his own answer key.') + '</div>';
+  h += '<div class="resetbox" id="resetBox"><button type="button" data-act="resetAsk">' + L('امسح كل إجاباتي وأبدأ من الأول', 'Clear everything and start over') + '</button></div>';
+  h += '</div>';
+  setDock('');
+  return h;
+}
+
+function modeBtn(act, icon, ar, en, subAr, subEn, n, off){
+  return '<button class="mode" type="button" data-act="' + act + '"' + (off ? ' aria-disabled="true"' : '') + '>'
+    + '<span class="ic">' + icon + '</span>'
+    + '<span class="tx"><b>' + L(ar, en) + '</b><span>' + L(subAr, subEn) + '</span></span>'
+    + '<span class="n' + (off ? ' off' : '') + '">' + n + '</span></button>';
+}
+
+/* ---------- session ---------- */
+var ses = { queue: [], i: 0, kind: 'study', cur: null, curAns: null, prev: null, bump: false };
+var lastExport = null;
+
+function startSession(ids, kind){
+  ses.queue = ids.slice(); ses.i = 0; ses.kind = kind || 'study'; ses.cur = null; ses.curAns = null; ses.bump = false;
+  location.hash = '#study';
+  render();
+}
+function startDefault(){
+  var ids = ORDER.filter(function(id){ return !rec(id).m; });
+  if (ids.length) { startSession(ids, 'study'); return; }
+  startSession(ORDER.slice(), 'all');
+  toast(L('جولة مراجعة على الـ' + N, 'Full review of all ' + N), L('سجلك زي ما هو، مفيش حاجة هتتمسح', 'Your record stays, nothing is cleared'));
+}
+function requeue(id){
+  var gap = 5;
+  var at = Math.min(ses.i + 1 + gap, ses.queue.length);
+  for (var k = ses.queue.length - 1; k > ses.i; k--) if (ses.queue[k] === id) ses.queue.splice(k, 1);
+  ses.queue.splice(Math.min(at, ses.queue.length), 0, id);
+}
+function answer(id, choice){
+  var q = byId[id], r = rec(id);
+  var first = !r.c;
+  r.c = choice;
+  if (choice === q.key) { r.st = Math.min(2, r.st + 1); if (r.st >= 2) r.m = 1; }
+  else { r.st = 0; r.w = (r.w || 0) + 1; }
+  save();
+  ses.curAns = choice;
+  var cycles = ses.kind !== 'single' && ses.kind !== 'all';
+  if (!r.m && cycles && ses.queue.length) requeue(id);
+  return first;
+}
+
+function viewStudy(){
+  if (!ses.queue.length || ses.i >= ses.queue.length) return viewDone();
+  var id = ses.queue[ses.i], q = byId[id], r = S.q[id] || { c: null, st: 0, m: 0 };
+  if (ses.cur !== id) { ses.cur = id; ses.curAns = null; }
+  var st = stats();
+  var pct = N ? Math.round(st.mastered / N * 100) : 0;
+  var left = Math.max(0, N - st.mastered);
+  var bump = ses.bump; ses.bump = false;
+  var h = '<div class="pad">';
+  h += '<div class="phead"><div class="row1"><span>' + L('متقن', 'Mastered') + ' <b' + (bump ? ' class="bump"' : '') + '>' + st.mastered + '/' + N + '</b></span><span class="sp">' + L('فاضل <b>' + left + '</b>', '<b>' + left + '</b> to go') + '</span></div><div class="track"><i style="width:' + pct + '%"></i></div></div>';
+  h += '<div class="rule">' + L('صح مرتين ورا بعض = متقن · الغلط بيرجعلك بعد كام سؤال', 'Right twice in a row = mastered · a wrong one comes back later') + '</div>';
+  h += cardHTML(q, r, ses.curAns);
+  h += '</div>';
+  var answered = !!ses.curAns;
+  var mapBtn = '<button class="ghost" type="button" data-act="map">' + L('الخريطة', 'Map') + '</button>';
+  if (ses.kind === 'single') {
+    setDock(mapBtn + '<button class="main" type="button" data-act="backStudy">' + L('رجوع للقايمة', 'Back to the list') + '</button>');
+  } else if (answered) {
+    setDock(mapBtn + '<button class="main" type="button" data-act="next">' + L('السؤال اللي بعده', 'Next question') + '</button>');
+  } else {
+    setDock(mapBtn + '<button class="ghost" type="button" data-act="skip">' + L('تخطي', 'Skip') + '</button><button class="main" type="button" disabled>' + L('اختار إجابة', 'Pick an answer') + '</button>');
+  }
+  return h;
+}
+
+function cardHTML(q, r, curAns){
+  var answered = !!curAns;
+  var h = '<article class="q" data-id="' + q.id + '" data-done="' + (answered ? '1' : '0') + '">';
+  h += '<div class="qtop"><span class="qn">' + L('سؤال ' + q.id, 'Question ' + q.id) + '</span><span class="qsec">' + secName(q.sec) + '</span>';
+  h += '<button class="star" type="button" data-act="star" data-id="' + q.id + '" aria-pressed="' + (r && r.star ? 'true' : 'false') + '" aria-label="ميّز السؤال">' + ICON.star + '<span class="off">' + L('ميّز', 'Star') + '</span><span class="on">' + L('مميز', 'Starred') + '</span></button></div>';
+  if (!answered && r.c) {
+    h += '<div class="qback">' + ICON.back2 + (r.c !== q.key
+      ? L('رجعلك تاني — جاوبه صح مرتين ويثبت', 'Back again — right twice and it sticks')
+      : L('جاوبته صح مرة — فاضل مرة تانية', 'Right once — one more to go')) + '</div>';
+  }
+  h += '<p class="qt">' + esc(q.q) + '</p>';
+  h += '<div class="opts">';
+  q.opts.forEach(function(o){
+    var cls = 'opt';
+    if (answered) {
+      if (o.k === q.key) cls += ' right';
+      else if (o.k === curAns) cls += ' wrong';
+    }
+    h += '<button class="' + cls + '" type="button" data-act="answer" data-k="' + o.k + '"><span class="k">' + o.k + '</span><span class="t">' + esc(o.t) + '</span><span class="mk" aria-hidden="true">' + (answered ? (o.k === q.key ? '&#10003;' : (o.k === curAns ? '&#10007;' : '')) : '') + '</span></button>';
+  });
+  h += '</div>';
+  if (answered) {
+    var good = curAns === q.key;
+    h += '<div class="verdict ' + (good ? 'good' : 'bad') + '">' + (good ? ICON.tick : ICON.cross) + '<span class="vt2"><b>' + (good ? L('صح', 'Right') : L('غلط', 'Wrong')) + '</b>' + (good
+      ? (r.m ? L('السؤال ده اتقن — جوابته صح مرتين.', 'Mastered — right twice.') : L('محتاج تجاوبه صح مرة كمان ويثبت.', 'One more correct answer and it sticks.'))
+      : L('هيرجعلك بعد كام سؤال لحد ما تجاوبه صح مرتين.', 'It comes back in a few questions until you get it right twice.')) + '</span></div>';
+    h += '<div class="rev">';
+    h += '<div class="answer"><span class="lbl">' + L('الإجابة الصح', 'Correct answer') + '</span><div class="r2"><span class="kbadge">' + q.key + '</span><span class="atext">' + esc(q.ansText) + '</span></div></div>';
+    h += '<div class="blk tr"><span class="lbl2">' + L('الترجمة', 'Translation') + '</span><p>' + esc(q.tr) + '</p></div>';
+    h += '<div class="blk"><span class="lbl2">' + L('ليه دي صح', 'Why it is right') + '</span><p>' + esc(q.why) + '</p></div>';
+    h += '<div class="blk"><span class="lbl2">' + L('ليه الباقي غلط', 'Why the others are wrong') + '</span><ul>';
+    q.wrongs.forEach(function(w){ h += '<li><span class="x"><b>' + w.k + ' — ' + esc(w.t) + '</b>' + esc(w.note) + '</span></li>'; });
+    h += '</ul></div></div>';
+  } else {
+    h += '<div class="skipnote">' + L('مش عارف؟ اضغط «تخطي» وهيرجعلك في آخر الجولة.', 'Not sure? Tap Skip and it comes back at the end of the round.') + '</div>';
+  }
+  h += '</article>';
+  return h;
+}
+
+function viewDone(){
+  var st = stats();
+  var h = '<div class="pad">';
+  h += '<section class="hero card" style="text-align:center">';
+  h += '<span class="kick">' + L('خلصت الجولة', 'Round complete') + '</span>';
+  h += '<h1 style="margin-top:10px">' + L('تمام، عدّيت على كل الأسئلة', 'You went through every question') + '</h1>';
+  h += '<div class="sub">' + L('متقن ' + st.mastered + ' من ' + N + ' · محتاج مراجعة ' + st.wrong, st.mastered + ' of ' + N + ' mastered · ' + st.wrong + ' to revisit') + '</div>';
+  h += '<button class="cta" type="button" data-act="' + (st.wrong ? 'mistakes' : 'review') + '" style="margin-top:16px">' + (st.wrong ? L('راجع أخطائي (' + st.wrong + ')', 'Revise my mistakes (' + st.wrong + ')') : L('مراجعة سريعة قبل الامتحان', 'Quick review before the exam')) + '</button>';
+  h += '<button class="cta quiet" type="button" data-act="study">' + L('جولة تانية على الـ' + N, 'Another pass over all ' + N) + '<small>' + L('سجلك هيفضل زي ما هو', 'your record stays') + '</small></button>';
+  h += '<button class="cta quiet" type="button" data-act="home">' + L('الرئيسية', 'Home') + '</button>';
+  h += '</section></div>';
+  setDock('');
+  return h;
+}
+
+/* ---------- quick review ---------- */
+var rv = { i: 0 };
+function viewReview(){
+  if (rv.i < 0) rv.i = 0;
+  if (rv.i >= N) rv.i = N - 1;
+  var q = byId[ORDER[rv.i]];
+  var pct = Math.round((rv.i + 1) / N * 100);
+  var h = '<div class="pad">';
+  h += '<div class="phead"><div class="row1"><span>' + L('مراجعة سريعة', 'Quick review') + '</span><span class="sp">' + L('<b>' + (rv.i + 1) + '</b> من ' + N, '<b>' + (rv.i + 1) + '</b> of ' + N) + '</span></div><div class="track"><i style="width:' + pct + '%"></i></div></div>';
+  h += '<article class="revcard card" style="position:relative">';
+  h += '<div class="qtop"><span class="qn2">' + L('سؤال ' + q.id + ' · ', 'Question ' + q.id + ' · ') + secName(q.sec) + '</span>'
+    + '<button class="star" type="button" data-act="star" data-id="' + q.id + '" aria-pressed="' + (rec(q.id).star ? 'true' : 'false') + '" aria-label="ميّز السؤال">' + ICON.star + '<span class="off">' + L('ميّز', 'Star') + '</span><span class="on">' + L('مميز', 'Starred') + '</span></button></div>';
+  h += '<p class="qt2">' + esc(q.q) + '</p>';
+  h += '<div class="ans"><span class="l">' + L('الإجابة الصح', 'Correct answer') + '</span><div class="v"><span class="kb">' + q.key + '</span><span class="vt">' + esc(q.ansText) + '</span></div></div>';
+  h += '<p class="tr2">' + esc(q.tr) + '</p>';
+  h += '</article>';
+  if (rv.i === 0) h += '<div class="note">' + L('مراجعة سريعة: السؤال والإجابة بس. لو عايز الشرح الكامل ارجع للبنك.', 'Quick review: question and answer only. Go back to the bank for the full explanation.') + '</div>';
+  h += '</div>';
+  setDock('<button class="ghost" type="button" data-act="rprev">' + L('السابق', 'Back') + '</button><button class="main" type="button" data-act="rnext">' + (rv.i + 1 >= N ? L('خلصت المراجعة', 'Finish') : L('التالي', 'Next')) + '</button>');
+  return h;
+}
+
+/* ---------- lists ---------- */
+function listView(kind){
+  var ids = kind === 'starred' ? starIds() : mistakeIds();
+  var h = '<div class="pad">';
+  h += '<div class="phead"><div class="row1"><span><b>' + ids.length + '</b> ' + (kind === 'starred' ? L('سؤال مميز', 'starred') : L('سؤال غلطت فيه', 'answered wrong')) + '</span><span class="sp">' + L('اضغط على أي سؤال تفتحه', 'Tap a question to open it') + '</span></div></div>';
+  if (kind === 'mistakes' && lastExport) {
+    h += '<div class="note"><b>' + L('آخر ملف نزّلته', 'Last file you downloaded') + '</b><div style="direction:ltr;text-align:left;font-weight:700;margin:4px 0;overflow-wrap:anywhere">' + esc(lastExport.name) + '</div>' + L(lastExport.n + ' سؤال · موجود في التنزيلات على تليفونك.', lastExport.n + ' questions · it is in your phone downloads.') + '</div>';
+  }
+  if (!ids.length) {
+    h += '<div class="empty"><b>' + (kind === 'starred' ? L('مفيش أسئلة مميزة لسه', 'Nothing starred yet') : L('مغلطتش في حاجة', 'No mistakes yet')) + '</b>'
+      + (kind === 'starred' ? L('في أي سؤال اضغط على «ميّز» فوق، وهتلاقيه هنا.', 'Tap Star on any question and it lands here.') : L('جاوب شوية أسئلة الأول، وكل اللي تغلط فيه هيجمع هنا.', 'Answer a few questions first; whatever you get wrong collects here.')) + '</div>';
+  } else {
+    h += '<div class="rows">';
+    ids.forEach(function(id){
+      var q = byId[id], r = S.q[id] || {};
+      var picked = null, keyOpt = null;
+      q.opts.forEach(function(o){ if (o.k === r.c) picked = o; if (o.k === q.key) keyOpt = o; });
+      h += '<div class="lrow" data-act="openq" data-id="' + id + '">';
+      h += '<div class="tx"><div class="qh">' + L('سؤال ' + id, 'Question ' + id) + ' · ' + secName(q.sec) + '</div>';
+      h += '<b>' + esc(q.q) + '</b>';
+      if (kind === 'mistakes' && picked) h += '<div class="pick bad"><em class="pl">' + L('اخترت', 'You picked') + '</em><i>' + picked.k + '</i><span>' + esc(picked.t) + '</span></div>';
+      h += '<div class="pick ok"><em class="pl">' + L('الصح', 'Key') + '</em><i>' + q.key + '</i><span>' + esc(keyOpt ? keyOpt.t : q.ansText) + '</span></div>';
+      h += '</div>';
+      h += '<button class="st" type="button" data-act="star" data-id="' + id + '" aria-pressed="' + (r.star ? 'true' : 'false') + '" aria-label="ميّز السؤال" title="ميّز السؤال">' + ICON.star + '</button>';
+      h += '</div>';
+    });
+    h += '</div>';
+  }
+  if (kind === 'mistakes' && ids.length) {
+    h += '<div class="note">' + L('<b>PDF:</b> بينزّل الأسئلة اللي غلطت فيها مع الإجابة الصح والترجمة وليه الباقي غلط، تراجعهم من غير نت.', '<b>PDF:</b> downloads the questions you got wrong with the correct answer, the translation and why the others are wrong, so you can revise offline.') + '</div>';
+  }
+  h += '</div>';
+  if (!ids.length) { setDock('<button class="ghost" type="button" data-act="home">' + L('الرئيسية', 'Home') + '</button><button class="main" type="button" data-act="study">' + L('ابدأ المذاكرة', 'Start studying') + '</button>'); return h; }
+  if (kind === 'starred') setDock('<button class="ghost" type="button" data-act="home">' + L('الرئيسية', 'Home') + '</button><button class="main" type="button" data-act="studyStar">' + L('ذاكر المميزة', 'Study the starred') + '</button>');
+  else setDock('<button class="ghost" type="button" data-act="export">' + L('نزّل PDF', 'Download PDF') + '</button><button class="main" type="button" data-act="studyMiss">' + L('ذاكر أخطائي', 'Study my mistakes') + '</button>');
+  return h;
+}
+
+/* ---------- map ---------- */
+function viewMap(){
+  var h = '<div class="pad">';
+  h += '<div class="phead"><div class="row1"><span>' + L('خريطة الأسئلة', 'Question map') + '</span><span class="sp">' + L('اضغط رقم تروح للسؤال', 'Tap a number to jump') + '</span></div></div>';
+  h += '<div class="mapgrid">';
+  ORDER.forEach(function(id){
+    var r = S.q[id] || {}, cls = '';
+    if (r.m) cls = 'm'; else if (r.c) cls = r.c === byId[id].key ? '' : 'w';
+    if (r.star) cls += ' s';
+    h += '<button class="' + cls + '" type="button" data-act="jump" data-id="' + id + '">' + id + '</button>';
+  });
+  h += '</div>';
+  h += '<div class="mapkey">'
+    + '<span><i class="a">&#183;</i>' + L('لسه', 'Not yet') + '</span>'
+    + '<span><i class="b">&#10003;</i>' + L('متقن', 'Mastered') + '</span>'
+    + '<span><i class="c">&#10005;</i>' + L('غلط', 'Wrong') + '</span>'
+    + '<span><i class="d">&#9733;</i>' + L('مميز', 'Starred') + '</span>'
+    + '</div>';
+  h += '</div>';
+  if (ses.queue.length) {
+    setDock('<button class="ghost" type="button" data-act="home">' + L('الرئيسية', 'Home') + '</button><button class="main" type="button" data-act="backStudy">' + L('رجوع للمذاكرة', 'Back to studying') + '</button>');
+  } else {
+    setDock('<button class="main" type="button" data-act="home">' + L('الرئيسية', 'Home') + '</button>');
+  }
+  return h;
+}
+
+/* ---------- router ---------- */
+function route(){ var p = (location.hash || '#home').replace(/^#/, '').split('/'); return { name: p[0] || 'home', arg: p[1] }; }
+function render(keepScroll){
+  var r = route(), html = '';
+  if (r.name === 'study' && !ses.queue.length) { startDefault(); return; }
+  if (r.name === 'study') html = viewStudy();
+  else if (r.name === 'review') html = viewReview();
+  else if (r.name === 'starred') html = listView('starred');
+  else if (r.name === 'mistakes') html = listView('mistakes');
+  else if (r.name === 'map') html = viewMap();
+  else html = viewHome();
+  view.innerHTML = html;
+  if (!keepScroll) window.scrollTo(0, 0);
+}
+function go(hash){ if (location.hash === hash) render(); else location.hash = hash; }
+window.addEventListener('hashchange', render);
+
+/* ---------- actions ---------- */
+document.addEventListener('click', function(ev){
+  var el = ev.target.closest ? ev.target.closest('[data-act]') : null;
+  if (!el) return;
+  var act = el.getAttribute('data-act'), id = Number(el.getAttribute('data-id') || 0);
+  if (act === 'star') {
+    ev.stopPropagation();
+    var r = rec(id); r.star = r.star ? 0 : 1; save();
+    var rn = route().name;
+    if (rn === 'starred' || rn === 'home') render(true);
+    else { el.setAttribute('aria-pressed', r.star ? 'true' : 'false'); toast(r.star ? L('اتحط في المميزة', 'Added to starred') : L('اتشال من المميزة', 'Removed from starred')); }
+    return;
+  }
+  if (act === 'answer') {
+    var card = el.closest('.q'); if (!card) return;
+    var q = byId[Number(card.getAttribute('data-id'))];
+    if (!q || ses.curAns) return;
+    var wasMastered = !!(S.q[q.id] && S.q[q.id].m);
+    answer(q.id, el.getAttribute('data-k'));
+    ses.bump = !wasMastered && !!rec(q.id).m;
+    render(true);
+    var v = view.querySelector('.verdict');
+    if (v) { var top = v.getBoundingClientRect().top + window.scrollY - 124; window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' }); }
+    return;
+  }
+  if (act === 'next') { ses.i++; ses.cur = null; ses.curAns = null; render(); return; }
+  if (act === 'skip') {
+    var sid = ses.queue[ses.i];
+    for (var k = ses.queue.length - 1; k > ses.i; k--) if (ses.queue[k] === sid) ses.queue.splice(k, 1);
+    if (ses.kind !== 'single' && ses.kind !== 'all' && ses.queue.length > 1) ses.queue.push(sid);
+    ses.i++; ses.cur = null; ses.curAns = null; render(); return;
+  }
+  if (act === 'map') { go('#map'); return; }
+  if (act === 'backStudy') {
+    if (ses.prev) { var pv = ses.prev; ses.prev = null; ses.queue = pv.queue; ses.i = pv.i; ses.kind = pv.kind; ses.cur = null; ses.curAns = null; go('#study'); }
+    else if (ses.queue.length) { go('#study'); }
+    else { go('#home'); }
+    return;
+  }
+  if (act === 'back') { history.back(); return; }
+  if (act === 'home') { go('#home'); return; }
+  if (act === 'study') { startDefault(); return; }
+  if (act === 'section') {
+    var sid2 = el.getAttribute('data-sec');
+    var sec = secOf[sid2];
+    var sids = ORDER.filter(function(i){ return byId[i].sec === sid2; });
+    startSession(sids, 'section');
+    toast(L('مذاكرة قسم: ' + (sec ? sec.ar : ''), 'Studying one section'), L(sids.length + ' سؤال', sids.length + ' questions'));
+    return;
+  }
+  if (act === 'review') { rv.i = 0; go('#review'); return; }
+  if (act === 'rnext') { if (rv.i + 1 >= N) { toast(L('خلصت المراجعة — بالتوفيق', 'Review complete')); go('#home'); } else { rv.i++; render(); } return; }
+  if (act === 'rprev') { if (rv.i > 0) { rv.i--; render(); } return; }
+  if (act === 'starred') { go('#starred'); return; }
+  if (act === 'mistakes') { go('#mistakes'); return; }
+  if (act === 'openq') { startSession([id], 'single'); return; }
+  if (act === 'studyStar') { var ids = starIds(); if (ids.length) startSession(ids, 'star'); return; }
+  if (act === 'studyMiss') { var mi = mistakeIds(); if (mi.length) startSession(mi, 'mistakes'); return; }
+  if (act === 'jump') {
+    var at = ses.queue.indexOf(id);
+    if (at >= 0) { ses.i = at; ses.cur = null; ses.curAns = null; go('#study'); }
+    else { ses.prev = { queue: ses.queue, i: ses.i, kind: ses.kind }; startSession([id], 'single'); }
+    return;
+  }
+  if (act === 'export') { exportPdf(); return; }
+  if (act === 'resetAsk') {
+    var box = document.getElementById('resetBox');
+    if (box) box.innerHTML = '<p>' + L('هيتمسح كل حاجة: إجاباتك، المتقن، والنجوم. مش هينفع ترجع.', 'This clears everything: your answers, mastery and stars. It cannot be undone.') + '</p><div class="rrow"><button type="button" data-act="resetNo">' + L('إلغاء', 'Cancel') + '</button><button class="danger" type="button" data-act="resetYes">' + L('امسح', 'Clear') + '</button></div>';
+    return;
+  }
+  if (act === 'resetNo') { render(); return; }
+  if (act === 'resetYes') {
+    S = { q: {} }; save(); rv.i = 0; lastExport = null;
+    ses = { queue: [], i: 0, kind: 'study', cur: null, curAns: null, prev: null };
+    toast(L('اتمسحت كل الإجابات', 'All answers cleared'));
+    go('#home'); render(); return;
+  }
+});
+
+document.getElementById('backBtn').addEventListener('click', function(){
+  if (route().name !== 'home') { go('#home'); return; }
+  location.href = 'index.html';
+});
+
+/* ---------- toast ---------- */
+var toastEl = document.getElementById('toast'), toastT = 0;
+function toast(msg, sub){
+  var card = toastEl.querySelector('.tcard');
+  card.querySelector('b').innerHTML = msg;
+  var sm = card.querySelector('small');
+  sm.innerHTML = sub || '';
+  sm.style.display = sub ? 'block' : 'none';
+  toastEl.classList.add('on');
+  clearTimeout(toastT);
+  toastT = setTimeout(function(){ toastEl.classList.remove('on'); }, sub ? 5200 : 2800);
+}
+
+/* ---------- language switch lives in the top bar ---------- */
+(function(){
+  var chip = document.getElementById('langChip');
+  function paint(){
+    var ar = (document.documentElement.getAttribute('data-lang') || 'ar') === 'ar';
+    chip.textContent = ar ? 'EN' : 'عربي';
+    chip.setAttribute('aria-label', ar ? 'Switch to English' : 'التبديل للعربي');
+  }
+  chip.addEventListener('click', function(){
+    var b = document.getElementById('langBtn');
+    if (b) b.click(); else {
+      var cur = (document.documentElement.getAttribute('data-lang') || 'ar') === 'ar' ? 'en' : 'ar';
+      document.documentElement.setAttribute('data-lang', cur);
+      document.documentElement.setAttribute('dir', cur === 'ar' ? 'rtl' : 'ltr');
+      try { localStorage.setItem('satr:lang', cur); } catch(e){}
+      paint();
+    }
+  });
+  document.addEventListener('satr:lang', paint);
+  paint();
+})();
+
+/* ---------- boot ---------- */
+load();
+render();
+if (location.hash === '#study' && !ses.queue.length) startDefault();
+window.__BANK = {
+  byId: byId,
+  state: function(){ return S; },
+  stats: stats,
+  mistakes: mistakeIds,
+  secAr: function(sid){ return secOf[sid] ? secOf[sid].ar : ''; },
+  ids: ORDER
+};
+window.__toast = function(m, s){ toast(m, s); };
+window.__markExport = function(name, n){ lastExport = { name: name, n: n }; if (route().name === 'mistakes') render(true); };
+window.SATR_BANK = window.__BANK;
+})();
+</script>
+<script>
+/* ---------- wrong-answers PDF: drawn on a canvas (Arabic shapes correctly),
+   then wrapped into a small PDF file and downloaded. ---------- */
+(function(){
+'use strict';
+var W = 1240, H = 1754, M = 92;          /* A4 at 150 dpi */
+var INK = '#211D19', INK2 = '#4A423B', META = '#6E635A';
+var ACC = '#A65C3B', IND = '#3A3F8F', BAD = '#B3402F', LINE = '#E7DFD6';
+var IND_SOFT = '#EEF0FA', IND_LINE = '#BFC4E4';
+
+function font(ctx, size, weight){ ctx.font = weight + ' ' + size + 'px Cairo, system-ui, sans-serif'; }
+
+function wrap(ctx, text, maxW){
+  var words = String(text).split(/\s+/), lines = [], cur = '';
+  for (var i = 0; i < words.length; i++){
+    var t = cur ? cur + ' ' + words[i] : words[i];
+    if (ctx.measureText(t).width <= maxW || !cur) cur = t;
+    else { lines.push(cur); cur = words[i]; }
+  }
+  if (cur) lines.push(cur);
+  return lines;
+}
+
+function par(ctx, text, x, y, maxW, o){
+  var size = o.size || 26, lh = size * (o.lh || 1.55);
+  font(ctx, size, o.weight || '600');
+  ctx.direction = o.dir || 'rtl';
+  ctx.textAlign = o.dir === 'ltr' ? 'left' : 'right';
+  ctx.fillStyle = o.color || INK;
+  var lines = wrap(ctx, text, maxW);
+  for (var i = 0; i < lines.length; i++){
+    ctx.fillText(lines[i], x, y + size * 0.82 + i * lh);
+  }
+  return y + lines.length * lh;
+}
+
+function roundRect(ctx, x, y, w, h, r, fill, stroke){
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + w, y, x + w, y + h, r);
+  ctx.arcTo(x + w, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r);
+  ctx.arcTo(x, y, x + w, y, r);
+  ctx.closePath();
+  if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+  if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = 2; ctx.stroke(); }
+}
+
+function arDate(){
+  var d = new Date();
+  var days = ['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+  var months = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+  return days[d.getDay()] + ' ' + d.getDate() + ' ' + months[d.getMonth()] + ' ' + d.getFullYear();
+}
+
+function build(ids){
+  var pages = [], ctx = null, y = 0;
+
+  function newPage(first){
+    var c = document.createElement('canvas');
+    c.width = W; c.height = H;
+    var x = c.getContext('2d');
+    x.fillStyle = '#FFFFFF'; x.fillRect(0, 0, W, H);
+    pages.push({ c: c, x: x });
+    ctx = x; y = M;
+    if (first) {
+      /* masthead */
+      ctx.fillStyle = ACC; ctx.fillRect(M, y, 64, 8);
+      y += 34;
+      y = par(ctx, 'الأسئلة اللي غلطت فيها', W - M, y, W - 2 * M, { size: 42, weight: '800', color: INK }) + 4;
+      y = par(ctx, 'بنك أسئلة الإتيكيت · فن الإتيكيت والمراسم والبروتوكول', W - M, y, W - 2 * M, { size: 23, weight: '600', color: META }) + 2;
+      y = par(ctx, ids.length + ' سؤال · ' + arDate(), W - M, y, W - 2 * M, { size: 21, weight: '600', color: META }) + 8;
+      ctx.strokeStyle = LINE; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(M, y); ctx.lineTo(W - M, y); ctx.stroke();
+      y += 30;
+    }
+    return y;
+  }
+
+  newPage(true);
+
+  var Q = window.__BANK.byId, S = window.__BANK.state();
+
+  function drawQ(ctx, q, r, y, cw){
+    var y0 = y;
+    ctx.fillStyle = ACC; ctx.fillRect(W - M - 44, y + 4, 44, 6);
+    y += 26;
+    var secAr = window.__BANK.secAr(q.sec);
+    y = par(ctx, 'سؤال ' + q.id + ' · ' + secAr, W - M, y, cw, { size: 19, weight: '700', color: ACC }) + 6;
+    y = par(ctx, q.q, M, y, cw, { size: 26, weight: '600', color: INK, dir: 'ltr', lh: 1.38 }) + 12;
+
+    /* answer box */
+    var ansText = q.key + ' — ' + q.ansText;
+    font(ctx, 24, '700');
+    ctx.direction = 'ltr'; ctx.textAlign = 'left';
+    var alines = wrap(ctx, ansText, cw - 44);
+    var boxH = 30 + alines.length * 24 * 1.4;
+    roundRect(ctx, M, y, cw, boxH, 16, IND_SOFT, IND_LINE);
+    font(ctx, 16, '800'); ctx.direction = 'rtl'; ctx.textAlign = 'right'; ctx.fillStyle = IND;
+    ctx.fillText('الإجابة الصح', W - M - 22, y + 23);
+    font(ctx, 24, '700'); ctx.direction = 'ltr'; ctx.textAlign = 'left'; ctx.fillStyle = INK;
+    for (var i = 0; i < alines.length; i++) ctx.fillText(alines[i], M + 22, y + 30 + 24 * 0.86 + i * 24 * 1.4);
+    y += boxH + 12;
+
+    if (r.c && r.c !== q.key) {
+      var chosen = null;
+      q.opts.forEach(function(o){ if (o.k === r.c) chosen = o; });
+      if (chosen) {
+        y = par(ctx, 'أنت اخترت: ' + chosen.k + ' — ' + chosen.t, M, y, cw, { size: 19, weight: '600', color: BAD, dir: 'ltr', lh: 1.45 }) + 6;
+      }
+    }
+
+    y = par(ctx, 'الترجمة', W - M, y, cw, { size: 16, weight: '800', color: ACC }) + 1;
+    y = par(ctx, q.tr, W - M, y, cw, { size: 23, weight: '600', color: INK, lh: 1.55 }) + 11;
+
+    y = par(ctx, 'ليه دي صح', W - M, y, cw, { size: 16, weight: '800', color: ACC }) + 1;
+    y = par(ctx, q.why, W - M, y, cw, { size: 21, weight: '600', color: INK2, lh: 1.55 }) + 11;
+
+    y = par(ctx, 'ليه الباقي غلط', W - M, y, cw, { size: 16, weight: '800', color: ACC }) + 3;
+    q.wrongs.forEach(function(w){
+      y = par(ctx, w.k + '. ' + w.t, M, y, cw, { size: 20, weight: '700', color: META, dir: 'ltr', lh: 1.4 }) + 1;
+      y = par(ctx, w.note, W - M, y, cw, { size: 20, weight: '600', color: INK2, lh: 1.5 }) + 6;
+    });
+
+    y += 6;
+    ctx.strokeStyle = LINE; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(M, y); ctx.lineTo(W - M, y); ctx.stroke();
+    y += 20;
+    return y;
+  }
+
+  var scratch = document.createElement('canvas').getContext('2d');
+  var cw = W - 2 * M;
+
+  ids.forEach(function(id){
+    var q = Q[id], r = S.q[id] || {};
+    var hq = drawQ(scratch, q, r, 0, cw);
+    if (y > M + 40 && y + hq > H - M - 60) { newPage(false); }
+    y = drawQ(ctx, q, r, y, cw);
+  });
+
+  /* footers */
+  var total = pages.length;
+  pages.forEach(function(p, i){
+    var x = p.x;
+    font(x, 18, '700'); x.fillStyle = META; x.direction = 'rtl'; x.textAlign = 'right';
+    x.fillText('سطر · بنك أسئلة الإتيكيت', W - M, H - 42);
+    x.direction = 'ltr'; x.textAlign = 'left';
+    x.fillText((i + 1) + ' / ' + total, M, H - 42);
+    x.strokeStyle = LINE; x.lineWidth = 1.5;
+    x.beginPath(); x.moveTo(M, H - 62); x.lineTo(W - M, H - 62); x.stroke();
+  });
+
+  return pages.map(function(p){ return dataURLBytes(p.c.toDataURL('image/jpeg', 0.86)); });
+}
+
+function dataURLBytes(url){
+  var b64 = url.split(',')[1];
+  var bin = atob(b64);
+  var a = new Uint8Array(bin.length);
+  for (var i = 0; i < bin.length; i++) a[i] = bin.charCodeAt(i);
+  return a;
+}
+
+function pdf(images, pw, ph){
+  var out = [], offsets = [], size = 0;
+  function bytes(s){ var a = new Uint8Array(s.length); for (var i = 0; i < s.length; i++) a[i] = s.charCodeAt(i) & 0xff; return a; }
+  function put(chunk){ var b = typeof chunk === 'string' ? bytes(chunk) : chunk; out.push(b); size += b.length; }
+  function obj(num, body){
+    offsets[num] = size;
+    put(num + ' 0 obj\n' + body + '\nendobj\n');
+  }
+  put('%PDF-1.4\n%\u00E2\u00E3\u00CF\u00D3\n');
+  var n = images.length;
+  var kids = [];
+  for (var i = 0; i < n; i++) kids.push((3 + i * 3) + ' 0 R');
+  obj(1, '<< /Type /Catalog /Pages 2 0 R >>');
+  obj(2, '<< /Type /Pages /Kids [' + kids.join(' ') + '] /Count ' + n + ' >>');
+  for (var p = 0; p < n; p++){
+    var pn = 3 + p * 3, im = pn + 1, ct = pn + 2;
+    obj(pn, '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + pw + ' ' + ph + '] /Resources << /XObject << /Im0 ' + im + ' 0 R >> >> /Contents ' + ct + ' 0 R >>');
+    offsets[im] = size;
+    put(im + ' 0 obj\n<< /Type /XObject /Subtype /Image /Width ' + W + ' /Height ' + H + ' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ' + images[p].length + ' >>\nstream\n');
+    put(images[p]);
+    put('\nendstream\nendobj\n');
+    var content = 'q ' + pw + ' 0 0 ' + ph + ' 0 0 cm /Im0 Do Q';
+    obj(ct, '<< /Length ' + content.length + ' >>\nstream\n' + content + '\nendstream');
+  }
+  var max = 3 + n * 3;
+  var xref = size;
+  var t = 'xref\n0 ' + max + '\n0000000000 65535 f \n';
+  for (var k = 1; k < max; k++){
+    var off = String(offsets[k] || 0);
+    while (off.length < 10) off = '0' + off;
+    t += off + ' 00000 n \n';
+  }
+  t += 'trailer\n<< /Size ' + max + ' /Root 1 0 R >>\nstartxref\n' + xref + '\n%%EOF\n';
+  put(t);
+  var all = new Uint8Array(size), at = 0;
+  out.forEach(function(b){ all.set(b, at); at += b.length; });
+  return new Blob([all], { type: 'application/pdf' });
+}
+
+window.__exportPdf = function(ids){
+  return Promise.resolve(document.fonts && document.fonts.ready).then(function(){
+    var images = build(ids);
+    return pdf(images, 595.28, 841.89);
+  });
+};
+
+window.exportPdf = function(){
+  var ids = window.__BANK.mistakes();
+  if (!ids.length) { window.__toast('مفيش أخطاء تتصدّر'); return; }
+  window.__toast('بجهّز الـPDF…', 'استنى ثانية');
+  window.__exportPdf(ids).then(function(blob){
+    var d = new Date();
+    var stamp = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    var fileName = 'etiquette-mistakes-' + stamp + '.pdf';
+    a.href = url; a.download = fileName;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(url); }, 8000);
+    if (window.__markExport) window.__markExport(fileName, ids.length);
+    window.__toast('الملف اتنزّل — ' + ids.length + ' سؤال', fileName);
+  }).catch(function(err){
+    console.error(err);
+    window.__toast('مقدرتش أعمل الـPDF');
+  });
+};
+})();
+</script>
+<script data-goatcounter="https://lnutools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>window.SATR_LANG={page:"ar"};</script>
+<script src="lang.js" defer></script>
+<script src="theme.js" defer></script>
+</body>
+</html>
