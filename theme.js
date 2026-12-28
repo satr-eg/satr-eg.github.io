@@ -39,14 +39,17 @@
     b.style.bottom = bottom + 'px';
   }
   function meta() {
-    var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', current() === 'dark' ? '#150F2B' : '#FAF6F0');
+    /* The pages ship two theme-color tags so the phone's own chrome matches
+       before any script runs. Once the reader picks a side by hand, the pick
+       wins over the phone's setting: collapse both tags to one value. */
+    var c = current() === 'dark' ? '#150F2B' : '#FAF6F0';
+    var ms = document.querySelectorAll('meta[name="theme-color"]');
+    for (var i = 0; i < ms.length; i++) { ms[i].setAttribute('content', c); ms[i].removeAttribute('media'); }
   }
   function set(t) {
     document.documentElement.setAttribute('data-theme', t);
-    var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', t === 'dark' ? '#150F2B' : '#FAF6F0');
     paint();
+    meta();
   }
   function inject() {
     if (!document.body || document.getElementById('themeBtn')) return;

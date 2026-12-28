@@ -5,7 +5,8 @@
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>توقعات المقالي — إدارة خدمات الضيافة الجوية | سطر</title>
-<meta name="theme-color" content="#0b1526">
+<meta name="theme-color" content="#FAF6F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#150F2B" media="(prefers-color-scheme: dark)">
 <meta name="robots" content="noindex">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -16,7 +17,7 @@
 <style>
 :root{--bg:#0b1526;--surface:#122036;--surface2:#17273f;--ink:#e9eef8;--ink2:#a9b8ce;--meta:#8b9ab2;
 --accent:#8fb2f7;--accent-soft:rgba(143,178,247,.16);
---sh:inset 0 1px 0 rgba(200,218,242,.07),0 14px 34px -20px rgba(3,8,20,.85);
+--sh:inset 0 1px 0 rgba(255,255,255,.07),0 14px 34px -20px rgba(3,8,20,.85);
 --r:16px}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html,body{overflow-x:hidden}
@@ -25,22 +26,22 @@ body{background:var(--bg);color:var(--ink);font-family:'Cairo',system-ui,sans-se
 .bar{position:sticky;top:0;z-index:9;display:flex;align-items:center;gap:10px;padding:calc(14px + env(safe-area-inset-top)) 20px 12px;background:rgba(11,21,38,.88);backdrop-filter:blur(14px)}
 .bar a{color:var(--meta);text-decoration:none;font-size:18px;line-height:1}
 .mark{font-size:15px;font-weight:800;line-height:1}
-.bar .ttl{margin-inline-start:auto;font-size:11.5px;font-weight:600;color:var(--ink2);background:#16233a;border-radius:999px;padding:7px 12px;box-shadow:inset 0 1px 0 rgba(200,218,242,.075)}
+.bar .ttl{margin-inline-start:auto;font-size:11.5px;font-weight:600;color:var(--ink2);background:#16233a;border-radius:999px;padding:7px 12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.075)}
 .pad{padding:0 20px}
 .intro{background:var(--surface);border-radius:20px;padding:18px;box-shadow:var(--sh);margin-top:8px}
 .intro h1{font-size:17px;font-weight:800;line-height:1.5}
 .intro .sub{font-size:12px;font-weight:600;color:var(--ink2);margin-top:6px}
 .intro .lead{font-size:12.5px;font-weight:600;color:var(--ink2);line-height:1.9;margin-top:10px}
 .tools{display:flex;gap:8px;margin-top:14px}
-.tools button{flex:1;min-height:42px;border:0;border-radius:12px;background:var(--accent-soft);color:var(--accent);font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer}
+.tools button{flex:1;min-height:42px;border:0;border-radius:12px;background:var(--accent-soft);color:var(--accent-ink);font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer}
 .tools button:active{transform:scale(.99)}
 .sech{margin:20px 4px 2px;font-size:12px;font-weight:700;color:var(--meta)}
 
 /* one question = one card, the question always visible, the answer one tap away */
-.qcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);margin-top:9px;overflow:hidden;background-image:linear-gradient(180deg,rgba(200,218,242,.055),rgba(200,218,242,0))}
+.qcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);margin-top:9px;overflow:hidden;background-image:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,0))}
 .qhead{display:flex;align-items:flex-start;gap:11px;padding:14px 15px;cursor:pointer;list-style:none}
 .qhead::-webkit-details-marker{display:none}
-.qnum{flex:none;width:26px;height:26px;border-radius:9px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:12px;font-weight:800;font-variant-numeric:tabular-nums}
+.qnum{flex:none;width:26px;height:26px;border-radius:9px;background:var(--accent-soft);color:var(--accent-ink);display:grid;place-items:center;font-size:12px;font-weight:800;font-variant-numeric:tabular-nums}
 .qhead .qtxt{flex:1;min-width:0;font-size:13.5px;font-weight:700;line-height:1.6;color:var(--ink);direction:ltr;text-align:left}
 .qhead .qchev{flex:none;width:15px;height:15px;margin-top:5px;stroke:var(--meta);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .28s cubic-bezier(.22,.61,.36,1),stroke .2s}
 .qcard[open] .qchev{transform:rotate(180deg);stroke:var(--accent)}
@@ -53,9 +54,9 @@ body{background:var(--bg);color:var(--ink);font-family:'Cairo',system-ui,sans-se
 .qbody li{margin-bottom:7px;padding-inline-start:2px}
 .qbody li:last-child{margin-bottom:0}
 .qbody ol+p,.qbody ul+p{margin-top:11px}
-.qbody li::marker{color:var(--accent);font-weight:800}
+.qbody li::marker{color:var(--accent-ink);font-weight:800}
 .qbody b{color:var(--ink);font-weight:800}
-.qbody .t{display:block;font-size:12px;font-weight:800;color:var(--accent);margin-top:12px;direction:ltr;text-align:left}
+.qbody .t{display:block;font-size:12px;font-weight:800;color:var(--accent-ink);margin-top:12px;direction:ltr;text-align:left}
 .abody p,.abody li{text-align:right;direction:rtl}
 html[data-lang="ar"] .qhead .qtxt{text-align:right;direction:rtl}
 html[data-lang="ar"] .qbody ol,html[data-lang="ar"] .qbody ul{padding-inline-start:0;padding-inline-end:22px}
