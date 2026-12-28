@@ -173,6 +173,11 @@ html[data-theme="dark"] .rblk .kbadge{color:#0E2A1D}
 @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
 /* dock */
+.qnav{display:flex;align-items:center;gap:8px;margin:10px 0 8px}
+.qnav button{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;min-height:42px;border-radius:12px;border:1px solid var(--line);background:var(--surface2);color:var(--ink2);font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer}
+.qnav button:disabled{opacity:.32;cursor:default}
+.qnav .qnc{flex:none;min-width:56px;text-align:center;font-size:11.5px;font-weight:800;color:var(--meta);direction:ltr}
+.qnav .ar{font-size:15px;line-height:1}
 .dock{position:fixed;inset-inline:0;bottom:0;z-index:40;padding:10px 15px calc(12px + env(safe-area-inset-bottom));background:var(--bar);backdrop-filter:blur(16px);border-top:1px solid var(--line)}
 .dock .inner{max-width:460px;margin:0 auto;display:flex;align-items:center;gap:9px}
 .dock .ghost{flex:none;min-height:46px;padding:0 14px;border-radius:13px;border:1px solid var(--line);background:var(--surface2);color:var(--ink2);font-size:12.5px;font-weight:700;cursor:pointer}
@@ -3607,6 +3612,7 @@ function viewStudy(){
   var h = '<div class="pad">';
   h += '<div class="phead"><div class="row1"><span>' + L('متقن', 'Mastered') + ' <b' + (bump ? ' class="bump"' : '') + '>' + st.mastered + '/' + N + '</b></span><span class="sp">' + L('فاضل <b>' + left + '</b>', '<b>' + left + '</b> to go') + '</span></div><div class="track"><i style="width:' + pct + '%"></i></div></div>';
   h += '<div class="rule">' + L('صح مرتين ورا بعض = متقن · الغلط بيرجعلك بعد كام سؤال', 'Right twice in a row = mastered · a wrong one comes back later') + '</div>';
+  h += qnavHTML();
   h += cardHTML(q, r, ses.curAns);
   h += '</div>';
   var answered = !!ses.curAns;
@@ -3618,6 +3624,16 @@ function viewStudy(){
   } else {
     setDock(mapBtn + '<button class="ghost" type="button" data-act="skip">' + L('تخطي', 'Skip') + '</button><button class="main" type="button" disabled>' + L('اختار إجابة', 'Pick an answer') + '</button>');
   }
+  return h;
+}
+
+function qnavHTML(){
+  var atStart = ses.i <= 0, atEnd = ses.i >= ses.queue.length - 1;
+  var h = '<div class="qnav">';
+  h += '<button type="button" data-act="qprev"' + (atStart ? ' disabled' : '') + ' aria-label="السؤال اللي فات"><span class="ar">&#8249;</span>' + L('اللي فات', 'Previous') + '</button>';
+  h += '<span class="qnc">' + (ses.i + 1) + ' / ' + ses.queue.length + '</span>';
+  h += '<button type="button" data-act="qnext"' + (atEnd ? ' disabled' : '') + ' aria-label="السؤال اللي بعده">' + L('اللي بعده', 'Next') + '<span class="ar">&#8250;</span></button>';
+  h += '</div>';
   return h;
 }
 
@@ -3806,6 +3822,8 @@ document.addEventListener('click', function(ev){
     return;
   }
   if (act === 'next') { ses.i++; ses.cur = null; ses.curAns = null; render(); return; }
+  if (act === 'qprev') { if (ses.i > 0) { ses.i--; ses.cur = null; ses.curAns = null; render(); } return; }
+  if (act === 'qnext') { if (ses.i < ses.queue.length - 1) { ses.i++; ses.cur = null; ses.curAns = null; render(); } return; }
   if (act === 'skip') {
     var sid = ses.queue[ses.i];
     for (var k = ses.queue.length - 1; k > ses.i; k--) if (ses.queue[k] === sid) ses.queue.splice(k, 1);
