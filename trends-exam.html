@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-title-ar="أسئلة الاتجاهات الحديثة | سطر" data-title-en="Modern trends questions | Satr">
+<html lang="ar" dir="rtl" data-title-ar="امتحان الاتجاهات الحديثة | سطر" data-title-en="Modern trends exam | Satr">
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>أسئلة الاتجاهات الحديثة | سطر</title>
+<title>امتحان الاتجاهات الحديثة | سطر</title>
 <meta name="theme-color" content="#FAF6F0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#150F2B" media="(prefers-color-scheme: dark)">
 <meta name="robots" content="noindex">
@@ -110,45 +110,38 @@ html[data-theme="dark"] .exam .opt.no{color:#F08A8A}
 .qwrap{margin-top:12px}
 .qnum{font-size:11px;font-weight:800;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:4px 10px;display:inline-block;margin-bottom:7px}
 .q{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh);padding:15px 15px 14px}
-.q .qt{font-size:13.5px;font-weight:800;line-height:1.85;color:var(--ink)}
-.q .hint{margin-top:8px;font-size:11.5px;font-weight:700;color:var(--meta);line-height:1.75}
-.fillrow{margin-top:11px}
-.inp{width:100%;font-family:inherit;font-size:13px;font-weight:700;color:var(--ink);background:var(--surface2);border:1px solid var(--line);border-radius:11px;padding:11px 12px;line-height:1.6}
-.inp:focus{outline:none;border-color:var(--cta)}
-.ta{margin-top:10px;resize:vertical;min-height:74px;font-weight:600}
-.acts{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
-.btn{flex:1;min-height:42px;border-radius:11px;border:1px solid var(--line);background:var(--cta);color:var(--cta-ink);font-size:12.5px;font-weight:800;cursor:pointer}
-.btn.ghost{background:var(--surface2);color:var(--ink2)}
-.btn.small{flex:none;min-height:36px;padding:0 14px;font-size:11.5px}
-.btn.ok{background:var(--right-soft);color:var(--right);border-color:var(--right-line)}
-.btn.no{background:var(--surface2);color:var(--meta)}
-.fb{margin-top:10px;font-size:12.5px;font-weight:800;line-height:1.8;display:none;border-radius:10px;padding:10px 12px}
-.fb.on{display:block}
-.fb.good{background:var(--right-soft);color:var(--right);border:1px solid var(--right-line)}
-.fb.bad{background:rgba(190,60,60,.1);color:#B23B3B;border:1px solid rgba(190,60,60,.45)}
-html[data-theme="dark"] .fb.bad{color:#F08A8A}
-.inp.good{border-color:var(--right-line);background:var(--right-soft);color:var(--right)}
-.inp.bad{border-color:rgba(190,60,60,.45);background:rgba(190,60,60,.08);color:#B23B3B}
-html[data-theme="dark"] .inp.bad{color:#F08A8A}
-.sol{margin-top:11px;border-top:1px dashed var(--line);padding-top:11px}
+.q .qt{font-size:13px;font-weight:800;line-height:1.85;color:var(--ink)}
+.ltr{direction:ltr;unicode-bidi:isolate;text-align:left;display:block}
+.ltr.inline{display:inline-block}
+.q .gap{display:inline-block;width:78px;height:1.05em;border-bottom:2px solid var(--cta);vertical-align:-2px;margin:0 4px}
+.opts{margin-top:11px;display:flex;flex-direction:column;gap:7px}
+.opt{display:flex;align-items:flex-start;gap:9px;text-align:start;font-size:12.5px;font-weight:700;color:var(--ink2);background:var(--surface2);border:1px solid var(--line);border-radius:11px;padding:10px 12px;cursor:pointer;line-height:1.7;font-family:inherit;width:100%}
+.opt .k{flex:none;width:19px;height:19px;border-radius:6px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-size:10.5px;font-weight:800;color:var(--meta);margin-top:2px}
+.opt .t{flex:1;direction:ltr;unicode-bidi:isolate;text-align:left}
+.opt.ok{border-color:var(--right-line);background:var(--right-soft);color:var(--right)}
+.opt.ok .k{background:var(--right-soft);border-color:var(--right-line);color:var(--right)}
+.opt.no{border-color:rgba(190,60,60,.45);background:rgba(190,60,60,.1);color:#B23B3B}
+.opt.no .k{background:rgba(190,60,60,.12);border-color:rgba(190,60,60,.45);color:#B23B3B}
+html[data-theme="dark"] .opt.no,html[data-theme="dark"] .opt.no .k{color:#F08A8A}
+.opt[disabled]{cursor:default}
+.sol{margin-top:11px;border-top:1px dashed var(--line);padding-top:11px;display:none}
+.sol.on{display:block}
 .srow{font-size:12px;font-weight:600;color:var(--ink2);line-height:1.9;margin-top:7px}
 .srow:first-child{margin-top:0}
 .srow b{color:var(--ink);font-weight:800}
 .srow .sr{color:var(--right);font-weight:800}
 .srow.src{font-size:11px;color:var(--meta)}
-.olist{margin:9px 0 0;padding-inline-start:18px;display:flex;flex-direction:column;gap:8px}
-.ltr{direction:ltr;unicode-bidi:isolate;text-align:left;display:block}
-.ltr.inline{display:inline-block}
-.q .gap{display:inline-block;width:78px;height:1.05em;border-bottom:2px solid var(--cta);vertical-align:-2px;margin:0 4px}
-.olist li .lt-en{direction:ltr;unicode-bidi:isolate;text-align:left;font-size:12px;font-weight:700;color:var(--ink2);line-height:1.8}
-.olist li .lt-ar{font-size:12px;font-weight:600;color:var(--meta);line-height:1.8;margin-top:3px}
-.srow .sr{display:inline}
-.srow.src{direction:ltr;unicode-bidi:isolate;text-align:left}
-.acts.self{align-items:center}
-.selfq{font-size:11.5px;font-weight:800;color:var(--meta)}
+.srow.src .ltr{margin-top:3px}
 .tally{position:sticky;top:calc(56px + env(safe-area-inset-top));z-index:20;margin-top:11px;display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:13px;box-shadow:var(--sh);padding:9px 12px;font-size:11.5px;font-weight:800;color:var(--ink2)}
 .tally b{color:var(--right)}
 .tally .rst{margin-inline-start:auto;font-size:11px;font-weight:800;color:var(--meta);background:var(--surface2);border:1px solid var(--line);border-radius:8px;padding:5px 10px;cursor:pointer}
+.res{margin-top:16px;padding:16px 15px 15px;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh)}
+.res h2{font-size:14px;font-weight:800;color:var(--ink)}
+.res .big{margin-top:9px;font-size:26px;font-weight:800;color:var(--ink);line-height:1.3}
+.res .big b{color:var(--right)}
+.res .line{margin-top:6px;font-size:12px;font-weight:700;color:var(--ink2);line-height:1.8}
+.res .miss{margin-top:9px;font-size:11.5px;font-weight:700;color:var(--meta);line-height:1.9}
+.res button{margin-top:12px;width:100%;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--surface2);color:var(--ink2);font-size:12.5px;font-weight:800;cursor:pointer;font-family:inherit}
 </style>
 </head>
 <body>
@@ -156,219 +149,231 @@ html[data-theme="dark"] .inp.bad{color:#F08A8A}
   <div class="bar">
     <a class="back" href="index.html#trends" aria-label="رجوع"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
     <span class="mark">سطر</span>
-    <span class="ttl">أسئلة المنصة</span>
+    <span class="ttl">امتحان المنصة</span>
   </div>
   <div class="pad">
     <section class="hero card">
-      <span class="kick">أسئلة المنصة · ١٢ سؤال</span>
-      <h1>أسئلة الاتجاهات الحديثة</h1>
-      <div class="sub">أسئلة ملف المنصة «Modern Trends – exam» زي ما هي: سؤال مقالي وخمس جُمَل ناقصة في كل ورقة. تحل السؤال، يتصحح على طول، وتشوف الإجابة والترجمة والشرح.</div>
+      <span class="kick">امتحان المنصة · ١٢ سؤال</span>
+      <h1>امتحان الاتجاهات الحديثة</h1>
+      <div class="sub">أسئلة ملف المنصة «Modern Trends – exam» محوّلة اختيار من متعدد: سؤالين مقاليين وعشرة فراغات. تختار، يتصحح على طول، وتشوف الإجابة والترجمة والشرح، وفي الآخر نتيجتك.</div>
       <a class="dl" href="files/modern-trends-questions.pdf" target="_blank" rel="noopener">افتح ملف الأسئلة الأصلي (PDF)</a>
     </section>
 
-    <div class="tally" id="tally"><span>اتجاوب <b id="tDone">٠</b> من ١٢</span><span>صح <b id="tOk">٠</b></span><button class="rst" type="button" id="rst">ابدأ من الأول</button></div>
+    <div class="tally"><span>جاوبت <b id="tDone">٠</b> من ١٢</span><span>صح <b id="tOk">٠</b></span><button class="rst" type="button" id="rst">ابدأ من الأول</button></div>
 
     <div class="sech">المجموعة ١ — خصائص الضيافة الجوية</div>
-    <div class="qwrap" data-n="1"><div class="qnum">سؤال ١ من ١٢</div><div class="q" data-type="essay">
-  <div class="qt"><span class="ltr">What are the Features of In-Flight Hospitality?</span></div>
-  <div class="hint">سؤال مقالي. فكّر في الإجابة الأولى، أو اكتبها في المساحة تحت، وبعدين افتح الإجابة.</div>
-  <textarea class="inp ta" rows="3" placeholder="إجابتك (اختياري)" aria-label="إجابتك"></textarea>
-  <div class="acts"><button class="btn rev" type="button">شوف الإجابة</button></div>
-  <div class="sol" hidden>
-    <div class="srow"><b>الترجمة:</b> ما خصائص الضيافة الجوية داخل الطائرة؟</div>
-    <ol class="olist"><li><div class="lt-en">Interactive and Human Nature — In-flight hospitality relies on direct interaction between the cabin crew and the passenger; thus, the style of interaction, communication, and the ability to respond to passenger needs are fundamental to how hospitality quality is perceived. Studies have confirmed that cabin crew behavior is a core component of in-flight hospitality.</div><div class="lt-ar">طبيعة تفاعلية وإنسانية: الضيافة الجوية قائمة على التفاعل المباشر بين طاقم الكابينة والمسافر، فأسلوب التعامل والتواصل والقدرة على تلبية احتياجات المسافر هي الأساس في إدراكه لجودة الضيافة.</div></li><li><div class="lt-en">Genteel Behavior — respect, and kindness are essential features of in-flight hospitality, as the way crew members interact with passengers influence passengers’ perceptions of the service experience.</div><div class="lt-ar">سلوك راقٍ: الاحترام واللطف من الخصائص الجوهرية للضيافة الجوية، وطريقة تعامل أفراد الطاقم مع المسافرين تؤثر في إدراكهم لتجربة الخدمة.</div></li><li><div class="lt-en">Attention and Appreciation of the Passenger — In-flight hospitality goes beyond satisfying requests; it Recognizing passengers’ individual needs and providing personalized attention that makes them feel valued and cared for.</div><div class="lt-ar">الاهتمام بالمسافر وتقديره: الضيافة الجوية تتجاوز تنفيذ الطلبات إلى إدراك احتياجات كل مسافر على حدة، وتقديم اهتمام مخصص يجعله يشعر أنه مقدَّر ومهتم به.</div></li><li><div class="lt-en">Social Interaction — In-flight hospitality involves a suitable level of communication and interaction between crew members and passengers. This helps create a friendly and comfortable cabin atmosphere while keeping professional boundaries and respecting the operational environment.</div><div class="lt-ar">التفاعل الاجتماعي: الضيافة الجوية تتضمن قدرًا مناسبًا من التواصل والتفاعل بين الطاقم والمسافرين، يساعد على خلق جو ودي ومريح في الكابينة مع الحفاظ على الحدود المهنية واحترام بيئة التشغيل.</div></li><li><div class="lt-en">Ensuring Comfort — Comfort is a essential dimension of in-flight hospitality, including aspects related to the cabin environment, services, and interpersonal interactions that help the passenger feel relaxed during the flight.</div><div class="lt-ar">توفير الراحة: الراحة بُعد أساسي في الضيافة الجوية، وتشمل بيئة الكابينة والخدمات والتفاعل الإنساني بما يساعد المسافر على الاسترخاء خلال الرحلة.</div></li><li><div class="lt-en">Focus on the Passenger Experience — In-flight hospitality is not measured only by individual service elements but by how they contribute to the passenger’s overall experience. Studies highlight the importance of cabin features, the cabin crew, and food and beverage offerings in shaping passenger satisfaction and loyalty.</div><div class="lt-ar">التركيز على تجربة المسافر: الضيافة الجوية لا تُقاس بعناصر الخدمة كلٍّ على حدة، بل بمدى إسهامها في تجربة المسافر ككل؛ فخصائص الكابينة والطاقم والأطعمة والمشروبات تصوغ رضاه وولاءه.</div></li><li><div class="lt-en">Personalization and Awareness to Individual Needs — Modern in-flight hospitality increasingly focuses on personalized services that meet various passenger needs and preferences through technology and data, enhancing the overall travel experience.</div><div class="lt-ar">التخصيص والوعي بالاحتياجات الفردية: الضيافة الجوية الحديثة تتجه أكثر إلى خدمات مخصصة تلبي احتياجات المسافرين وتفضيلاتهم المختلفة عبر التكنولوجيا والبيانات، بما يرفع مستوى تجربة السفر.</div></li><li><div class="lt-en">Integration with Safety and Security — In-flight hospitality integrates service and safety, with cabin crew responsible for both passenger service and managing abnormal and emergency situations in accordance with international standards.</div><div class="lt-ar">التكامل مع السلامة والأمن: الضيافة الجوية تدمج الخدمة بالسلامة، فطاقم الكابينة مسؤول عن خدمة المسافرين وإدارة المواقف غير الطبيعية والطوارئ وفق المعايير الدولية.</div></li></ol>
-    <div class="srow src"><b>من المادة:</b> محاضرة «خصائص الضيافة الجوية» (Features of In-Flight Hospitality)</div>
-    <div class="acts self"><span class="selfq">جبتها؟</span><button class="btn small ok" type="button">جبتها</button><button class="btn small ghost no" type="button">فوّتها</button></div>
+    <div class="qwrap" data-n="1">
+  <div class="qnum">سؤال ١ من ١٢</div>
+  <div class="q">
+    <div class="qt"><span class="ltr">Which of the following is one of the Features of In-Flight Hospitality?</span></div>
+    <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Fostering passenger loyalty</span></button><button class="opt" type="button" data-r="1"><span class="k">ب</span><span class="t">Personalization and awareness to individual needs</span></button><button class="opt" type="button" data-r="0"><span class="k">ج</span><span class="t">Achieving passenger satisfaction</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">Meeting passenger needs and expectations</span></button></div>
+    <div class="sol">
+      <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Personalization and awareness to individual needs</span></div>
+      <div class="srow"><b>الترجمة:</b> أي مما يلي من خصائص الضيافة الجوية؟</div>
+      <div class="srow"><b>الشرح:</b> «التخصيص والوعي بالاحتياجات الفردية» من خصائص الضيافة الجوية الثمانية في محاضرة الخصائص، والباقي من أهداف الضيافة الجوية، فمش من الخصائص.</div>
+      <div class="srow src"><b>من المادة:</b><span class="ltr">Personalization and Awareness to Individual Needs: Modern in-flight hospitality increasingly focuses on personalized services that meet various passenger needs and preferences through technology and data, enhancing the overall travel experience.</span></div>
+    </div>
   </div>
-</div></div><div class="qwrap" data-n="2"><div class="qnum">سؤال ٢ من ١٢</div><div class="q" data-type="blank" data-ans='["hospitality behavior", "hospitality behaviour"]' data-right="Hospitality Behavior">
-  <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> is a unique element of the in-flight hospitality system; it includes tact, respect, showing appreciation for the passenger, suitable social interaction, and adopting a sense of comfort.</span></div>
-  <div class="fillrow"><input class="inp" type="text" dir="ltr" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="اكتب المصطلح بالإنجليزي" aria-label="إجابتك"></div>
-  <div class="acts"><button class="btn chk" type="button">صحّح</button><button class="btn ghost rev" type="button">شوف الإجابة</button></div>
-  <div class="fb"></div>
-  <div class="sol" hidden>
-    <div class="srow"><b>الإجابة:</b> <span class="sr">Hospitality Behavior</span></div>
-    <div class="srow"><b>الترجمة:</b> ______ عنصر فريد في منظومة الضيافة الجوية؛ يشمل اللباقة والاحترام وإظهار التقدير للمسافر والتفاعل الاجتماعي المناسب وإشاعة الإحساس بالراحة.</div>
-    <div class="srow"><b>الشرح:</b> التعريف حرفيًا من محاضرة الخصائص، وهو أحد مكوّنات منظومة الضيافة الجوية الستة: المسافر، الطاقم، خدمة الرحلة، سلوك الضيافة، بيئة الكابينة، والأطعمة والمشروبات.</div>
-    <div class="srow src"><b>من المادة:</b><span class="ltr">Hospitality behavior is a unique element of the in-flight hospitality system; it includes tact, respect, showing appreciation for the passenger, suitable social interaction, and adopting a sense of comfort.</span></div>
+</div><div class="qwrap" data-n="2">
+  <div class="qnum">سؤال ٢ من ١٢</div>
+  <div class="q">
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> is a unique element of the in-flight hospitality system; it includes tact, respect, showing appreciation for the passenger, suitable social interaction, and adopting a sense of comfort.</span></div>
+    <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">In-flight service</span></button><button class="opt" type="button" data-r="0"><span class="k">ب</span><span class="t">Cabin environment</span></button><button class="opt" type="button" data-r="1"><span class="k">ج</span><span class="t">Hospitality behavior</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">The passenger</span></button></div>
+    <div class="sol">
+      <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Hospitality behavior</span></div>
+      <div class="srow"><b>الترجمة:</b> ______ عنصر فريد في منظومة الضيافة الجوية؛ يشمل اللباقة والاحترام وإظهار التقدير للمسافر والتفاعل الاجتماعي المناسب وإشاعة الإحساس بالراحة.</div>
+      <div class="srow"><b>الشرح:</b> سلوك الضيافة هو المكوّن الذي يوصف بأنه «عنصر فريد» في المنظومة، أما خدمة الرحلة وبيئة الكابينة والمسافر فمكوّنات تانية ليها أوصاف مختلفة.</div>
+      <div class="srow src"><b>من المادة:</b><span class="ltr">Hospitality behavior is a unique element of the in-flight hospitality system; it includes tact, respect, showing appreciation for the passenger, suitable social interaction, and adopting a sense of comfort.</span></div>
+    </div>
   </div>
-</div></div><div class="qwrap" data-n="3"><div class="qnum">سؤال ٣ من ١٢</div><div class="q" data-type="blank" data-ans='["airlines", "airline"]' data-right="Airlines">
-  <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> are the core operational component of the air transport industry, responsible for aircraft operations, passenger, cargo, flight and route network management, and the provision of services to travelers before, during, and after their flights.</span></div>
-  <div class="fillrow"><input class="inp" type="text" dir="ltr" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="اكتب المصطلح بالإنجليزي" aria-label="إجابتك"></div>
-  <div class="acts"><button class="btn chk" type="button">صحّح</button><button class="btn ghost rev" type="button">شوف الإجابة</button></div>
-  <div class="fb"></div>
-  <div class="sol" hidden>
-    <div class="srow"><b>الإجابة:</b> <span class="sr">Airlines</span></div>
-    <div class="srow"><b>الترجمة:</b> ______ هي المكوّن التشغيلي الأساسي في صناعة النقل الجوي، ومسؤولة عن تشغيل الطائرات وإدارة المسافرين والشحن والرحلات وشبكات الخطوط، وتقديم الخدمات للمسافرين قبل الرحلة وأثناءها وبعدها.</div>
-    <div class="srow"><b>الشرح:</b> الجملة نفسها موجودة في محاضرة النقل الجوي وعلاقته بالضيافة الجوية، والفرق بينها وبين المطارات ومقدمي خدمات الملاحة الجوية.</div>
-    <div class="srow src"><b>من المادة:</b><span class="ltr">Airlines are the core operational component of the air transport industry, responsible for aircraft operations, passenger, cargo, flight and route network management, and the provision of services to travelers before, during, and after their flights.</span></div>
+</div><div class="qwrap" data-n="3">
+  <div class="qnum">سؤال ٣ من ١٢</div>
+  <div class="q">
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> are the core operational component of the air transport industry, responsible for aircraft operations, passenger, cargo, flight and route network management, and the provision of services to travelers before, during, and after their flights.</span></div>
+    <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Aircraft</span></button><button class="opt" type="button" data-r="1"><span class="k">ب</span><span class="t">Airlines</span></button><button class="opt" type="button" data-r="0"><span class="k">ج</span><span class="t">Airports</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">Air navigation services</span></button></div>
+    <div class="sol">
+      <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Airlines</span></div>
+      <div class="srow"><b>الترجمة:</b> ______ هي المكوّن التشغيلي الأساسي في صناعة النقل الجوي، ومسؤولة عن تشغيل الطائرات وإدارة المسافرين والشحن والرحلات وشبكات الخطوط، وتقديم الخدمات للمسافرين قبل الرحلة وأثناءها وبعدها.</div>
+      <div class="srow"><b>الشرح:</b> شركات الطيران هي المسؤولة عن تشغيل الطائرات وإدارة الرحلات والشبكات وتقديم الخدمة للمسافر، مش المطارات ولا الطائرات نفسها ولا خدمات الملاحة.</div>
+      <div class="srow src"><b>من المادة:</b><span class="ltr">Airlines are the core operational component of the air transport industry, responsible for aircraft operations, passenger, cargo, flight and route network management, and the provision of services to travelers before, during, and after their flights.</span></div>
+    </div>
   </div>
-</div></div><div class="qwrap" data-n="4"><div class="qnum">سؤال ٤ من ١٢</div><div class="q" data-type="blank" data-ans='["airports", "airport"]' data-right="Airports">
-  <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> consider the essential infrastructure for handling and facilitating air travel. Their facilities include runways, passenger terminals, check-in areas, lounges, baggage handling systems, boarding and arrival areas, and other equipment necessary for flight operations and passenger services.</span></div>
-  <div class="fillrow"><input class="inp" type="text" dir="ltr" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="اكتب المصطلح بالإنجليزي" aria-label="إجابتك"></div>
-  <div class="acts"><button class="btn chk" type="button">صحّح</button><button class="btn ghost rev" type="button">شوف الإجابة</button></div>
-  <div class="fb"></div>
-  <div class="sol" hidden>
-    <div class="srow"><b>الإجابة:</b> <span class="sr">Airports</span></div>
-    <div class="srow"><b>الترجمة:</b> ______ تُعد البنية التحتية الأساسية لخدمة وتسهيل السفر الجوي؛ فمرافقها تشمل الممرات وصالات المسافرين ومناطق تسجيل الوصول والصالات وبوابات الأمتعة ومناطق الصعود والوصول وغيرها.</div>
-    <div class="srow"><b>الشرح:</b> المرافق المذكورة كلها مطار: ممرات، صالات، تسجيل وصول، بوابات، أنظمة أمتعة.</div>
-    <div class="srow src"><b>من المادة:</b><span class="ltr">Airports consider the essential infrastructure for handling and facilitating air travel.</span></div>
+</div><div class="qwrap" data-n="4">
+  <div class="qnum">سؤال ٤ من ١٢</div>
+  <div class="q">
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> consider the essential infrastructure for handling and facilitating air travel. Their facilities include runways, passenger terminals, check-in areas, lounges, baggage handling systems, boarding and arrival areas.</span></div>
+    <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Airlines</span></button><button class="opt" type="button" data-r="0"><span class="k">ب</span><span class="t">Air navigation services</span></button><button class="opt" type="button" data-r="0"><span class="k">ج</span><span class="t">Aircraft</span></button><button class="opt" type="button" data-r="1"><span class="k">د</span><span class="t">Airports</span></button></div>
+    <div class="sol">
+      <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Airports</span></div>
+      <div class="srow"><b>الترجمة:</b> ______ تُعد البنية التحتية الأساسية لخدمة وتسهيل السفر الجوي؛ فمرافقها تشمل الممرات وصالات المسافرين ومناطق تسجيل الوصول والصالات وأنظمة الأمتعة ومناطق الصعود والوصول.</div>
+      <div class="srow"><b>الشرح:</b> الممرات والصالات وتسجيل الوصول وأنظمة الأمتعة كلها مرافق مطار، وده اللي يخلي المطار هو البنية التحتية.</div>
+      <div class="srow src"><b>من المادة:</b><span class="ltr">Airports consider the essential infrastructure for handling and facilitating air travel.</span></div>
+    </div>
   </div>
-</div></div><div class="qwrap" data-n="5"><div class="qnum">سؤال ٥ من ١٢</div><div class="q" data-type="blank" data-ans='["air navigation services", "air navigation service", "air navigation", "ans"]' data-right="Air navigation services">
-  <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> are responsible for regulating and managing air traffic and providing the necessary information and guidance to aircraft throughout the various stages of flight, thus contributing to safety, efficiency, and the level flow of air traffic.</span></div>
-  <div class="fillrow"><input class="inp" type="text" dir="ltr" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="اكتب المصطلح بالإنجليزي" aria-label="إجابتك"></div>
-  <div class="acts"><button class="btn chk" type="button">صحّح</button><button class="btn ghost rev" type="button">شوف الإجابة</button></div>
-  <div class="fb"></div>
-  <div class="sol" hidden>
-    <div class="srow"><b>الإجابة:</b> <span class="sr">Air navigation services</span></div>
-    <div class="srow"><b>الترجمة:</b> ______ مسؤولة عن تنظيم وإدارة الحركة الجوية وتقديم المعلومات والإرشاد اللازم للطائرات في مراحل الطيران المختلفة، بما يسهم في السلامة والكفاءة وانتظام الحركة.</div>
-    <div class="srow"><b>الشرح:</b> هي الجهة التي تنظم الحركة الجوية وتقدم الإرشاد للطائرات، وليست شركة الطيران ولا المطار.</div>
-    <div class="srow src"><b>من المادة:</b><span class="ltr">Air navigation services are responsible for regulating and managing air traffic and providing the necessary information and guidance to aircraft throughout the various stages of flight, thus contributing to safety, efficiency, and the level flow of air traffic.</span></div>
+</div><div class="qwrap" data-n="5">
+  <div class="qnum">سؤال ٥ من ١٢</div>
+  <div class="q">
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> are responsible for regulating and managing air traffic and providing the necessary information and guidance to aircraft throughout the various stages of flight, thus contributing to safety, efficiency, and the level flow of air traffic.</span></div>
+    <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Aircraft</span></button><button class="opt" type="button" data-r="0"><span class="k">ب</span><span class="t">Airports</span></button><button class="opt" type="button" data-r="1"><span class="k">ج</span><span class="t">Air navigation services</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">Airlines</span></button></div>
+    <div class="sol">
+      <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Air navigation services</span></div>
+      <div class="srow"><b>الترجمة:</b> ______ مسؤولة عن تنظيم وإدارة الحركة الجوية وتقديم المعلومات والإرشاد اللازم للطائرات في مراحل الطيران المختلفة، بما يسهم في السلامة والكفاءة وانتظام الحركة.</div>
+      <div class="srow"><b>الشرح:</b> تنظيم الحركة الجوية وإرشاد الطائرات هو عمل خدمات الملاحة الجوية، وليست شركة الطيران ولا المطار ولا الطائرة.</div>
+      <div class="srow src"><b>من المادة:</b><span class="ltr">Air navigation services are responsible for regulating and managing air traffic and providing the necessary information and guidance to aircraft throughout the various stages of flight.</span></div>
+    </div>
   </div>
-</div></div><div class="qwrap" data-n="6"><div class="qnum">سؤال ٦ من ١٢</div><div class="q" data-type="blank" data-ans='["in-flight service", "inflight service", "in flight service"]' data-right="In-flight service">
-  <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> refers to the range of services provided to passengers while on board an aircraft including the provision of food and beverages, the operation of entertainment systems, the distribution of information and instructions, responding to passenger requests, providing specialized services for certain categories of passengers, and attending to their needs throughout the flight.</span></div>
-  <div class="fillrow"><input class="inp" type="text" dir="ltr" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="اكتب المصطلح بالإنجليزي" aria-label="إجابتك"></div>
-  <div class="acts"><button class="btn chk" type="button">صحّح</button><button class="btn ghost rev" type="button">شوف الإجابة</button></div>
-  <div class="fb"></div>
-  <div class="sol" hidden>
-    <div class="srow"><b>الإجابة:</b> <span class="sr">In-flight service</span></div>
-    <div class="srow"><b>الترجمة:</b> ______ تشير إلى مجموعة الخدمات المقدمة للمسافرين على متن الطائرة، ومنها الأطعمة والمشروبات وتشغيل أنظمة الترفيه ونشر المعلومات والتعليمات والاستجابة للطلبات وخدمات فئات معينة من المسافرين ورعاية احتياجاتهم طوال الرحلة.</div>
-    <div class="srow"><b>الشرح:</b> التعريف حرفيًا من محاضرة المصطلحات؛ وخدمة الرحلة هي البُعد التشغيلي، أما الضيافة الجوية فهي أشمل من مجرد تقديم الخدمة.</div>
-    <div class="srow src"><b>من المادة:</b><span class="ltr">In-flight service refers to the range of services provided to passengers while on board an aircraft including the provision of food and beverages, the operation of entertainment systems...</span></div>
+</div><div class="qwrap" data-n="6">
+  <div class="qnum">سؤال ٦ من ١٢</div>
+  <div class="q">
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> refers to the range of services provided to passengers while on board an aircraft including the provision of food and beverages, the operation of entertainment systems, the distribution of information and instructions, responding to passenger requests.</span></div>
+    <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">In-flight hospitality</span></button><button class="opt" type="button" data-r="0"><span class="k">ب</span><span class="t">Airline service</span></button><button class="opt" type="button" data-r="1"><span class="k">ج</span><span class="t">In-flight service</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">Cabin service</span></button></div>
+    <div class="sol">
+      <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">In-flight service</span></div>
+      <div class="srow"><b>الترجمة:</b> ______ تشير إلى مجموعة الخدمات المقدمة للمسافرين على متن الطائرة، ومنها الأطعمة والمشروبات وتشغيل أنظمة الترفيه ونشر المعلومات والتعليمات والاستجابة للطلبات.</div>
+      <div class="srow"><b>الشرح:</b> خدمة الرحلة هي البُعد التشغيلي وتشمل تقديم الخدمات على المتن، أما الضيافة الجوية فهي أشمل من كده بكتير، وخدمة الكابينة أنشطة تشغيلية داخل الكابينة.</div>
+      <div class="srow src"><b>من المادة:</b><span class="ltr">In-flight service refers to the range of services provided to passengers while on board an aircraft including the provision of food and beverages, the operation of entertainment systems, the distribution of information and instructions...</span></div>
+    </div>
   </div>
-</div></div>
+</div>
     <div class="sech">المجموعة ٢ — أهداف الضيافة الجوية</div>
-    <div class="qwrap" data-n="7"><div class="qnum">سؤال ٧ من ١٢</div><div class="q" data-type="essay">
-  <div class="qt"><span class="ltr">What are the Objectives of In-Flight Hospitality?</span></div>
-  <div class="hint">سؤال مقالي. فكّر في الإجابة الأولى، أو اكتبها في المساحة تحت، وبعدين افتح الإجابة.</div>
-  <textarea class="inp ta" rows="3" placeholder="إجابتك (اختياري)" aria-label="إجابتك"></textarea>
-  <div class="acts"><button class="btn rev" type="button">شوف الإجابة</button></div>
-  <div class="sol" hidden>
-    <div class="srow"><b>الترجمة:</b> ما أهداف الضيافة الجوية داخل الطائرة؟</div>
-    <ol class="olist"><li><div class="lt-en">Ensuring passenger comfort — Ensuring passenger comfort by providing a suitable environment within the aircraft cabin and addressing their needs during the flight.</div><div class="lt-ar">توفير الراحة للمسافر: تهيئة بيئة مناسبة داخل كابينة الطائرة وتلبية احتياجاته خلال الرحلة.</div></li><li><div class="lt-en">Meeting passenger needs and expectations — Meeting passenger needs and expectations by offering services tailored to their diverse requirements, thereby achieving a high level of satisfaction.</div><div class="lt-ar">تلبية احتياجات المسافر وتوقعاته: تقديم خدمات مصممة لاحتياجاته المتنوعة، بما يحقق مستوى عاليًا من الرضا.</div></li><li><div class="lt-en">Enhancing the passenger experience — Enhancing the passenger experience by providing comprehensive services that go beyond mere air transport, contributing to a positive in-flight experience.</div><div class="lt-ar">تحسين تجربة المسافر: تقديم خدمات شاملة تتجاوز مجرد النقل الجوي، وتسهم في تجربة إيجابية على متن الطائرة.</div></li><li><div class="lt-en">Achieving passenger satisfaction — Achieving passenger satisfaction through service quality, courteous conduct, and prompt responses to requests and inquiries.</div><div class="lt-ar">تحقيق رضا المسافر: من خلال جودة الخدمة والسلوك المهذب والاستجابة السريعة للطلبات والاستفسارات.</div></li><li><div class="lt-en">Providing a safe and reassuring environment — Providing a safe and reassuring environment by integrating hospitality services with established on-board safety and security procedures.</div><div class="lt-ar">توفير بيئة آمنة ومطمئنة: بدمج خدمات الضيافة مع إجراءات السلامة والأمن المعتمدة على متن الطائرة.</div></li><li><div class="lt-en">Strengthening the airline's image — Strengthening the airline’s image through professional service standards and the manner in which cabin crew interact with passengers.</div><div class="lt-ar">تعزيز صورة الشركة: عبر معايير خدمة احترافية وطريقة تعامل طاقم الكابينة مع المسافرين.</div></li><li><div class="lt-en">Fostering passenger loyalty — Fostering passenger loyalty by delivering a positive experience that encourages repeat use of the airline’s services.</div><div class="lt-ar">بناء ولاء المسافر: بتقديم تجربة إيجابية تشجعه على تكرار استخدام خدمات الشركة.</div></li><li><div class="lt-en">Respecting passengers' individual and cultural differences — Respecting passengers’ individual and cultural differences when providing services, ensuring an appropriate level of personalization and flexibility in interactions.</div><div class="lt-ar">احترام الفروق الفردية والثقافية للمسافرين: عند تقديم الخدمة، مع قدر مناسب من التخصيص والمرونة في التعامل.</div></li></ol>
-    <div class="srow src"><b>من المادة:</b> محاضرة «أهداف الضيافة الجوية» (Objectives of In-Flight Hospitality)</div>
-    <div class="acts self"><span class="selfq">جبتها؟</span><button class="btn small ok" type="button">جبتها</button><button class="btn small ghost no" type="button">فوّتها</button></div>
+    <div class="qwrap" data-n="7">
+  <div class="qnum">سؤال ٧ من ١٢</div>
+  <div class="q">
+    <div class="qt"><span class="ltr">Which of the following is one of the Objectives of In-Flight Hospitality?</span></div>
+    <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Genteel behavior</span></button><button class="opt" type="button" data-r="0"><span class="k">ب</span><span class="t">Social interaction</span></button><button class="opt" type="button" data-r="0"><span class="k">ج</span><span class="t">Integration with safety and security</span></button><button class="opt" type="button" data-r="1"><span class="k">د</span><span class="t">Fostering passenger loyalty</span></button></div>
+    <div class="sol">
+      <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Fostering passenger loyalty</span></div>
+      <div class="srow"><b>الترجمة:</b> أي مما يلي من أهداف الضيافة الجوية؟</div>
+      <div class="srow"><b>الشرح:</b> «بناء ولاء المسافر» من أهداف الضيافة الجوية الثمانية في محاضرة الأهداف، والباقي من خصائص الضيافة الجوية، فمش من الأهداف.</div>
+      <div class="srow src"><b>من المادة:</b><span class="ltr">Fostering passenger loyalty by delivering a positive experience that encourages repeat use of the airline’s services.</span></div>
+    </div>
   </div>
-</div></div><div class="qwrap" data-n="8"><div class="qnum">سؤال ٨ من ١٢</div><div class="q" data-type="blank" data-ans='["in-flight hospitality", "inflight hospitality", "in flight hospitality"]' data-right="In-flight hospitality">
-  <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> focuses on passengers’ perceptions and feelings, including welcoming interactions, personalized care, effective communication, cultural indifference, comfort, and professional complaint handling to create a positive and holistic cabin experience.</span></div>
-  <div class="fillrow"><input class="inp" type="text" dir="ltr" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="اكتب المصطلح بالإنجليزي" aria-label="إجابتك"></div>
-  <div class="acts"><button class="btn chk" type="button">صحّح</button><button class="btn ghost rev" type="button">شوف الإجابة</button></div>
-  <div class="fb"></div>
-  <div class="sol" hidden>
-    <div class="srow"><b>الإجابة:</b> <span class="sr">In-flight hospitality</span></div>
-    <div class="srow"><b>الترجمة:</b> ______ تركّز على إدراك المسافرين ومشاعرهم، ومنها الترحيب والرعاية المخصصة والتواصل الفعّال والراحة والتعامل المهني مع الشكاوى، لخلق تجربة كابينة إيجابية ومتكاملة.</div>
-    <div class="srow"><b>الشرح:</b> الفرق الذي يحدده المحاضر: خدمة الرحلة تقدّم الخدمة، والضيافة الجوية تتعامل مع إدراك المسافر ومشاعره.</div>
-    <div class="srow src"><b>من المادة:</b><span class="ltr">In-flight hospitality focuses on passengers’ perceptions and feelings, including welcoming interactions, personalized care, effective communication, cultural indifference, comfort, and professional complaint handling to create a positive and holistic cabin experience.</span></div>
+</div><div class="qwrap" data-n="8">
+  <div class="qnum">سؤال ٨ من ١٢</div>
+  <div class="q">
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> focuses on passengers’ perceptions and feelings, including welcoming interactions, personalized care, effective communication, cultural indifference, comfort, and professional complaint handling.</span></div>
+    <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">In-flight service</span></button><button class="opt" type="button" data-r="0"><span class="k">ب</span><span class="t">Cabin service</span></button><button class="opt" type="button" data-r="1"><span class="k">ج</span><span class="t">In-flight hospitality</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">Airline service</span></button></div>
+    <div class="sol">
+      <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">In-flight hospitality</span></div>
+      <div class="srow"><b>الترجمة:</b> ______ تركّز على إدراك المسافرين ومشاعرهم، ومنها الترحيب والرعاية المخصصة والتواصل الفعّال والراحة والتعامل المهني مع الشكاوى.</div>
+      <div class="srow"><b>الشرح:</b> الفرق اللي بيحدده المحاضر: خدمة الرحلة تقدّم الخدمة، والضيافة الجوية تتعامل مع إدراك المسافر ومشاعره.</div>
+      <div class="srow src"><b>من المادة:</b><span class="ltr">In-flight hospitality focuses on passengers’ perceptions and feelings, including welcoming interactions, personalized care, effective communication, cultural indifference, comfort, and professional complaint handling to create a positive and holistic cabin experience.</span></div>
+    </div>
   </div>
-</div></div><div class="qwrap" data-n="9"><div class="qnum">سؤال ٩ من ١٢</div><div class="q" data-type="blank" data-ans='["air transport", "air transportation"]' data-right="Air transport">
-  <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> is the movement of passengers and goods by aircraft between different locations in accordance with established operational procedures and regulations to ensure safety and efficiency.</span></div>
-  <div class="fillrow"><input class="inp" type="text" dir="ltr" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="اكتب المصطلح بالإنجليزي" aria-label="إجابتك"></div>
-  <div class="acts"><button class="btn chk" type="button">صحّح</button><button class="btn ghost rev" type="button">شوف الإجابة</button></div>
-  <div class="fb"></div>
-  <div class="sol" hidden>
-    <div class="srow"><b>الإجابة:</b> <span class="sr">Air transport</span></div>
-    <div class="srow"><b>الترجمة:</b> ______ هي حركة المسافرين والبضائع بالطائرات بين مواقع مختلفة وفق إجراءات تشغيلية ولوائح محددة لضمان السلامة والكفاءة.</div>
-    <div class="srow"><b>الشرح:</b> تعريف النقل الجوي كما ورد في محاضرة علاقة النقل الجوي بالضيافة الجوية.</div>
-    <div class="srow src"><b>من المادة:</b><span class="ltr">Air transport is the movement of passengers and goods by aircraft between different locations in accordance with established operational procedures and regulations to ensure safety and efficiency.</span></div>
+</div><div class="qwrap" data-n="9">
+  <div class="qnum">سؤال ٩ من ١٢</div>
+  <div class="q">
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> is the movement of passengers and goods by aircraft between different locations in accordance with established operational procedures and regulations to ensure safety and efficiency.</span></div>
+    <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Airline service</span></button><button class="opt" type="button" data-r="1"><span class="k">ب</span><span class="t">Air transport</span></button><button class="opt" type="button" data-r="0"><span class="k">ج</span><span class="t">Cabin service</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">In-flight service</span></button></div>
+    <div class="sol">
+      <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Air transport</span></div>
+      <div class="srow"><b>الترجمة:</b> ______ هي حركة المسافرين والبضائع بالطائرات بين مواقع مختلفة وفق إجراءات تشغيلية ولوائح محددة لضمان السلامة والكفاءة.</div>
+      <div class="srow"><b>الشرح:</b> ده تعريف النقل الجوي نفسه كما ورد في محاضرة علاقة النقل الجوي بالضيافة الجوية.</div>
+      <div class="srow src"><b>من المادة:</b><span class="ltr">Air transport is the movement of passengers and goods by aircraft between different locations in accordance with established operational procedures and regulations to ensure safety and efficiency.</span></div>
+    </div>
   </div>
-</div></div><div class="qwrap" data-n="10"><div class="qnum">سؤال ١٠ من ١٢</div><div class="q" data-type="blank" data-ans='["aircraft", "airplanes", "aeroplanes"]' data-right="Aircraft">
-  <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> are the major means of air transport, including various types classified according to their purpose, capacity, and operational range.</span></div>
-  <div class="fillrow"><input class="inp" type="text" dir="ltr" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="اكتب المصطلح بالإنجليزي" aria-label="إجابتك"></div>
-  <div class="acts"><button class="btn chk" type="button">صحّح</button><button class="btn ghost rev" type="button">شوف الإجابة</button></div>
-  <div class="fb"></div>
-  <div class="sol" hidden>
-    <div class="srow"><b>الإجابة:</b> <span class="sr">Aircraft</span></div>
-    <div class="srow"><b>الترجمة:</b> ______ هي الوسيلة الأساسية للنقل الجوي، وتشمل أنواعًا مختلفة تُصنَّف حسب الغرض والسعة ومدى التشغيل.</div>
-    <div class="srow"><b>الشرح:</b> الوسيلة نفسها التي تنقل المسافرين، وتُصنَّف حسب الغرض والسعة والمدى.</div>
-    <div class="srow src"><b>من المادة:</b><span class="ltr">Aircraft are the major means of air transport, including various types classified according to their purpose, capacity, and operational range.</span></div>
+</div><div class="qwrap" data-n="10">
+  <div class="qnum">سؤال ١٠ من ١٢</div>
+  <div class="q">
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> are the major means of air transport, including various types classified according to their purpose, capacity, and operational range.</span></div>
+    <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Airports</span></button><button class="opt" type="button" data-r="0"><span class="k">ب</span><span class="t">Air navigation services</span></button><button class="opt" type="button" data-r="0"><span class="k">ج</span><span class="t">Airlines</span></button><button class="opt" type="button" data-r="1"><span class="k">د</span><span class="t">Aircraft</span></button></div>
+    <div class="sol">
+      <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Aircraft</span></div>
+      <div class="srow"><b>الترجمة:</b> ______ هي الوسيلة الأساسية للنقل الجوي، وتشمل أنواعًا مختلفة تُصنَّف حسب الغرض والسعة ومدى التشغيل.</div>
+      <div class="srow"><b>الشرح:</b> الطائرة هي الوسيلة اللي بتنقل، والمطارات والملاحة وشركات الطيران عناصر تانية حوالين النقل الجوي مش وسيلته.</div>
+      <div class="srow src"><b>من المادة:</b><span class="ltr">Aircraft are the major means of air transport, including various types classified according to their purpose, capacity, and operational range.</span></div>
+    </div>
   </div>
-</div></div><div class="qwrap" data-n="11"><div class="qnum">سؤال ١١ من ١٢</div><div class="q" data-type="blank" data-ans='["in-flight hospitality", "inflight hospitality", "in flight hospitality"]' data-right="In-flight hospitality">
-  <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> is an integrated system of professional activities, services, and procedures provided by cabin crew members to passengers during a flight, with the aim of ensuring safety, security, comfort, and service quality through the management of passengers’ needs.</span></div>
-  <div class="fillrow"><input class="inp" type="text" dir="ltr" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="اكتب المصطلح بالإنجليزي" aria-label="إجابتك"></div>
-  <div class="acts"><button class="btn chk" type="button">صحّح</button><button class="btn ghost rev" type="button">شوف الإجابة</button></div>
-  <div class="fb"></div>
-  <div class="sol" hidden>
-    <div class="srow"><b>الإجابة:</b> <span class="sr">In-flight hospitality</span></div>
-    <div class="srow"><b>الترجمة:</b> ______ منظومة متكاملة من الأنشطة والخدمات والإجراءات المهنية يقدمها طاقم الكابينة للمسافرين خلال الرحلة، بهدف ضمان السلامة والأمن والراحة وجودة الخدمة من خلال إدارة احتياجات المسافرين.</div>
-    <div class="srow"><b>الشرح:</b> هذا هو التعريف الرسمي للضيافة الجوية في المحاضرة، ويجيء بعد تعريف الضيافة العامة (Hospitality).</div>
-    <div class="srow src"><b>من المادة:</b><span class="ltr">An integrated system of professional activities, services, and procedures provided by cabin crew members to passengers during a flight, with the aim of ensuring safety, security, comfort, and service quality through the management of passengers’ needs.</span></div>
+</div><div class="qwrap" data-n="11">
+  <div class="qnum">سؤال ١١ من ١٢</div>
+  <div class="q">
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> is an integrated system of professional activities, services, and procedures provided by cabin crew members to passengers during a flight, with the aim of ensuring safety, security, comfort, and service quality.</span></div>
+    <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Cabin service</span></button><button class="opt" type="button" data-r="0"><span class="k">ب</span><span class="t">Hospitality behavior</span></button><button class="opt" type="button" data-r="1"><span class="k">ج</span><span class="t">In-flight hospitality</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">In-flight service</span></button></div>
+    <div class="sol">
+      <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">In-flight hospitality</span></div>
+      <div class="srow"><b>الترجمة:</b> ______ منظومة متكاملة من الأنشطة والخدمات والإجراءات المهنية يقدمها طاقم الكابينة للمسافرين خلال الرحلة، بهدف ضمان السلامة والأمن والراحة وجودة الخدمة.</div>
+      <div class="srow"><b>الشرح:</b> ده التعريف الرسمي للضيافة الجوية في المحاضرة، ويجيء بعد تعريف الضيافة العامة (Hospitality).</div>
+      <div class="srow src"><b>من المادة:</b><span class="ltr">An integrated system of professional activities, services, and procedures provided by cabin crew members to passengers during a flight, with the aim of ensuring safety, security, comfort, and service quality through the management of passengers’ needs.</span></div>
+    </div>
   </div>
-</div></div><div class="qwrap" data-n="12"><div class="qnum">سؤال ١٢ من ١٢</div><div class="q" data-type="blank" data-ans='["the aircraft cabin", "aircraft cabin", "cabin"]' data-right="Aircraft cabin">
-  <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> creates the physical environment in which hospitality services are delivered. Its features including comfort, cleanliness, space layout, seating, lighting, temperature, noise levels, and other factors influence the passenger’s perception of the experience.</span></div>
-  <div class="fillrow"><input class="inp" type="text" dir="ltr" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="اكتب المصطلح بالإنجليزي" aria-label="إجابتك"></div>
-  <div class="acts"><button class="btn chk" type="button">صحّح</button><button class="btn ghost rev" type="button">شوف الإجابة</button></div>
-  <div class="fb"></div>
-  <div class="sol" hidden>
-    <div class="srow"><b>الإجابة:</b> <span class="sr">Aircraft cabin</span></div>
-    <div class="srow"><b>الترجمة:</b> ______ تخلق البيئة المادية التي تُقدَّم فيها خدمات الضيافة؛ وخصائصها من راحة ونظافة وتوزيع للمساحة ومقاعد وإضاءة وحرارة ومستوى ضوضاء تؤثر في إدراك المسافر للتجربة.</div>
-    <div class="srow"><b>الشرح:</b> الكابينة هي المكوّن الخامس في منظومة الضيافة الجوية، وهي البيئة المادية لتقديم الخدمة.</div>
-    <div class="srow src"><b>من المادة:</b><span class="ltr">The aircraft cabin creates the physical environment in which hospitality services are delivered. Its features including comfort, cleanliness, space layout, seating, lighting, temperature, noise levels, and other factors influence the passenger’s perception of the experience.</span></div>
+</div><div class="qwrap" data-n="12">
+  <div class="qnum">سؤال ١٢ من ١٢</div>
+  <div class="q">
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> creates the physical environment in which hospitality services are delivered. Its features including comfort, cleanliness, space layout, seating, lighting, temperature, noise levels.</span></div>
+    <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Cabin crew</span></button><button class="opt" type="button" data-r="1"><span class="k">ب</span><span class="t">Aircraft cabin</span></button><button class="opt" type="button" data-r="0"><span class="k">ج</span><span class="t">The passenger</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">Cabin service</span></button></div>
+    <div class="sol">
+      <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Aircraft cabin</span></div>
+      <div class="srow"><b>الترجمة:</b> ______ تخلق البيئة المادية التي تُقدَّم فيها خدمات الضيافة؛ وخصائصها من راحة ونظافة وتوزيع للمساحة ومقاعد وإضاءة وحرارة ومستوى ضوضاء.</div>
+      <div class="srow"><b>الشرح:</b> الكابينة هي المكوّن اللي بيوصف بأنه «البيئة المادية» لتقديم الخدمة، أما الطاقم فالعنصر البشري والمسافر هو محور المنظومة.</div>
+      <div class="srow src"><b>من المادة:</b><span class="ltr">The aircraft cabin creates the physical environment in which hospitality services are delivered. Its features including comfort, cleanliness, space layout, seating, lighting, temperature, noise levels, and other factors influence the passenger’s perception of the experience.</span></div>
+    </div>
   </div>
-</div></div>
+</div>
 
-    <div class="foot">الأسئلة من ملف المحاضر على المنصة، والترجمة والشرح زيادة للتوضيح.<br>سطر · بتوقيت القاهرة</div>
+    <div class="res" id="res">
+      <h2>نتيجتك</h2>
+      <div class="big"><b id="rOk">٠</b> من ١٢</div>
+      <div class="line" id="rLine">لسه ما جاوبتش. ابدأ بسؤال ١.</div>
+      <div class="miss" id="rMiss"></div>
+      <button type="button" id="rst2">ابدأ من الأول</button>
+    </div>
+
+    <div class="foot">الأسئلة من ملف المحاضر على المنصة، والاختيارات من مصطلحات المادة نفسها، والترجمة والشرح زيادة للتوضيح.<br>سطر · بتوقيت القاهرة</div>
   </div>
 </div>
 
 <script>
 (function(){
-  var AR='٠١٢٣٤٥٦٧٨٩';
+  var AR='٠١٢٣٤٥٦٧٨٩', N=12;
   function ar(n){return String(n).split('').map(function(d){return /[0-9]/.test(d)?AR[+d]:d}).join('')}
   var done={}, ok={};
-  function tally(){
-    var d=0,o=0; for(var k in done){d++; if(ok[k])o++;}
+  function refresh(){
+    var d=0,o=0,miss=[];
+    for(var k in done){ d++; if(ok[k]) o++; else miss.push(+k); }
+    miss.sort(function(a,b){return a-b});
     document.getElementById('tDone').textContent=ar(d);
     document.getElementById('tOk').textContent=ar(o);
+    document.getElementById('rOk').textContent=ar(o);
+    var line=document.getElementById('rLine');
+    if(d===0) line.textContent='لسه ما جاوبتش. ابدأ بسؤال ١.';
+    else if(d<N) line.textContent='جاوبت '+ar(d)+' من '+ar(N)+'، فاضل '+ar(N-d)+'.';
+    else if(o===N) line.textContent='كل الأسئلة صح. تمام.';
+    else if(o>=N*0.7) line.textContent='كده تمام، راجع اللي غلطت فيه بس.';
+    else line.textContent='محتاج مراجعة سريعة قبل الامتحان.';
+    var m=document.getElementById('rMiss');
+    m.textContent = miss.length ? 'راجع: ' + miss.map(function(n){return 'سؤال '+ar(n)}).join(' · ') : '';
   }
-  function mark(w,good){
-    var n=w.getAttribute('data-n');
-    done[n]=1; if(good) ok[n]=1; else delete ok[n];
-    tally();
-  }
-  function norm(s){return (s||'').toLowerCase().replace(/[’']/g,"'").replace(/[^a-z\s-]/g,'').replace(/\s+/g,' ').trim()}
-  function showSol(q){ var s=q.querySelector('.sol'); if(s) s.hidden=false; }
-  function fb(q,cls,txt){
-    var f=q.querySelector('.fb'); if(!f) return;
-    f.className='fb on '+cls; f.innerHTML=txt;
+  function answer(w,btn){
+    var q=w.querySelector('.q'), n=w.getAttribute('data-n');
+    if(done[n]) return;
+    var good=btn.getAttribute('data-r')==='1';
+    var all=q.querySelectorAll('.opt');
+    for(var i=0;i<all.length;i++){
+      var b=all[i]; b.disabled=true;
+      if(b.getAttribute('data-r')==='1') b.classList.add('ok');
+    }
+    if(!good) btn.classList.add('no');
+    done[n]=1; if(good) ok[n]=1;
+    q.querySelector('.sol').classList.add('on');
+    refresh();
   }
   document.querySelectorAll('.qwrap').forEach(function(w){
-    var q=w.querySelector('.q');
-    var rev=q.querySelector('.rev');
-    if(rev) rev.addEventListener('click',function(){
-      showSol(q);
-      if(q.getAttribute('data-type')==='blank'){ fb(q,'good','<b>الإجابة:</b> <span class="ltr inline">'+q.getAttribute('data-right')+'</span>'); mark(w,false); }
-      rev.disabled=true; rev.style.opacity=.55;
+    w.querySelectorAll('.opt').forEach(function(b){
+      b.addEventListener('click',function(){ answer(w,b); });
     });
-    if(q.getAttribute('data-type')==='blank'){
-      var inp=q.querySelector('.inp'), chk=q.querySelector('.chk');
-      var ans=JSON.parse(q.getAttribute('data-ans')).map(norm);
-      function run(){
-        var v=norm(inp.value); if(!v){ inp.focus(); return; }
-        showSol(q);
-        if(ans.indexOf(v)>-1){ inp.classList.add('good'); inp.classList.remove('bad'); fb(q,'good','<b>صح.</b> الإجابة: <span class="ltr inline">'+q.getAttribute('data-right')+'</span>'); mark(w,true); }
-        else { inp.classList.add('bad'); inp.classList.remove('good'); fb(q,'bad','<b>مش دي.</b> الإجابة: <span class="ltr inline">'+q.getAttribute('data-right')+'</span>'); mark(w,false); }
-        chk.textContent='جرّب تاني'; chk.classList.add('ghost');
-      }
-      chk.addEventListener('click',run);
-      inp.addEventListener('keydown',function(ev){ if(ev.key==='Enter'){ ev.preventDefault(); run(); } });
-    }
-    var okb=q.querySelector('.self .ok'), nob=q.querySelector('.self .no');
-    if(okb) okb.addEventListener('click',function(){ fb(q,'good','<b>تمام.</b> عدّيناها.'); mark(w,true); });
-    if(nob) nob.addEventListener('click',function(){ fb(q,'bad','<b>راجعها تاني.</b> ارجع للشيت أو للملف.'); mark(w,false); });
   });
-  document.getElementById('rst').addEventListener('click',function(){
-    if(!confirm('تمسح كل إجاباتك وتبدأ من الأول؟')) return;
-    done={}; ok={}; tally();
+  function reset(){
+    done={}; ok={};
     document.querySelectorAll('.qwrap').forEach(function(w){
-      var q=w.querySelector('.q');
-      var s=q.querySelector('.sol'); if(s) s.hidden=true;
-      var f=q.querySelector('.fb'); if(f){ f.className='fb'; f.innerHTML=''; }
-      var inp=q.querySelector('.inp'); if(inp){ inp.value=''; inp.classList.remove('good','bad'); }
-      var rev=q.querySelector('.rev'); if(rev){ rev.disabled=false; rev.style.opacity=1; }
-      var chk=q.querySelector('.chk'); if(chk){ chk.textContent='صحّح'; chk.classList.remove('ghost'); }
-      window.scrollTo({top:0,behavior:'smooth'});
+      w.querySelectorAll('.opt').forEach(function(b){ b.disabled=false; b.classList.remove('ok','no'); });
+      w.querySelector('.sol').classList.remove('on');
     });
-  });
-  tally();
+    refresh();
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  document.getElementById('rst').addEventListener('click',function(){ if(confirm('تمسح كل إجاباتك وتبدأ من الأول؟')) reset(); });
+  document.getElementById('rst2').addEventListener('click',function(){ if(confirm('تمسح كل إجاباتك وتبدأ من الأول؟')) reset(); });
+  refresh();
 })();
 </script>
 <script data-goatcounter="https://lnutools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
