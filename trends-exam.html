@@ -107,11 +107,15 @@ html[data-theme="dark"] .exam .opt.no{color:#F08A8A}
 }
 
 
+:root{--kw-bg:rgba(206,150,38,.24);--kw-line:rgba(176,124,20,.55)}
+html[data-theme="dark"]{--kw-bg:rgba(240,190,90,.28);--kw-line:rgba(245,200,110,.70)}
+
 .qwrap{margin-top:12px}
 .qnum{font-size:11px;font-weight:800;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:4px 10px;display:inline-block;margin-bottom:7px}
 .q{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh);padding:15px 15px 14px}
 .q .qt{font-size:13px;font-weight:800;line-height:1.85;color:var(--ink)}
 .ltr{direction:ltr;unicode-bidi:isolate;text-align:left;display:block}
+mark.kw{background:var(--kw-bg);color:inherit;font-weight:800;border-radius:5px;padding:1px 3px;box-decoration-break:clone;-webkit-box-decoration-break:clone;border-bottom:2px solid var(--kw-line)}
 .ltr.inline{display:inline-block}
 .q .gap{display:inline-block;width:78px;height:1.05em;border-bottom:2px solid var(--cta);vertical-align:-2px;margin:0 4px}
 .opts{margin-top:11px;display:flex;flex-direction:column;gap:7px}
@@ -165,7 +169,7 @@ html[data-theme="dark"] .opt.no,html[data-theme="dark"] .opt.no .k{color:#F08A8A
     <div class="qwrap" data-n="1">
   <div class="qnum">سؤال ١ من ١٠</div>
   <div class="q">
-    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> is a unique element of the in-flight hospitality system; it includes tact, respect, showing appreciation for the passenger, suitable social interaction, and adopting a sense of comfort.</span></div>
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> is a <mark class="kw">unique element</mark> of the in-flight hospitality system; it includes tact, respect, showing appreciation for the passenger, suitable social interaction, and adopting a sense of comfort.</span></div>
     <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">In-flight service</span></button><button class="opt" type="button" data-r="0"><span class="k">ب</span><span class="t">Cabin environment</span></button><button class="opt" type="button" data-r="1"><span class="k">ج</span><span class="t">Hospitality behavior</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">The passenger</span></button></div>
     <div class="sol">
       <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Hospitality behavior</span></div>
@@ -177,7 +181,7 @@ html[data-theme="dark"] .opt.no,html[data-theme="dark"] .opt.no .k{color:#F08A8A
 </div><div class="qwrap" data-n="2">
   <div class="qnum">سؤال ٢ من ١٠</div>
   <div class="q">
-    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> are the core operational component of the air transport industry, responsible for aircraft operations, passenger, cargo, flight and route network management, and the provision of services to travelers before, during, and after their flights.</span></div>
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> are the <mark class="kw">core operational component</mark> of the air transport industry, responsible for aircraft operations, passenger, cargo, flight and route network management, and the provision of services to travelers before, during, and after their flights.</span></div>
     <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Aircraft</span></button><button class="opt" type="button" data-r="1"><span class="k">ب</span><span class="t">Airlines</span></button><button class="opt" type="button" data-r="0"><span class="k">ج</span><span class="t">Airports</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">Air navigation services</span></button></div>
     <div class="sol">
       <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Airlines</span></div>
@@ -189,7 +193,7 @@ html[data-theme="dark"] .opt.no,html[data-theme="dark"] .opt.no .k{color:#F08A8A
 </div><div class="qwrap" data-n="3">
   <div class="qnum">سؤال ٣ من ١٠</div>
   <div class="q">
-    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> consider the essential infrastructure for handling and facilitating air travel. Their facilities include runways, passenger terminals, check-in areas, lounges, baggage handling systems, boarding and arrival areas.</span></div>
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> consider the <mark class="kw">essential infrastructure</mark> for handling and facilitating air travel. Their facilities include runways, passenger terminals, check-in areas, lounges, baggage handling systems, boarding and arrival areas.</span></div>
     <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Airlines</span></button><button class="opt" type="button" data-r="0"><span class="k">ب</span><span class="t">Air navigation services</span></button><button class="opt" type="button" data-r="0"><span class="k">ج</span><span class="t">Aircraft</span></button><button class="opt" type="button" data-r="1"><span class="k">د</span><span class="t">Airports</span></button></div>
     <div class="sol">
       <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Airports</span></div>
@@ -201,7 +205,7 @@ html[data-theme="dark"] .opt.no,html[data-theme="dark"] .opt.no .k{color:#F08A8A
 </div><div class="qwrap" data-n="4">
   <div class="qnum">سؤال ٤ من ١٠</div>
   <div class="q">
-    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> are responsible for regulating and managing air traffic and providing the necessary information and guidance to aircraft throughout the various stages of flight, thus contributing to safety, efficiency, and the level flow of air traffic.</span></div>
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> are responsible for <mark class="kw">regulating and managing air traffic</mark> and providing the necessary information and guidance to aircraft throughout the various stages of flight, thus contributing to safety, efficiency, and the level flow of air traffic.</span></div>
     <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Aircraft</span></button><button class="opt" type="button" data-r="0"><span class="k">ب</span><span class="t">Airports</span></button><button class="opt" type="button" data-r="1"><span class="k">ج</span><span class="t">Air navigation services</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">Airlines</span></button></div>
     <div class="sol">
       <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Air navigation services</span></div>
@@ -213,7 +217,7 @@ html[data-theme="dark"] .opt.no,html[data-theme="dark"] .opt.no .k{color:#F08A8A
 </div><div class="qwrap" data-n="5">
   <div class="qnum">سؤال ٥ من ١٠</div>
   <div class="q">
-    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> refers to the range of services provided to passengers while on board an aircraft including the provision of food and beverages, the operation of entertainment systems, the distribution of information and instructions, responding to passenger requests.</span></div>
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> refers to the <mark class="kw">range of services provided to passengers</mark> while on board an aircraft including the provision of food and beverages, the operation of entertainment systems, the distribution of information and instructions, responding to passenger requests.</span></div>
     <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">In-flight hospitality</span></button><button class="opt" type="button" data-r="0"><span class="k">ب</span><span class="t">Airline service</span></button><button class="opt" type="button" data-r="1"><span class="k">ج</span><span class="t">In-flight service</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">Cabin service</span></button></div>
     <div class="sol">
       <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">In-flight service</span></div>
@@ -227,7 +231,7 @@ html[data-theme="dark"] .opt.no,html[data-theme="dark"] .opt.no .k{color:#F08A8A
     <div class="qwrap" data-n="6">
   <div class="qnum">سؤال ٦ من ١٠</div>
   <div class="q">
-    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> focuses on passengers’ perceptions and feelings, including welcoming interactions, personalized care, effective communication, cultural indifference, comfort, and professional complaint handling.</span></div>
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> focuses on passengers’ <mark class="kw">perceptions and feelings</mark>, including welcoming interactions, personalized care, effective communication, cultural indifference, comfort, and professional complaint handling.</span></div>
     <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">In-flight service</span></button><button class="opt" type="button" data-r="0"><span class="k">ب</span><span class="t">Cabin service</span></button><button class="opt" type="button" data-r="1"><span class="k">ج</span><span class="t">In-flight hospitality</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">Airline service</span></button></div>
     <div class="sol">
       <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">In-flight hospitality</span></div>
@@ -239,7 +243,7 @@ html[data-theme="dark"] .opt.no,html[data-theme="dark"] .opt.no .k{color:#F08A8A
 </div><div class="qwrap" data-n="7">
   <div class="qnum">سؤال ٧ من ١٠</div>
   <div class="q">
-    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> is the movement of passengers and goods by aircraft between different locations in accordance with established operational procedures and regulations to ensure safety and efficiency.</span></div>
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> is the <mark class="kw">movement of passengers and goods</mark> by aircraft between different locations in accordance with established operational procedures and regulations to ensure safety and efficiency.</span></div>
     <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Airline service</span></button><button class="opt" type="button" data-r="1"><span class="k">ب</span><span class="t">Air transport</span></button><button class="opt" type="button" data-r="0"><span class="k">ج</span><span class="t">Cabin service</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">In-flight service</span></button></div>
     <div class="sol">
       <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Air transport</span></div>
@@ -251,7 +255,7 @@ html[data-theme="dark"] .opt.no,html[data-theme="dark"] .opt.no .k{color:#F08A8A
 </div><div class="qwrap" data-n="8">
   <div class="qnum">سؤال ٨ من ١٠</div>
   <div class="q">
-    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> are the major means of air transport, including various types classified according to their purpose, capacity, and operational range.</span></div>
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> are the <mark class="kw">major means of air transport</mark>, including various types classified according to their purpose, capacity, and operational range.</span></div>
     <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Airports</span></button><button class="opt" type="button" data-r="0"><span class="k">ب</span><span class="t">Air navigation services</span></button><button class="opt" type="button" data-r="0"><span class="k">ج</span><span class="t">Airlines</span></button><button class="opt" type="button" data-r="1"><span class="k">د</span><span class="t">Aircraft</span></button></div>
     <div class="sol">
       <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Aircraft</span></div>
@@ -263,7 +267,7 @@ html[data-theme="dark"] .opt.no,html[data-theme="dark"] .opt.no .k{color:#F08A8A
 </div><div class="qwrap" data-n="9">
   <div class="qnum">سؤال ٩ من ١٠</div>
   <div class="q">
-    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> is an integrated system of professional activities, services, and procedures provided by cabin crew members to passengers during a flight, with the aim of ensuring safety, security, comfort, and service quality.</span></div>
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> is an <mark class="kw">integrated system of professional activities</mark>, services, and procedures provided by cabin crew members to passengers during a flight, with the aim of ensuring safety, security, comfort, and service quality.</span></div>
     <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Cabin service</span></button><button class="opt" type="button" data-r="0"><span class="k">ب</span><span class="t">Hospitality behavior</span></button><button class="opt" type="button" data-r="1"><span class="k">ج</span><span class="t">In-flight hospitality</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">In-flight service</span></button></div>
     <div class="sol">
       <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">In-flight hospitality</span></div>
@@ -275,7 +279,7 @@ html[data-theme="dark"] .opt.no,html[data-theme="dark"] .opt.no .k{color:#F08A8A
 </div><div class="qwrap" data-n="10">
   <div class="qnum">سؤال ١٠ من ١٠</div>
   <div class="q">
-    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> creates the physical environment in which hospitality services are delivered. Its features including comfort, cleanliness, space layout, seating, lighting, temperature, noise levels.</span></div>
+    <div class="qt"><span class="ltr"><span class="gap" aria-hidden="true"></span> creates the <mark class="kw">physical environment</mark> in which hospitality services are delivered. Its features including comfort, cleanliness, space layout, seating, lighting, temperature, noise levels.</span></div>
     <div class="opts"><button class="opt" type="button" data-r="0"><span class="k">أ</span><span class="t">Cabin crew</span></button><button class="opt" type="button" data-r="1"><span class="k">ب</span><span class="t">Aircraft cabin</span></button><button class="opt" type="button" data-r="0"><span class="k">ج</span><span class="t">The passenger</span></button><button class="opt" type="button" data-r="0"><span class="k">د</span><span class="t">Cabin service</span></button></div>
     <div class="sol">
       <div class="srow"><b>الإجابة:</b> <span class="sr ltr inline">Aircraft cabin</span></div>
