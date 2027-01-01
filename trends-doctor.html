@@ -200,7 +200,7 @@ mark,mark.kw{background:var(--kw-bg);color:inherit;font-weight:800;border-radius
   var TITLES = {"1": "أسئلة الدكتور"};
   var qs=[].slice.call(document.querySelectorAll('.q'));
   var N=qs.length, i=0;
-  var state={}; try{state=JSON.parse(localStorage.getItem('satr:trends-bank:v3')||'{}')}catch(e){state={}}
+  var state={}; try{state=JSON.parse(localStorage.getItem('satr:doctor:v1')||'{}')}catch(e){state={}}
   var $=function(id){return document.getElementById(id)};
   var hR=$('hR'),hW=$('hW'),hL=$('hL'),qNow=$('qNow'),qTot=$('qTot'),prog=$('progFill'),lecNo=$('lecNo'),lecName=$('lecName');
 
@@ -211,7 +211,7 @@ mark,mark.kw{background:var(--kw-bg);color:inherit;font-weight:800;border-radius
   (function(){var dirty=false;for(var k in state){ if(lecOf[k]===undefined){ delete state[k]; dirty=true; } } if(dirty) save();})();
   qTot.textContent=ar(N);
 
-  function save(){try{localStorage.setItem('satr:trends-bank:v3',JSON.stringify(state))}catch(e){}}
+  function save(){try{localStorage.setItem('satr:doctor:v1',JSON.stringify(state))}catch(e){}}
   function stats(){var r=0,w=0,k;for(k in state){if(state[k].ok)r++;else w++;}return{r:r,w:w,l:N-r-w}}
   function paint(){
     var s=stats();
@@ -374,7 +374,7 @@ mark,mark.kw{background:var(--kw-bg);color:inherit;font-weight:800;border-radius
   function ar(n){return String(n).replace(/\d/g,function(d){return A[+d]})}
   function isEn(){return document.documentElement.getAttribute('data-lang')==='en'}
   function num(n){return isEn()?String(n):ar(n)}
-  var KEY='satr:trends-bank:v4', ANS='satr:trends-bank:v3';
+  var KEY='satr:doctor:v2', ANS='satr:doctor:v1';
   var stars={}; try{stars=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){stars={}}
   function saveStars(){try{localStorage.setItem(KEY,JSON.stringify(stars))}catch(e){}}
   function answers(){var o={};try{o=JSON.parse(localStorage.getItem(ANS)||'{}')}catch(e){}return o}
