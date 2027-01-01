@@ -38,20 +38,20 @@ button{font-family:inherit}
   padding:14px 15px 16px;position:relative;overflow:hidden}
 
 /* --- the character --- */
-.stage{height:238px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;position:relative}
-.glow{position:absolute;left:50%;bottom:48px;width:230px;height:230px;margin-left:-115px;border-radius:50%;
+.stage{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;position:relative}
+.glow{position:absolute;left:50%;bottom:26px;width:230px;height:230px;margin-left:-115px;border-radius:50%;
   opacity:0;transition:opacity .3s ease;pointer-events:none}
 .glow.ok{opacity:1;background:radial-gradient(circle,rgba(27,122,74,.13),rgba(27,122,74,0) 70%)}
 .glow.no{opacity:1;background:radial-gradient(circle,rgba(178,59,59,.12),rgba(178,59,59,0) 70%)}
 html[data-theme="dark"] .glow.ok{background:radial-gradient(circle,rgba(95,211,155,.22),rgba(95,211,155,0) 68%)}
 html[data-theme="dark"] .glow.no{background:radial-gradient(circle,rgba(240,144,138,.18),rgba(240,144,138,0) 68%)}
-.anim{width:100%;height:198px;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;position:relative}
-.anim canvas{width:100%;height:230px;display:block;touch-action:manipulation}
-.anim .lt{width:100%;height:224px;display:none}
+.anim{width:100%;height:186px;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;position:relative}
+.anim canvas{width:100%;height:218px;display:block;touch-action:manipulation}
+.anim .lt{width:100%;height:212px;display:none}
 .anim .lt svg{display:block}
 .ph{position:absolute;inset:0;display:none;align-items:center;justify-content:center;font-size:11.5px;font-weight:700;color:var(--meta)}
 .ph.on{display:flex}
-.say{height:36px;margin-top:6px;margin-bottom:2px;display:flex;align-items:center;justify-content:center;opacity:0;
+.say{height:30px;margin-top:3px;margin-bottom:0;display:flex;align-items:center;justify-content:center;opacity:0;
   transform:translateY(4px);transition:opacity .22s ease,transform .22s ease}
 .say.on{opacity:1;transform:translateY(0)}
 .say span{position:relative;font-size:13px;font-weight:800;padding:5px 14px;border-radius:13px;
@@ -62,7 +62,7 @@ html[data-theme="dark"] .glow.no{background:radial-gradient(circle,rgba(240,144,
 .say.no span{color:var(--bad)}
 
 /* --- the question --- */
-.qt{font-size:13.5px;font-weight:800;line-height:1.85;margin-top:6px;direction:ltr;unicode-bidi:isolate;text-align:left;color:var(--ink)}
+.qt{font-size:13.5px;font-weight:800;line-height:1.85;margin-top:5px;direction:ltr;unicode-bidi:isolate;text-align:left;color:var(--ink)}
 .opts{margin-top:12px;display:flex;flex-direction:column;gap:8px}
 .opt{display:flex;align-items:center;gap:9px;text-align:start;font-size:12.5px;font-weight:700;color:var(--ink2);
   background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;
