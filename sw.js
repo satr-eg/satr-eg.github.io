@@ -3,7 +3,7 @@
    - الملفات الكبيرة (PDF): من الشبكة بس، مش بتتخزن
    - أي حاجة تانية على نفس الموقع: الكاش الأول ويتحدث في الخلفية
    غيّر رقم النسخة مع كل نشر علشان الكاش القديم يتمسح. */
-const VERSION = '2027-01-02.110';
+const VERSION = '2027-01-02.111';
 const CACHE = 'am-' + VERSION;
 
 /* العنوان القديم lnu-tools.github.io اتقفل. أي فتحة عليه من أيقونة متسطبة
@@ -63,7 +63,7 @@ self.addEventListener('fetch', event => {
     return;
   }
   if (url.origin !== self.location.origin) return;          // GoatCounter والخطوط وغيرها: زي ما هي
-  if (/\.pdf$/i.test(url.pathname)) return;                  // ملفات المواد: من الشبكة بس
+  if (/\.(pdf|mp4)$/i.test(url.pathname)) return;             // ملفات المواد والفيديو: من الشبكة بس
 
   if (req.mode === 'navigate') {
     event.respondWith((async () => {
